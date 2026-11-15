@@ -17,6 +17,7 @@ import {
 import styles from './profile.module.css';
 import { StorageService } from '../../lib/storage';
 import { useLanguage } from '../context/LanguageContext';
+import LoadingScreen from '../../components/LoadingScreen';
 
 // استيراد ملفات الأوسمة (النظام القديم للأوسمة كما هو متبع في الصفحة الرئيسية)
 import badgesAr from '../data/translations/arabic/badges_ar.json';
@@ -203,7 +204,7 @@ const ProfilePage = () => {
     return '#f59e0b';
   };
 
-  if (loading) return <div className={styles.loading}>{strings?.common?.loading}</div>;
+  if (loading) return <LoadingScreen message={strings?.common?.loading} />;
 
   const hasGoldTheme = userData?.inventory?.includes('theme_gold');
   const levelInfo = calculateLevel(userStats.points);

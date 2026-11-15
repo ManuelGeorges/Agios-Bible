@@ -13,6 +13,8 @@ import { useBadge } from '../../context/BadgeContext';
 import { getCairoIsoString, getCairoDate } from '../../../lib/dateUtils';
 import { StorageService, KEYS } from '../../../lib/storage';
 import { useLanguage } from '../../context/LanguageContext';
+import { getPlanProgress, getPlanReadingItems, isPlanDayMarkedComplete } from '../../../lib/studyPlanProgress';
+import LoadingScreen from '../../../components/LoadingScreen';
 
 const allPlans = studyPlansData.plans;
 
@@ -71,7 +73,7 @@ const arabicAbbreviations = {
 };
 
 function PlanDetailsContent() {
-  const { strings, bookNames, language } = useLanguage();
+  const { strings, bookNames, allBookNames, language } = useLanguage();
   const searchParams = useSearchParams();
   const planId = searchParams.get('id');
   const planType = searchParams.get('type');
@@ -97,38 +99,48 @@ function PlanDetailsContent() {
    * البحث عن فهرس السفر بشكل مرن جداً
    */
   const findBookIndexFlexibly = useCallback((inputName) => {
-    if (!bookNames || !bookNames.length) return -1;
+    const bookNameLists = allBookNames && typeof allBookNames === 'object'
+      ? Object.values(allBookNames).filter(Array.isArray)
+      : [bookNames || []];
+    if (bookNameLists.every(list => list.length === 0)) return -1;
 
     const rawInput = inputName.trim();
     const normalizedInput = flexibleNormalize(rawInput);
+    const findIndex = matcher => {
+      for (const list of bookNameLists) {
+        const index = list.findIndex(matcher);
+        if (index !== -1) return index;
+      }
+      return -1;
+    };
 
     // 1. محاولة التطابق مع book_id (Gen, Exo, etc.)
-    let idx = bookNames.findIndex(b => b.book_id && b.book_id.toLowerCase() === rawInput.toLowerCase());
+    let idx = findIndex(b => b.book_id && b.book_id.toLowerCase() === rawInput.toLowerCase());
     if (idx !== -1) return idx;
 
     // 2. محاولة التطابق مع الاختصارات العربية
     if (arabicAbbreviations[normalizedInput]) {
       const fullArabicName = arabicAbbreviations[normalizedInput];
-      idx = bookNames.findIndex(b => b.name === fullArabicName);
+      idx = findIndex(b => flexibleNormalize(b.name) === flexibleNormalize(fullArabicName));
       if (idx !== -1) return idx;
     }
 
     // 3. محاولة التطابق التام مع الاسم الأصلي
-    idx = bookNames.findIndex(b => b.name === rawInput);
+    idx = findIndex(b => b.name === rawInput);
     if (idx !== -1) return idx;
 
     // 4. محاولة التطابق بعد التوحيد (Normalization)
-    idx = bookNames.findIndex(b => flexibleNormalize(b.name) === normalizedInput);
+    idx = findIndex(b => flexibleNormalize(b.name) === normalizedInput);
     if (idx !== -1) return idx;
 
     // 5. محاولة التطابق الجزئي
-    idx = bookNames.findIndex(b => {
+    idx = findIndex(b => {
       const normName = flexibleNormalize(b.name);
       return normName.includes(normalizedInput) || normalizedInput.includes(normName);
     });
 
     return idx;
-  }, [bookNames]);
+  }, [allBookNames, bookNames]);
 
   /**
    * دالة موحدة لتحليل نص القراءة (السفر والعدد) بشكل مرن
@@ -138,7 +150,7 @@ function PlanDetailsContent() {
     const trimmed = readingStr.trim();
 
     // ريجكس لفصل اسم السفر عن رقم الأصحاح/الآيات
-    const match = trimmed.match(/^(.+?)\s+(\d+.*)$/);
+    const match = trimmed.match(/^(.+?)\s+([\d٠-٩]+.*)$/);
     if (!match) return null;
 
     return {
@@ -230,10 +242,12 @@ function PlanDetailsContent() {
     let startedCount = 0;
 
     Object.values(allUserPlans).forEach(p => {
-      const done = Object.values(p.completedDays || {}).filter(d => d.isCompleted).length;
+      const basePlan = p.readings ? p : allPlans.find(staticPlan => String(staticPlan.id) === String(p.id));
+      const progress = getPlanProgress({ ...basePlan, ...p }, data.completedChapters || {}, allBookNames);
+      const done = progress.daysDone;
       totalPlanDays += done;
       if (done > 0) startedCount++;
-      if (p.completionPercentage === 100) finishedCount++;
+      if (progress.percent === 100) finishedCount++;
     });
 
     const dayMilestones = [
@@ -266,7 +280,7 @@ function PlanDetailsContent() {
     if (finishedCount >= 5) unlockBadge('plan_finish_5', currentBadges);
     if (finishedCount >= 10) unlockBadge('plan_finish_10', currentBadges);
     if (finishedCount >= 20) unlockBadge('plan_finish_20', currentBadges);
-  }, [unlockBadge]);
+  }, [allBookNames, unlockBadge]);
 
   useEffect(() => {
     if (!planId) return;
@@ -357,7 +371,9 @@ function PlanDetailsContent() {
       if (bookIndex === -1) return false;
 
       let chaptersToNodes = [];
-      const cleanChapters = chapterPart.split(/[:\s]/)[0]; // التعامل مع 1:1-5 ليصبح 1
+      const cleanChapters = chapterPart
+        .split(/[:\s]/)[0]
+        .replace(/[٠-٩]/g, digit => '٠١٢٣٤٥٦٧٨٩'.indexOf(digit)); // تجاهل أرقام الآيات وتحويل الأرقام العربية
 
       if (cleanChapters.includes('-')) {
         const [start, end] = cleanChapters.split('-').map(Number);
@@ -419,7 +435,7 @@ function PlanDetailsContent() {
 
   const handleCheck = async (day) => {
     if (!plan) return;
-    const isCurrentlyManual = completedDays[day]?.isCompleted;
+    const isCurrentlyManual = isPlanDayMarkedComplete(completedDays[day]);
     let newCompletedDays = { ...completedDays };
 
     if (isCurrentlyManual) {
@@ -428,17 +444,18 @@ function PlanDetailsContent() {
     } else {
       newCompletedDays[day] = { 
         isCompleted: true, 
+        source: 'manual',
         dateCompleted: getCairoIsoString()
       };
       toast.success(strings.studyPlans.details.done_manual);
       recordPlanProgressGoal();
     }
 
-    const totalDays = plan.readings.length;
-    const daysDoneCount = plan.readings.filter(r => {
-        return newCompletedDays[r.day]?.isCompleted || isDayAutoCompleted(r);
-    }).length;
-    const percentage = Math.round((daysDoneCount / totalDays) * 100);
+    const { percent: percentage } = getPlanProgress(
+      { ...plan, completedDays: newCompletedDays },
+      completedChapters,
+      allBookNames
+    );
 
     setCompletedDays(newCompletedDays);
 
@@ -508,11 +525,13 @@ function PlanDetailsContent() {
     }
   };
 
-  if (loading) return <div className={styles.container}>{strings.studyPlans.details.loading}</div>;
+  if (loading) return <LoadingScreen message={strings.studyPlans.details.loading} />;
   if (!plan) return <div className={styles.container}>{strings.studyPlans.details.not_found}</div>;
 
-  const progressPercentage = Math.round(
-    (plan.readings.filter(r => (completedDays[r.day]?.isCompleted || isDayAutoCompleted(r))).length / plan.readings.length) * 100
+  const { percent: progressPercentage } = getPlanProgress(
+    { ...plan, completedDays },
+    completedChapters,
+    allBookNames
   );
 
   return (
@@ -542,10 +561,10 @@ function PlanDetailsContent() {
 
       <ul className={styles.readingsList} ref={readingsListRef}>
         {plan.readings.map((reading) => {
-          const isManual = completedDays[reading.day]?.isCompleted;
+          const isManual = isPlanDayMarkedComplete(completedDays[reading.day]);
           const isAuto = isDayAutoCompleted(reading);
           const isCompleted = isManual || isAuto;
-          const books = reading.books || reading.chapters || reading.content || reading.items || [];
+          const books = getPlanReadingItems(reading);
 
           return (
             <li key={reading.day} className={`${styles.readingItem} ${isCompleted ? styles.completed : ''}`}>
@@ -603,7 +622,7 @@ function PlanDetailsContent() {
 export default function PlanDetailsPage() {
   const { strings } = useLanguage();
   return (
-    <Suspense fallback={<div className={styles.container}>{strings.common.loading}</div>}>
+    <Suspense fallback={<LoadingScreen message={strings.common.loading} /> }>
       <PlanDetailsContent />
     </Suspense>
   );

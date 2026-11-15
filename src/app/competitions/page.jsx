@@ -16,6 +16,7 @@ import { getCairoIsoString } from '../../lib/dateUtils';
 import { StorageService, KEYS } from '../../lib/storage';
 import { HapticService } from '../../lib/hapticsService';
 import { useLanguage } from '../context/LanguageContext';
+import LoadingScreen from '../../components/LoadingScreen';
 
 const normalizationCache = new Map();
 const normalizeArabic = (text) => {
@@ -299,7 +300,7 @@ export default function CompetitionsPage() {
   };
 
   if (!strings) return null;
-  if (authLoading || !bookNamesData?.length) return <div className={styles.loading}>{strings.common.loading}</div>;
+  if (authLoading || !bookNamesData?.length) return <LoadingScreen message={strings.common.loading} />;
 
   return (
     <div dir={language === 'ar' ? 'rtl' : 'ltr'} className={styles.mainContainer} style={{ opacity: isPending ? 0.7 : 1, transition: 'opacity 0.2s' }}>

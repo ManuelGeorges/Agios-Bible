@@ -65,6 +65,7 @@ import studyPlansData from '../studyPlans/studyPlansData.json';
 import {
   getCairoIsoString
 } from '../../lib/dateUtils';
+import { getPlanProgress, isPlanDayMarkedComplete, isPlanReadingCompleted } from '../../lib/studyPlanProgress';
 
 // Local-first imports
 import {
@@ -75,11 +76,12 @@ import {
 import {
   languageManager
 } from '../../services/languageManager';
+import { renderArabicText } from '../../lib/renderArabicText';
+import LoadingScreen from '../../components/LoadingScreen';
 
 
 const firestore = db;
 const allPlans = studyPlansData.plans;
-
 
 // =========================================================
 // Cache داخل جلسة التطبيق لمنع إعادة تحميل ملفات الكتاب
@@ -281,6 +283,9 @@ const variants = {
 const VerseItem = memo(({
   v,
   v2,
+  isArabic,
+  isParallelArabic,
+  letterSpacing,
   i,
   verseNumber,
   isReading,
@@ -312,7 +317,7 @@ const VerseItem = memo(({
           styles.verseText
         }
       >
-        {v}{' '}
+        {isArabic ? renderArabicText(v) : v}{' '}
       </span>
 
       {annotation?.note && (
@@ -406,7 +411,9 @@ const VerseItem = memo(({
               styles.verseTextParallel
             }
           >
-            {v2}
+            {isParallelArabic
+              ? renderArabicText(v2)
+              : v2}
           </span>
         </div>
 
@@ -635,6 +642,10 @@ const {
     versePerLine,
     setVersePerLine
   ] = useState(false);
+
+  const [letterSpacing, setLetterSpacing] = useState(0);
+
+  const [readingTheme, setReadingTheme] = useState('default');
 
   const [
     isNoteModalOpen,
@@ -1683,6 +1694,15 @@ const handleTashkeelChoice = useCallback((enabled) => {
           '18';
 
 
+        const storedLetterSpacing = parseFloat(
+          localStorage.getItem('bibleLetterSpacing') || '0'
+        );
+
+        const savedLetterSpacing = Number.isFinite(storedLetterSpacing)
+          ? Math.max(-1, Math.min(3, storedLetterSpacing))
+          : 0;
+
+
         const fontStorageKey =
           `bibleFontFamily_${language}`;
 
@@ -1711,6 +1731,20 @@ const handleTashkeelChoice = useCallback((enabled) => {
           localStorage.getItem(
             'versePerLine'
           ) === 'true';
+
+
+        const savedReadingTheme =
+          localStorage.getItem(
+            'bibleReadingTheme'
+          ) ||
+          'default';
+
+
+        const savedLineHeight =
+          localStorage.getItem(
+            'bibleLineHeight'
+          ) ||
+          '1.9';
 
 
         const isDark =
@@ -1744,6 +1778,18 @@ const handleTashkeelChoice = useCallback((enabled) => {
 
 
         document.documentElement.style.setProperty(
+          '--bible-letter-spacing',
+          savedLetterSpacing + 'px'
+        );
+
+
+        document.documentElement.style.setProperty(
+          '--bible-line-height',
+          savedLineHeight
+        );
+
+
+        document.documentElement.style.setProperty(
           '--bible-font-family',
           fontOptionsMap[
             savedFontId
@@ -1765,6 +1811,24 @@ const handleTashkeelChoice = useCallback((enabled) => {
 
         setVersePerLine(
           savedLayout
+        );
+
+
+        setLetterSpacing(
+          savedLetterSpacing
+        );
+
+
+        setReadingTheme(
+          [
+            'default',
+            'warm',
+            'sepia',
+            'dark',
+            'high-contrast'
+          ].includes(savedReadingTheme)
+            ? savedReadingTheme
+            : 'default'
         );
       };
 
@@ -2976,99 +3040,12 @@ const handleTashkeelChoice = useCallback((enabled) => {
         readings,
         allCompleted
       ) => {
-
-        if (!readings) {
-          return false;
-        }
-
-
-        return readings.every(
-          reading => {
-
-            const parts =
-              reading
-                .trim()
-                .split(' ');
-
-
-            const chaptersPart =
-              parts.pop();
-
-
-            const bookName =
-              parts.join(' ');
-
-
-            const bIdx =
-              bookNamesData.findIndex(
-                b =>
-                  b.name ===
-                  bookName
-              );
-
-
-            if (
-              bIdx === -1
-            ) {
-              return false;
-            }
-
-
-            let chs =
-              chaptersPart.includes(
-                '-'
-              )
-                ? (
-                  function () {
-
-                    const [
-                      s,
-                      e
-                    ] =
-                      chaptersPart
-                        .split('-')
-                        .map(
-                          Number
-                        );
-
-
-                    let a = [];
-
-
-                    for (
-                      let i = s;
-                      i <= e;
-                      i++
-                    ) {
-
-                      a.push(
-                        i
-                      );
-                    }
-
-
-                    return a;
-
-                  }
-                )()
-                : chaptersPart
-                    .split(',')
-                    .map(
-                      Number
-                    );
-
-
-            return chs.every(
-              ch =>
-                allCompleted[
-                  `${bIdx}-${ch - 1}`
-                ]
-            );
-          }
+        return Array.isArray(readings) && readings.length > 0 && readings.every(
+          reading => isPlanReadingCompleted(reading, allCompleted, allBookNames)
         );
       },
       [
-        bookNamesData
+        allBookNames
       ]
     );
 
@@ -3092,7 +3069,6 @@ const handleTashkeelChoice = useCallback((enabled) => {
           key
         ) || {};
 
-
       let planInfo =
         all[planId] ||
         allPlans.find(
@@ -3102,6 +3078,34 @@ const handleTashkeelChoice = useCallback((enabled) => {
               planId
             )
         );
+
+      // Signed-in plans may exist only in Firestore, not in local storage.
+      if (!planInfo && user) {
+        try {
+          const userSnap = await getDoc(doc(firestore, 'users', user.uid));
+          if (userSnap.exists()) {
+            const userPlans = userSnap.data()?.[planType === 'custom' ? 'customPlans' : 'completedPlans'] || {};
+            planInfo = userPlans[planId];
+          }
+        } catch (error) {
+          console.error('Study plan lookup failed:', error);
+        }
+      }
+
+      if (!planInfo && planType === 'shared') {
+        const cachedPlans = await StorageService.get(KEYS.SHARED_PLANS_CACHE);
+        planInfo = Array.isArray(cachedPlans)
+          ? cachedPlans.find(plan => String(plan.id) === String(planId))
+          : null;
+        if (!planInfo) {
+          try {
+            const sharedSnap = await getDoc(doc(firestore, 'sharedPlans', planId));
+            if (sharedSnap.exists()) planInfo = { ...sharedSnap.data(), id: planId, isShared: true };
+          } catch (error) {
+            console.error('Shared study plan lookup failed:', error);
+          }
+        }
+      }
 
 
       if (
@@ -3114,30 +3118,15 @@ const handleTashkeelChoice = useCallback((enabled) => {
       const dayReading =
         planInfo.readings?.find(
           r =>
-            r.day ===
-            parseInt(
-              day
-            )
-        )?.books;
+            Number(r.day) === Number(day)
+        );
 
 
       const isDone =
         checkDayReadingCompleted(
-          dayReading,
+          dayReading?.books || dayReading?.chapters || dayReading?.content || dayReading?.items,
           currentCompleted
         );
-
-
-      const dayData = {
-
-        isCompleted:
-          isDone,
-
-        dateCompleted:
-          isDone
-            ? getCairoIsoString()
-            : null
-      };
 
 
       const planData =
@@ -3152,6 +3141,15 @@ const handleTashkeelChoice = useCallback((enabled) => {
             0
         };
 
+      const previousDay = planData.completedDays?.[day];
+      const isManual = previousDay?.source === 'manual' || previousDay?.isManual === true ||
+        (isPlanDayMarkedComplete(previousDay) && !previousDay?.source);
+      const dayData = {
+        isCompleted: isManual || isDone,
+        source: isManual ? 'manual' : 'chapters',
+        dateCompleted: isManual || isDone ? (previousDay?.dateCompleted || getCairoIsoString()) : null
+      };
+
 
       const newDays = {
 
@@ -3162,27 +3160,11 @@ const handleTashkeelChoice = useCallback((enabled) => {
       };
 
 
-      const total =
-        planInfo.readings?.length ||
-        0;
-
-
-      const percent =
-        total > 0
-          ? Math.round(
-              (
-                Object.values(
-                  newDays
-                )
-                  .filter(
-                    d =>
-                      d.isCompleted
-                  ).length /
-                total
-              ) *
-              100
-            )
-          : 0;
+      const { percent } = getPlanProgress(
+        { ...planData, readings: planInfo.readings, completedDays: newDays },
+        currentCompleted,
+        allBookNames
+      );
 
 
       all[planId] = {
@@ -3677,15 +3659,7 @@ const handleTashkeelChoice = useCallback((enabled) => {
     !currentChapterVerses.length
   ) {
 
-    return (
-      <div
-        className={
-          styles.loading
-        }
-      >
-        {strings.common.loading}
-      </div>
-    );
+    return <LoadingScreen message={strings.common.loading} />;
   }
 
 
@@ -4179,6 +4153,7 @@ const handleTashkeelChoice = useCallback((enabled) => {
           className={
             styles.verseContainer
           }
+          data-reading-theme={readingTheme}
           style={{
             lineHeight:
               '2',
@@ -4292,6 +4267,18 @@ const handleTashkeelChoice = useCallback((enabled) => {
                       currentChapterVerses2[
                         i
                       ]
+                    }
+
+                    isArabic={
+                      language === 'ar'
+                    }
+
+                    isParallelArabic={
+                      parallelLanguage === 'ar'
+                    }
+
+                    letterSpacing={
+                      letterSpacing
                     }
 
                     i={

@@ -26,6 +26,10 @@ import {
 import { getCairoIsoString, getCairoDate } from '../../lib/dateUtils';
 import { StorageService, KEYS } from '../../lib/storage';
 import { useLanguage } from '../context/LanguageContext';
+import placesAr from '../data/translations/arabic/places.json';
+import placesEn from '../data/translations/English/places_en.json';
+import placesFr from '../data/translations/French/places_fr.json';
+import placesDe from '../data/translations/german/places_de.json';
 
 if (typeof window !== 'undefined') {
   if (maplibregl.getRTLTextPluginStatus() === 'unavailable') {
@@ -54,6 +58,13 @@ const MAX_BOUNDS = [
 ];
 
 const TOTAL_MAP_BADGES = 3;
+
+const PLACES_BY_LANGUAGE = {
+  ar: placesAr,
+  en: placesEn,
+  fr: placesFr,
+  de: placesDe
+};
 
 const ERA_COLORS = [
   '#E67E22', // 1. Abraham
@@ -182,27 +193,9 @@ useEffect(() => {
 
   useEffect(() => {
     setMounted(true);
-    const loadMapData = async () => {
-      setIsLoading(true);
-      try {
-        const res = await fetch(`${API_MAPS_URL}/?task=places&lang=${language}`);
-        if (!res.ok) throw new Error("Failed to fetch map data");
-        const data = await res.json();
-
-        if (Array.isArray(data)) {
-          setAllPlaces(data);
-        } else {
-          setAllPlaces([]);
-        }
-      } catch (error) {
-        console.error("Error loading map data via internal API:", error);
-        setAllPlaces([]);
-      } finally {
-        setIsLoading(false);
-      }
-    };
-    loadMapData();
-  }, [language, API_MAPS_URL]);
+    setAllPlaces(PLACES_BY_LANGUAGE[language] || placesAr);
+    setIsLoading(false);
+  }, [language]);
 
   const handleEraSelection = async (era) => {
     setSelectedEra(era);

@@ -13,6 +13,8 @@ import { Sparkles, User, Share2, Search, X, PenLine } from 'lucide-react';
 import { useBadge } from '../context/BadgeContext';
 import { useLanguage } from '../context/LanguageContext';
 import { StorageService, KEYS } from '../../lib/storage';
+import { getPlanProgress } from '../../lib/studyPlanProgress';
+import LoadingScreen from '../../components/LoadingScreen';
 
 const staticPlans = studyPlansData.plans;
 
@@ -44,10 +46,11 @@ const normalizeArabic = (text) => {
 export default function StudyPlans() {
   const router = useRouter();
   const { triggerBadgeUnlock } = useBadge();
-  const { strings, dir, language } = useLanguage();
+  const { strings, dir, language, allBookNames } = useLanguage();
   const [activeFilter, setActiveFilter] = useState(strings.studyPlans.filters.all);
   const [searchQuery, setSearchQuery] = useState('');
   const [completionData, setCompletionData] = useState({});
+  const [completedChapters, setCompletedChapters] = useState({});
   const [customPlans, setCustomPlans] = useState({});
   const [sharedPlans, setSharedPlans] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -102,10 +105,11 @@ export default function StudyPlans() {
     let startedCount = 0;
 
     Object.values(allPlans).forEach(plan => {
-      const doneDays = Object.values(plan.completedDays || {}).filter(d => d.isCompleted).length;
-      totalPlanDays += doneDays;
-      if (doneDays > 0) startedCount++;
-      if (plan.completionPercentage === 100) finishedCount++;
+      const basePlan = plan.readings ? plan : staticPlans.find(item => String(item.id) === String(plan.id));
+      const progress = getPlanProgress({ ...basePlan, ...plan }, userData.completedChapters || {}, allBookNames);
+      totalPlanDays += progress.daysDone;
+      if (progress.daysDone > 0) startedCount++;
+      if (progress.percent === 100) finishedCount++;
     });
 
     const dayMilestones = [
@@ -185,6 +189,7 @@ export default function StudyPlans() {
             const data = docSnap.data();
             setCompletionData(data.completedPlans || {});
             setCustomPlans(data.customPlans || {});
+            setCompletedChapters(data.completedChapters || {});
             checkPlanBadges(data);
           }
           setLoading(false);
@@ -192,11 +197,13 @@ export default function StudyPlans() {
       } else {
         const localCompletion = await StorageService.get(KEYS.COMPLETED_PLANS) || await StorageService.get('local_completed_plans') || {};
         const localCustom = await StorageService.get(KEYS.CUSTOM_PLANS) || await StorageService.get('local_custom_plans') || {};
+        const localChapters = await StorageService.get(KEYS.COMPLETED_CHAPTERS) || {};
         const localBadges = await StorageService.get(KEYS.LOCAL_BADGES) || await StorageService.get('local_badges') || [];
 
         setCompletionData(localCompletion);
         setCustomPlans(localCustom);
-        checkPlanBadges({ completedPlans: localCompletion, customPlans: localCustom, badges: localBadges });
+        setCompletedChapters(localChapters);
+        checkPlanBadges({ completedPlans: localCompletion, customPlans: localCustom, completedChapters: localChapters, badges: localBadges });
         setLoading(false);
       }
     });
@@ -317,7 +324,7 @@ export default function StudyPlans() {
     });
   }, [customPlans, sharedPlans, completionData, activeFilter, searchQuery, strings, availableStaticPlans]);
 
-  if (loading) return <div className={styles.container}><div className={styles.loading}>{strings.common.loading}</div></div>;
+  if (loading) return <LoadingScreen message={strings.common.loading} />;
 
   return (
     <div className={styles.container}>
@@ -370,12 +377,11 @@ export default function StudyPlans() {
             const isAIPlan = plan.creationMethod === 'ai'
               || (plan.isCustom && !isManualPlan)
               || (isSharedPlan && !isManualPlan && sourcePlanId.startsWith('ai_'));
-            const progress = plan.isCustom 
-              ? { percent: plan.completionPercentage || 0, done: Object.values(plan.completedDays || {}).filter(d => d.isCompleted).length }
-              : {
-                  percent: completionData[plan.id]?.completionPercentage || 0,
-                  done: Object.values(completionData[plan.id]?.completedDays || {}).filter(d => d.isCompleted).length
-                };
+            const progressPlan = plan.isCustom
+              ? plan
+              : { ...plan, ...(completionData[plan.id] || {}) };
+            const calculatedProgress = getPlanProgress(progressPlan, completedChapters, allBookNames);
+            const progress = { percent: calculatedProgress.percent, done: calculatedProgress.daysDone };
 
             const hasStarted = progress.done > 0;
             const isPersonalCopy = plan.isCustom || (plan.isShared && plan.readings);

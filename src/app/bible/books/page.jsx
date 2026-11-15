@@ -8,6 +8,7 @@ import React, {
 } from "react";
 
 import styles from "./books.module.css";
+import LoadingScreen from "../../../components/LoadingScreen";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useLanguage } from "../../context/LanguageContext";
 
@@ -337,9 +338,7 @@ export default function BooksPage() {
   return (
     <Suspense
       fallback={
-        <div className={styles.loading}>
-          {strings.common.loading}
-        </div>
+        <LoadingScreen message={strings.common.loading} />
       }
     >
       <BooksContent />

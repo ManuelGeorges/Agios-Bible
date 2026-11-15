@@ -33,8 +33,11 @@ import { useBadge } from './context/BadgeContext';
 import BibleBookSelector from '../components/BibleBookSelector';
 import { getCairoDate, getCairoDateInfo, getCairoYesterday, getCairoIsoString } from '../lib/dateUtils';
 import { useLanguage } from './context/LanguageContext';
+import { renderArabicText } from '../lib/renderArabicText';
+import { useBibleReadingSettings } from '../lib/useBibleReadingSettings';
 
 import { StorageService, KEYS } from '../lib/storage';
+import { getPlanProgress } from '../lib/studyPlanProgress';
 import { syncLocalDataToFirebase } from '../lib/SyncService';
 import { openExternalLink, fetchWithTimeout } from '../lib/utils';
 import { languageManager } from '../services/languageManager';
@@ -103,6 +106,7 @@ const FOLDER_MAP = {
 
 const LandingPage = () => {
     const { language, strings, allBookNames, formatNumber, dir } = useLanguage();
+    const readingSettings = useBibleReadingSettings(language);
     const router = useRouter();
     const { theme, setTheme } = useTheme();
     const [mounted, setMounted] = useState(false);
@@ -179,25 +183,17 @@ const LandingPage = () => {
         }
     }, [unlockBadge]);
 
-    const calculatePlanStats = useCallback((planOrId, isCustom, customPlanData, completionData) => {
-        let completedDays = {};
-        let totalDays = 0;
+    const calculatePlanStats = useCallback((planOrId, isCustom, customPlanData, completionData, completedChapters = {}) => {
+        const basePlan = isCustom && customPlanData
+            ? customPlanData
+            : (typeof planOrId === 'object' ? planOrId : staticPlans.find(p => String(p.id) === String(planOrId)));
+        const planId = basePlan?.id ?? planOrId;
+        const progressData = isCustom
+            ? (customPlanData || basePlan)
+            : { ...basePlan, ...(completionData?.[planId] || {}) };
 
-        if (isCustom && customPlanData) {
-            completedDays = customPlanData.completedDays || {};
-            totalDays = customPlanData.readings?.length || 0;
-        } else {
-            const plan = typeof planOrId === 'object' ? planOrId : staticPlans.find(p => p.id === planOrId);
-            totalDays = plan?.readings?.length || 0;
-            const planId = plan?.id || planOrId;
-            completedDays = completionData?.[planId]?.completedDays || {};
-        }
-
-        const daysDone = Object.values(completedDays).filter(d => d.isCompleted || d === true).length;
-        const percent = totalDays > 0 ? Math.round((daysDone / totalDays) * 100) : 0;
-
-        return { daysDone, totalDays, percent };
-    }, []);
+        return getPlanProgress(progressData, completedChapters, allBookNames);
+    }, [allBookNames]);
 
 // Cache داخل نفس جلسة التطبيق لمنع إعادة تحميل نفس المحتوى
 const dailyContentCache = new globalThis.Map();
@@ -523,7 +519,7 @@ useEffect(() => {
 
                         const activeStatic = (language === 'ar' ? staticPlans : [])
                             .map(plan => {
-                                const stats = calculatePlanStats(plan, false, null, serverComp);
+                                const stats = calculatePlanStats(plan, false, null, serverComp, data.completedChapters || {});
                                 return { ...plan, stats };
                             })
                             .filter(p => p.stats.daysDone >= 1 && p.stats.percent < 100);
@@ -531,7 +527,7 @@ useEffect(() => {
                         const activeCustom = Object.values(customPlans)
                             .filter(p => p.language === language || (!p.language && language === 'ar'))
                             .map(plan => {
-                                const stats = calculatePlanStats(plan, true, plan, null);
+                                const stats = calculatePlanStats(plan, true, plan, null, data.completedChapters || {});
                                 return { ...plan, isCustom: true, stats };
                             })
                             .filter(p => p.stats.daysDone >= 1 && p.stats.percent < 100);
@@ -540,7 +536,7 @@ useEffect(() => {
                             .filter(p => p.type === 'shared' || p.isShared)
                             .filter(p => p.language === language || (!p.language && language === 'ar'))
                             .map(plan => {
-                                const stats = calculatePlanStats(plan, true, plan, null);
+                                const stats = calculatePlanStats(plan, true, plan, null, data.completedChapters || {});
                                 return { ...plan, stats };
                             })
                             .filter(p => p.stats.daysDone >= 1 && p.stats.percent < 100);
@@ -616,7 +612,7 @@ useEffect(() => {
 
                 const activeStatic = (language === 'ar' ? staticPlans : [])
                     .map(plan => {
-                        const stats = calculatePlanStats(plan, false, null, localStaticCompletion);
+                        const stats = calculatePlanStats(plan, false, null, localStaticCompletion, localChapters);
                         return { ...plan, stats };
                     })
                     .filter(p => p.stats.daysDone >= 1 && p.stats.percent < 100);
@@ -624,7 +620,7 @@ useEffect(() => {
                 const activeCustom = Object.values(localCustomPlans)
                     .filter(p => p.language === language || (!p.language && language === 'ar'))
                     .map(plan => {
-                        const stats = calculatePlanStats(plan, true, plan, null);
+                        const stats = calculatePlanStats(plan, true, plan, null, localChapters);
                         return { ...plan, isCustom: true, stats };
                     })
                     .filter(p => p.stats.daysDone >= 1 && p.stats.percent < 100);
@@ -633,7 +629,7 @@ useEffect(() => {
                     .filter(p => p.type === 'shared' || p.isShared)
                     .filter(p => p.language === language || (!p.language && language === 'ar'))
                     .map(plan => {
-                        const stats = calculatePlanStats(plan, true, plan, null);
+                        const stats = calculatePlanStats(plan, true, plan, null, localChapters);
                         return { ...plan, stats };
                     })
                     .filter(p => p.stats.daysDone >= 1 && p.stats.percent < 100);
@@ -1246,11 +1242,17 @@ useEffect(() => {
                     {isDailyLoading ? <div className={styles.skeletonText} /> : dailyVerse ? (
                         <>
                             <p className={styles.verseText} style={{
-                                backgroundColor: favouriteVerses[dailyVerseKey]?.color ? `${favouriteVerses[dailyVerseKey].color}66` : 'transparent',
+                                ...readingSettings.textStyle,
+                                backgroundColor: favouriteVerses[dailyVerseKey]?.color
+                                    ? `${favouriteVerses[dailyVerseKey].color}66`
+                                    : readingSettings.palette.backgroundColor,
+                                color: readingSettings.palette.color,
                                 borderRadius: '8px',
-                                padding: '4px'
+                                padding: readingSettings.readingTheme === 'default' ? '4px' : '12px'
                             }}>
-                                "{dailyVerse?.verse}"
+                                "{language === 'ar'
+                                    ? renderArabicText(dailyVerse?.verse)
+                                    : dailyVerse?.verse}"
                             </p>
                             <span className={styles.verseRef}>{formattedDailyRef}</span>
                             <div className={styles.verseActions}>

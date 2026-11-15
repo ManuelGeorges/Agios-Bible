@@ -2,6 +2,8 @@ import { doc, getDoc, updateDoc, increment, arrayUnion, setDoc } from "firebase/
 import { db, auth } from "./firebase";
 import { StorageService, KEYS } from "./storage";
 import { App } from '@capacitor/app';
+import allBookNames from '../app/data/bookNames.json';
+import { getPlanProgress } from './studyPlanProgress';
 
 const activeSyncs = new Map();
 
@@ -16,8 +18,8 @@ export const syncLocalDataToFirebase = async (user) => {
                 const remoteData = userSnap.exists() ? userSnap.data() : {};
 
         const localStats = await StorageService.getLocalStats();
-        const localCompletedPlans = await StorageService.get('local_completed_plans') || {};
-        const localCustomPlans = await StorageService.get('local_custom_plans') || {};
+        const localCompletedPlans = await StorageService.get(KEYS.COMPLETED_PLANS) || await StorageService.get('local_completed_plans') || {};
+        const localCustomPlans = await StorageService.get(KEYS.CUSTOM_PLANS) || await StorageService.get('local_custom_plans') || {};
         const localHistory = await StorageService.get('points_history') || [];
         const localAnswered = await StorageService.get('answered_questions') || {};
         const localBadges = localStats.badges || [];
@@ -28,6 +30,36 @@ export const syncLocalDataToFirebase = async (user) => {
         const localLastRead = await StorageService.get(KEYS.LAST_READ);
 
         const updates = {};
+
+        const mergePlanProgress = (remotePlan = {}, localPlan = {}) => {
+            const completedDays = { ...(remotePlan.completedDays || {}) };
+            Object.entries(localPlan.completedDays || {}).forEach(([day, status]) => {
+                const remoteStatus = completedDays[day];
+                if (status === true || status?.isCompleted === true) {
+                    completedDays[day] = remoteStatus === true || remoteStatus?.isCompleted === true
+                        ? { ...remoteStatus, ...status, isCompleted: true }
+                        : status;
+                } else if (!remoteStatus) {
+                    completedDays[day] = status;
+                }
+            });
+
+            const mergedPlan = { ...remotePlan, ...localPlan, completedDays };
+            const readings = Array.isArray(mergedPlan.readings) ? mergedPlan.readings : [];
+            if (readings.length > 0) {
+                mergedPlan.completionPercentage = getPlanProgress(
+                    mergedPlan,
+                    { ...(remoteData.completedChapters || {}), ...localChapters },
+                    allBookNames
+                ).percent;
+            } else {
+                mergedPlan.completionPercentage = Math.max(
+                    Number(remotePlan.completionPercentage) || 0,
+                    Number(localPlan.completionPercentage) || 0
+                );
+            }
+            return mergedPlan;
+        };
 
         // 1. مزامنة النقاط
         if (localStats.points > 0) {
@@ -86,10 +118,16 @@ export const syncLocalDataToFirebase = async (user) => {
 
         // 6. مزامنة الخطط والأصحاحات
         Object.keys(localCompletedPlans).forEach(planId => {
-            updates[`completedPlans.${planId}`] = localCompletedPlans[planId];
+            updates[`completedPlans.${planId}`] = mergePlanProgress(
+                remoteData.completedPlans?.[planId],
+                localCompletedPlans[planId]
+            );
         });
         Object.keys(localCustomPlans).forEach(planId => {
-            updates[`customPlans.${planId}`] = localCustomPlans[planId];
+            updates[`customPlans.${planId}`] = mergePlanProgress(
+                remoteData.customPlans?.[planId],
+                localCustomPlans[planId]
+            );
         });
         Object.keys(localChapters).forEach(chId => {
             updates[`completedChapters.${chId}`] = localChapters[chId];
@@ -134,6 +172,8 @@ export const syncLocalDataToFirebase = async (user) => {
             await StorageService.save('answered_questions', {});
             await StorageService.save('local_completed_plans', {});
             await StorageService.save('local_custom_plans', {});
+            await StorageService.save(KEYS.COMPLETED_PLANS, {});
+            await StorageService.save(KEYS.CUSTOM_PLANS, {});
             await StorageService.save(KEYS.LOCAL_BADGES, []);
             await StorageService.save('local_badges', []);
             await StorageService.save(KEYS.COMPLETED_CHAPTERS, {});

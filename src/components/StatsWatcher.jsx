@@ -8,6 +8,11 @@ import { useBadge } from '../app/context/BadgeContext';
 import { getCairoDate, getCairoDateInfo, getCairoIsoString } from '../lib/dateUtils';
 import { Device } from '@capacitor/device';
 import { Capacitor } from '@capacitor/core';
+import studyPlansData from '../app/studyPlans/studyPlansData.json';
+import allBookNames from '../app/data/bookNames.json';
+import { getPlanProgress } from '../lib/studyPlanProgress';
+
+const staticPlans = studyPlansData.plans;
 
 export default function StatsWatcher() {
   const pathname = usePathname();
@@ -145,12 +150,14 @@ export default function StatsWatcher() {
 
         let totalPlanDays = 0;
         let finishedCount = 0;
-        let startedCount = Object.keys(allPlans).length;
+        let startedCount = 0;
 
-        Object.values(allPlans).forEach(plan => {
-          const doneDays = Object.values(plan.completedDays || {}).filter(d => d.isCompleted).length;
-          totalPlanDays += doneDays;
-          if (plan.completionPercentage === 100) finishedCount++;
+        Object.entries(allPlans).forEach(([planId, plan]) => {
+          const basePlan = plan.readings ? plan : staticPlans.find(item => String(item.id) === String(plan.id || planId));
+          const progress = getPlanProgress({ ...basePlan, ...plan }, data.completedChapters || {}, allBookNames);
+          totalPlanDays += progress.daysDone;
+          if (progress.daysDone > 0) startedCount++;
+          if (progress.percent === 100) finishedCount++;
         });
 
         const planStreakBadges = checkPlanStreakBadges(totalPlanDays);

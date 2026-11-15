@@ -262,6 +262,13 @@
   width: 100%;
   max-width: 100%;
 
+  --reading-surface-bg: transparent;
+  --reading-text-color: var(--color-text-primary);
+  --reading-number-bg: var(--color-accent);
+  --reading-number-color: #fff;
+  --reading-surface-padding: 0;
+  --reading-surface-radius: 0;
+
   box-sizing: border-box;
 
   margin: 0;
@@ -284,6 +291,42 @@
   position: relative;
 
   z-index: 1;
+}
+
+.verseContainer[data-reading-theme="warm"] {
+  --reading-surface-bg: #fff9ed;
+  --reading-text-color: #2d2418;
+  --reading-number-bg: #684615;
+  --reading-number-color: #fff;
+  --reading-surface-padding: 16px;
+  --reading-surface-radius: 14px;
+}
+
+.verseContainer[data-reading-theme="sepia"] {
+  --reading-surface-bg: #f3e7d0;
+  --reading-text-color: #322719;
+  --reading-number-bg: #63431d;
+  --reading-number-color: #fff;
+  --reading-surface-padding: 16px;
+  --reading-surface-radius: 14px;
+}
+
+.verseContainer[data-reading-theme="dark"] {
+  --reading-surface-bg: #121820;
+  --reading-text-color: #f2f5f8;
+  --reading-number-bg: #ffd166;
+  --reading-number-color: #111;
+  --reading-surface-padding: 16px;
+  --reading-surface-radius: 14px;
+}
+
+.verseContainer[data-reading-theme="high-contrast"] {
+  --reading-surface-bg: #000;
+  --reading-text-color: #fff;
+  --reading-number-bg: #ffeb3b;
+  --reading-number-color: #000;
+  --reading-surface-padding: 16px;
+  --reading-surface-radius: 14px;
 }
 
 /* ========================================
@@ -388,13 +431,19 @@
   font-weight:
     var(--bible-font-weight, normal);
 
-  line-height: 1.9;
+  line-height: var(--bible-line-height, 1.9);
 
-  color: var(--color-text-primary);
+  color: var(--reading-text-color, var(--color-text-primary));
 
   unicode-bidi: isolate;
 
-  letter-spacing: normal;
+  letter-spacing: var(--bible-letter-spacing, 0px);
+}
+
+.verseText:dir(rtl),
+.verseTextParallel:dir(rtl) {
+  letter-spacing: 0;
+  word-spacing: var(--bible-letter-spacing, 0px);
 }
 
 /* ========================================
@@ -773,9 +822,9 @@
   justify-content: center;
 
   background:
-    var(--color-accent);
+    var(--reading-number-bg, var(--color-accent));
 
-  color: #fff;
+  color: var(--reading-number-color, #fff);
 
   font-size: 0.68em;
 
@@ -821,6 +870,15 @@
   display: block;
 
   text-align: start;
+}
+
+.versesParagraph,
+.versesList {
+  box-sizing: border-box;
+  padding: var(--reading-surface-padding, 0);
+  border-radius: var(--reading-surface-radius, 0);
+  background-color: var(--reading-surface-bg, transparent);
+  color: var(--reading-text-color, var(--color-text-primary));
 }
 
 .inlineVerse {
@@ -1267,6 +1325,10 @@
 .verseTextParallel {
   font-size: var(--main-font-size);
 
+  letter-spacing: var(--bible-letter-spacing, 0px);
+
+  line-height: var(--bible-line-height, 1.8);
+
   font-family:
     var(--bible-font-family, inherit);
 
@@ -1275,10 +1337,8 @@
 
   opacity: 0.95;
 
-  line-height: 1.8;
-
   color:
-    var(--color-text-primary);
+    var(--reading-text-color, var(--color-text-primary));
 }
 
 @media (max-width: 600px) {

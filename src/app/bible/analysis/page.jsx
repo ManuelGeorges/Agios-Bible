@@ -11,6 +11,7 @@ import React, {
 import { useSearchParams } from 'next/navigation';
 
 import styles from './analysis.module.css';
+import LoadingScreen from '../../../components/LoadingScreen';
 
 import {
   Sparkles,
@@ -1945,7 +1946,7 @@ function AnalysisContent() {
 
 export default function AnalysisPage() {
   return (
-    <Suspense fallback={<div>Loading...</div>}>
+    <Suspense fallback={<LoadingScreen message="جارٍ تجهيز التحليل" />}>
       <AnalysisContent />
     </Suspense>
   );

@@ -16,8 +16,11 @@ import { Share } from '@capacitor/share';
 import { Capacitor } from '@capacitor/core';
 import { kv, CACHE_KEYS } from '../../lib/kv';
 import { useLanguage } from '../context/LanguageContext';
+import LoadingScreen from '../../components/LoadingScreen';
 import { StorageService, KEYS } from '../../lib/storage';
 import { languageManager } from '../../services/languageManager';
+import { renderArabicText } from '../../lib/renderArabicText';
+import { useBibleReadingSettings } from '../../lib/useBibleReadingSettings';
 
 const API_BASE_URL = 'https://www.agiosbible.com';
 
@@ -126,6 +129,7 @@ function CustomSelect({ label, options, value, onChange, placeholder }) {
 
 function SearchContent() {
   const { language, strings, bookNames: bookNamesData, formatNumber, dir } = useLanguage();
+  const readingSettings = useBibleReadingSettings(language);
   const [user, setUser] = useState(null);
   const { triggerBadgeUnlock } = useBadge();
   const searchParams = useSearchParams();
@@ -733,7 +737,13 @@ function SearchContent() {
   };
 
   const renderHighlightedText = (text, highlight, verseColor) => {
-    if (!highlight || !text) return <span style={{ backgroundColor: verseColor ? `${verseColor} 66` : 'transparent' }}>{text}</span>;
+    if (!highlight || !text) {
+      return (
+        <span style={{ backgroundColor: verseColor ? `${verseColor}66` : 'transparent' }}>
+          {language === 'ar' ? renderArabicText(text) : text}
+        </span>
+      );
+    }
 
     const normalizedHighlight = language === 'ar' ? normalizeArabicText(highlight) : normalizeText(highlight);
     let regex;
@@ -777,7 +787,13 @@ function SearchContent() {
             isMatch = normalizedP === normalizedHighlight;
           }
 
-          return isMatch ? <span key={i} className={styles.highlight}>{p}</span> : p;
+          const renderedPart = language === 'ar'
+            ? renderArabicText(p)
+            : p;
+
+          return isMatch
+            ? <span key={i} className={styles.highlight}>{renderedPart}</span>
+            : <React.Fragment key={i}>{renderedPart}</React.Fragment>;
         })}
       </span>
     );
@@ -1110,7 +1126,10 @@ function SearchContent() {
           setSelectedVerses(prev => isSelected ? prev.filter(sv => `${sv.book_index}-${sv.chapter}-${sv.verse}` !== vId) : [...prev, v]);
         }}
       >
-        <div className={styles.verseText}>
+        <div
+          className={styles.verseText}
+          style={{ ...readingSettings.textStyle, ...readingSettings.surfaceStyle }}
+        >
           <span className={styles.verseNumber}>{formatNumber(v.verse + 1)}</span>
           {searchType !== 'semantic'
             ? renderHighlightedText(v.text, searchQuery, savedVerse?.color)
@@ -1315,7 +1334,7 @@ function SearchContent() {
         )}
 
         <div ref={resultsRef}>
-          {isLoading ? <div className={styles.loading}>{strings.search.loading_wait}</div> : (
+          {isLoading ? <LoadingScreen message={strings.search.loading_wait} compact /> : (
             ((searchType === 'semantic' ? displaySemanticResults.length > 0 : searchResults.length > 0) || searchQuery || selectedTestament || selectedBookIndex !== '') && (
               <div className={styles.resultsWrapper}>
 
@@ -1434,7 +1453,7 @@ function SearchContent() {
 export default function BibleSearchPage() {
   const { strings } = useLanguage();
   return (
-    <Suspense fallback={<div>{strings.common.loading}</div>}>
+    <Suspense fallback={<LoadingScreen message={strings.common.loading} />}>
       <SearchContent />
     </Suspense>
   );

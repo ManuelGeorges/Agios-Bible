@@ -8,6 +8,7 @@ import React, {
 } from "react";
 
 import styles from "./chapters.module.css";
+import LoadingScreen from "../../../components/LoadingScreen";
 
 import {
   useSearchParams,
@@ -334,11 +335,7 @@ function ChaptersContent() {
 
   if (!book) {
     return (
-      <main className={styles.container}>
-        <div className={styles.loading}>
-          {strings.common.loading}
-        </div>
-      </main>
+      <LoadingScreen message={strings.common.loading} />
     );
   }
 

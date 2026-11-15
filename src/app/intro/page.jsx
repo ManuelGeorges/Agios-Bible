@@ -6,6 +6,7 @@ import { onAuthStateChanged } from 'firebase/auth';
 import { auth } from '../../lib/firebase';
 import styles from './intro.module.css';
 import { useLanguage } from '../context/LanguageContext';
+import LoadingScreen from '../../components/LoadingScreen';
 
 export default function IntroPage() {
   const router = useRouter();
@@ -41,11 +42,7 @@ export default function IntroPage() {
   }, [router]);
 
   if (loading) {
-    return (
-      <div className={styles.container} style={{display: 'flex', justifyContent: 'center', alignItems: 'center'}}>
-        <div className={styles.loading}>{strings.common.loading}</div>
-      </div>
-    );
+    return <LoadingScreen message={strings.common.loading} fullScreen />;
   }
 
   return (

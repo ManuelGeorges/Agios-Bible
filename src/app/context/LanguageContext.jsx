@@ -19,6 +19,10 @@ import { KeepAwake } from "@capacitor-community/keep-awake";
 import { toast } from "react-hot-toast";
 
 import allBookNames from "../data/bookNames.json";
+import arabicTranslations from "../data/translations/arabic/ar.json";
+import englishTranslations from "../data/translations/English/en.json";
+import frenchTranslations from "../data/translations/French/fr.json";
+import germanTranslations from "../data/translations/german/de.json";
 import { languageManager } from "../../services/languageManager";
 
 const LanguageContext = createContext(null);
@@ -28,6 +32,13 @@ const FOLDER_MAP = {
     en: "English",
     de: "german",
     fr: "French"
+};
+
+const BUNDLED_TRANSLATIONS = {
+    ar: arabicTranslations,
+    en: englishTranslations,
+    fr: frenchTranslations,
+    de: germanTranslations
 };
 
 const BIBLE_FILE_MAP = {
@@ -43,8 +54,6 @@ const SHARED_FILES = [
         fileName: "dailyVerses.json"
     }
 ];
-
-const getMainFile = (lang) => `${lang}.json`;
 
 const getAuxFiles = (lang) => {
     const folder = FOLDER_MAP[lang] || "arabic";
@@ -67,7 +76,7 @@ const getAuxFiles = (lang) => {
 
 // Must be LONGER than the worst case in languageManager
 // (3s manifest + 10s file download = 13s), otherwise this
-// timeout fires while a valid download is still running.
+// timeout fires while a valid data-file download is still running.
 const FILE_REQUEST_TIMEOUT = 15000;
 
 const UPDATE_CHECK_INTERVAL = 5 * 60 * 1000;
@@ -209,102 +218,18 @@ export function LanguageProvider({ children }) {
     const updateCheckRunningRef = useRef(false);
     const lastUpdateCheckRef = useRef(0);
 
-    // Lets long-lived callbacks (the manager subscription) read the
-    // current language without being re-created on every change.
-    const languageRef = useRef(language);
-
-    useEffect(() => {
-        languageRef.current = language;
-    }, [language]);
-
     // =====================================================
-    // Bundled Arabic fallback
-    // =====================================================
-
-    const loadBundledArabic = useCallback(async () => {
-        try {
-            const fallback = await import(
-                "../data/translations/arabic/ar.json"
-            );
-
-            return fallback.default || fallback;
-        } catch (error) {
-            console.error("Bundled Arabic translation failed:", error);
-
-            throw error;
-        }
-    }, []);
-
-    // =====================================================
-    // Load translations
+    // Bundled UI translations
     // =====================================================
 
     const loadTranslations = useCallback(
-        async (lang, options = {}) => {
-            const { allowBundledFallback = true } = options;
-
-            const folder = FOLDER_MAP[lang] || "arabic";
-            const mainFile = getMainFile(lang);
-
-            try {
-                const data = await getCachedFile(folder, mainFile);
-
-                if (!data) {
-                    throw new Error("Main language data is empty");
-                }
-
-                setStrings(data);
-
-                return data;
-            } catch (error) {
-                console.error("Error loading language:", error);
-
-                if (lang === "ar" && allowBundledFallback) {
-                    const data = await loadBundledArabic();
-
-                    setStrings(data);
-
-                    return data;
-                }
-
-                throw error;
-            }
+        async (lang) => {
+            const data = BUNDLED_TRANSLATIONS[lang] || BUNDLED_TRANSLATIONS.ar;
+            setStrings(data);
+            return data;
         },
-        [loadBundledArabic]
+        []
     );
-
-    // =====================================================
-    // Initial Arabic startup
-    //
-    // FIX: previously Arabic ALWAYS used the bundled copy and never
-    // saw remote updates. Now we use the downloaded local copy when one
-    // exists (fast, no network) and fall back to the bundled one.
-    // =====================================================
-
-    const initializeArabic = useCallback(async () => {
-        const folder = FOLDER_MAP.ar;
-        const mainFile = getMainFile("ar");
-
-        try {
-            const local = await languageManager.getLocalCopy(folder, mainFile);
-
-            if (local) {
-                fileCache.set(getFileCacheKey(folder, mainFile), local);
-
-                setStrings(local);
-
-                return local;
-            }
-        } catch (error) {
-            console.warn("Local Arabic copy unavailable, using bundle:", error);
-        }
-
-        const bundled = await loadBundledArabic();
-
-        setStrings(bundled);
-
-        return bundled;
-    }, [loadBundledArabic]);
 
     // =====================================================
     // Background auxiliary prefetch
@@ -333,9 +258,8 @@ export function LanguageProvider({ children }) {
     // =====================================================
     // Subscribe to language manager events
     //
-    // FIX: finished background downloads were never applied.
-    // Now a downloaded file refreshes the RAM cache and, if it is the
-    // current language's main file, the UI strings too.
+    // Non-bundled files (Bible content, questions, etc.) still use the
+    // language manager's local cache and remote updates.
     // =====================================================
 
     useEffect(() => {
@@ -349,15 +273,6 @@ export function LanguageProvider({ children }) {
 
             if (event.type === "updated" && event.data) {
                 fileCache.set(key, event.data);
-
-                const currentLang = languageRef.current;
-
-                if (
-                    event.folder === (FOLDER_MAP[currentLang] || "arabic") &&
-                    event.fileName === getMainFile(currentLang)
-                ) {
-                    setStrings(event.data);
-                }
             }
         });
 
@@ -381,8 +296,8 @@ export function LanguageProvider({ children }) {
 
             try {
                 // -----------------------------------------
-                // Read ALL local settings first (synchronous), so they are
-                // applied even if translation loading fails afterwards.
+                // Read ALL local settings first (synchronous), before loading
+                // the selected bundled UI translation.
                 // -----------------------------------------
 
                 const rawLang = localStorage.getItem("app_lang");
@@ -424,14 +339,7 @@ export function LanguageProvider({ children }) {
                 // Translations
                 // -----------------------------------------
 
-                if (langToLoad === "ar") {
-                    // Never make first startup depend on R2/manifest/CORS.
-                    await initializeArabic();
-                } else {
-                    // Other languages use their local/R2 source, protected
-                    // by the timeout.
-                    await loadTranslations(langToLoad);
-                }
+                await loadTranslations(langToLoad);
 
                 if (cancelled) {
                     return;
@@ -452,16 +360,6 @@ export function LanguageProvider({ children }) {
                         prefetchAuxFiles(langToLoad);
                         prefetchSharedFiles();
 
-                        // Non-Arabic main files already schedule their own
-                        // background update through languageManager.getFile.
-                        // Arabic starts from local/bundled data, so schedule it.
-                        if (langToLoad === "ar") {
-                            languageManager.updateFileInBackground(
-                                FOLDER_MAP.ar,
-                                getMainFile("ar")
-                            );
-                        }
-
                         return languageManager.init();
                     })
                     .catch((error) => {
@@ -474,21 +372,16 @@ export function LanguageProvider({ children }) {
                 console.error("Language initialization error:", error);
 
                 // -----------------------------------------
-                // FIX: the old catch checked a stale `language`
-                // (always "ar" on first render), so a German user whose
-                // load failed ended up with language="de", dir="ltr" and
-                // Arabic strings. Now the language switches to "ar" along
-                // with the fallback strings.
-                //
-                // `app_lang` is NOT overwritten, so the saved language is
-                // retried on the next launch.
+                // Use the selected locale's bundled data if initialization
+                // encounters an unexpected error; never substitute Arabic
+                // strings while keeping a different UI language selected.
                 // -----------------------------------------
 
                 try {
-                    const fallback = await loadBundledArabic();
+                    const fallback = BUNDLED_TRANSLATIONS[langToLoad] || BUNDLED_TRANSLATIONS.ar;
 
                     if (!cancelled) {
-                        setLanguage("ar");
+                        setLanguage(langToLoad);
                         setStrings(fallback);
                     }
                 } catch (fallbackError) {
@@ -507,11 +400,9 @@ export function LanguageProvider({ children }) {
             cancelled = true;
         };
     }, [
-        initializeArabic,
         loadTranslations,
         prefetchAuxFiles,
-        prefetchSharedFiles,
-        loadBundledArabic
+        prefetchSharedFiles
     ]);
 
     // =====================================================
@@ -593,12 +484,6 @@ export function LanguageProvider({ children }) {
             if (!manifest) {
                 return;
             }
-
-            // Main translation
-            await updateIfStale(
-                FOLDER_MAP[language] || "arabic",
-                getMainFile(language)
-            );
 
             // Auxiliary + shared files (native only), one at a time
             if (Capacitor.isNativePlatform()) {
@@ -768,10 +653,6 @@ export function LanguageProvider({ children }) {
 
             languageChangeRef.current = true;
 
-            const folder = FOLDER_MAP[newLang];
-            const mainFile = getMainFile(newLang);
-            const key = getFileCacheKey(folder, mainFile);
-
             const apply = (data) => {
                 localStorage.setItem("app_lang", newLang);
 
@@ -782,62 +663,7 @@ export function LanguageProvider({ children }) {
             };
 
             try {
-                // ---------------------------------------
-                // Do we already have it locally?
-                // ---------------------------------------
-
-                let hasLocal = fileCache.has(key);
-
-                if (!hasLocal) {
-                    try {
-                        hasLocal = await languageManager.hasLocalCopy(folder, mainFile);
-                    } catch {
-                        hasLocal = false;
-                    }
-                }
-
-                // ---------------------------------------
-                // Arabic without a downloaded copy: use the bundled one
-                // (works offline) and fetch updates in the background.
-                // ---------------------------------------
-
-                if (!hasLocal && newLang === "ar") {
-                    apply(await loadBundledArabic());
-
-                    languageManager.updateFileInBackground(folder, mainFile);
-
-                    return;
-                }
-
-                // ---------------------------------------
-                // Not local -> a download is required
-                // ---------------------------------------
-
-                if (
-                    !hasLocal &&
-                    typeof navigator !== "undefined" &&
-                    !navigator.onLine
-                ) {
-                    toast.error(
-                        strings?.common?.internet_required ||
-                            INTERNET_REQUIRED_FALLBACK
-                    );
-
-                    return;
-                }
-
-                // Local copy (fast) or remote download (with timeout)
-                const data = await getCachedFile(folder, mainFile);
-
-                if (!data) {
-                    throw new Error("Language file is empty");
-                }
-
-                apply(data);
-
-                if (hasLocal) {
-                    void languageManager.refreshManifest().catch(() => {});
-                }
+                apply(BUNDLED_TRANSLATIONS[newLang] || BUNDLED_TRANSLATIONS.ar);
             } catch (error) {
                 console.error("Change Language Error:", error);
 
@@ -855,7 +681,7 @@ export function LanguageProvider({ children }) {
                 languageChangeRef.current = false;
             }
         },
-        [language, strings, prefetchAuxFiles, loadBundledArabic]
+        [language, strings, prefetchAuxFiles]
     );
 
     // =====================================================

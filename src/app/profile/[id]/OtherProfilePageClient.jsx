@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import styles from '../profile.module.css';
 import { useLanguage } from '../../context/LanguageContext';
+import LoadingScreen from '../../../components/LoadingScreen';
 
 const OtherProfilePageClient = () => {
   const { id } = useParams();
@@ -48,7 +49,7 @@ const OtherProfilePageClient = () => {
     fetchUserData();
   }, [id]);
 
-  if (loading) return <div className={styles.loading}>{strings?.common?.loading}</div>;
+  if (loading) return <LoadingScreen message={strings?.common?.loading} />;
   if (error || !userData) return <div className={styles.error}>{error || 'Not Found'}</div>;
 
   // Check if profile is private

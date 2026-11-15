@@ -12,6 +12,8 @@
   --bible-font-size: 18px;
   --bible-font-family: 'Cairo', sans-serif;
   --bible-font-weight: 400;
+  --bible-letter-spacing: 0px;
+  --bible-line-height: 1.9;
 
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);

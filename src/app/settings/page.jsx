@@ -19,6 +19,7 @@ import { auth, db, getFirebaseRemoteConfig } from '../../lib/firebase';
 import { fetchAndActivate, getBoolean } from 'firebase/remote-config';
 import styles from './Settings.module.css'
 import { useLanguage } from '../context/LanguageContext';
+import { renderArabicText } from '../../lib/renderArabicText';
 
 const fontOptions = [
   // Arabic Fonts
@@ -71,6 +72,9 @@ const Settings = () => {
   const [mounted, setMounted] = useState(false)
   const [isNative, setIsNative] = useState(false)
   const [fontSize, setFontSize] = useState(18)
+  const [letterSpacing, setLetterSpacing] = useState(0)
+  const [lineHeight, setLineHeight] = useState(1.9)
+  const [readingTheme, setReadingTheme] = useState('default')
   const [fontFamily, setFontFamily] = useState('Cairo')
   const [fontWeight, setFontWeight] = useState(400)
   const [versePerLine, setVersePerLine] = useState(false)
@@ -129,6 +133,31 @@ const Settings = () => {
       const size = parseInt(savedSize)
       setFontSize(size)
       document.documentElement.style.setProperty('--bible-font-size', size + 'px')
+
+      const savedLetterSpacing = parseFloat(
+        localStorage.getItem('bibleLetterSpacing') || '0'
+      )
+      setLetterSpacing(savedLetterSpacing)
+      document.documentElement.style.setProperty(
+        '--bible-letter-spacing',
+        `${savedLetterSpacing}px`
+      )
+
+      const savedLineHeight = parseFloat(
+        localStorage.getItem('bibleLineHeight') || '1.9'
+      )
+      setLineHeight(savedLineHeight)
+      document.documentElement.style.setProperty(
+        '--bible-line-height',
+        savedLineHeight.toString()
+      )
+
+      const savedReadingTheme = localStorage.getItem('bibleReadingTheme') || 'default'
+      const validReadingThemes = ['default', 'warm', 'sepia', 'dark', 'high-contrast']
+      const initialReadingTheme = validReadingThemes.includes(savedReadingTheme)
+        ? savedReadingTheme
+        : 'default'
+      setReadingTheme(initialReadingTheme)
 
       // Each language has its own saved font
       const fontStorageKey = `bibleFontFamily_${currentLang}`;
@@ -286,6 +315,37 @@ const Settings = () => {
       newSize + 'px'
     )
 
+    window.dispatchEvent(new Event('storage'))
+  }
+
+  const updateLetterSpacing = (spacing) => {
+    const newSpacing = Math.max(-1, Math.min(3, Math.round(spacing * 10) / 10))
+
+    setLetterSpacing(newSpacing)
+    localStorage.setItem('bibleLetterSpacing', newSpacing.toString())
+    document.documentElement.style.setProperty(
+      '--bible-letter-spacing',
+      `${newSpacing}px`
+    )
+
+    window.dispatchEvent(new Event('storage'))
+  }
+
+  const updateLineHeight = (height) => {
+    const newHeight = Math.max(1.6, Math.min(3, Math.round(height * 10) / 10))
+
+    setLineHeight(newHeight)
+    localStorage.setItem('bibleLineHeight', newHeight.toString())
+    document.documentElement.style.setProperty(
+      '--bible-line-height',
+      newHeight.toString()
+    )
+    window.dispatchEvent(new Event('storage'))
+  }
+
+  const updateReadingTheme = (nextTheme) => {
+    setReadingTheme(nextTheme)
+    localStorage.setItem('bibleReadingTheme', nextTheme)
     window.dispatchEvent(new Event('storage'))
   }
 
@@ -564,6 +624,45 @@ const Settings = () => {
           />
           {strings.settings.bible.title}
         </h2>
+
+        <div className={styles.fontControlGroup}>
+          <div className={styles.settingInfo} style={{ marginBottom: '15px' }}>
+            <span className={styles.settingLabel}>
+              <Palette size={20} className={styles.iconPrimary} />
+              {strings.settings.bible.reading_background}
+            </span>
+            <p className={styles.subText}>
+              {strings.settings.bible.reading_background_desc}
+            </p>
+          </div>
+
+          <div className={styles.readingThemeGrid} role="group" aria-label={strings.settings.bible.reading_background}>
+            {[
+              { id: 'default', color: 'var(--color-bg-start)', foreground: 'var(--color-text-primary)' },
+              { id: 'warm', color: '#fff9ed', foreground: '#2d2418' },
+              { id: 'sepia', color: '#f3e7d0', foreground: '#322719' },
+              { id: 'dark', color: '#121820', foreground: '#f2f5f8' },
+              { id: 'high-contrast', color: '#000000', foreground: '#ffffff' }
+            ].map(option => (
+              <button
+                key={option.id}
+                type="button"
+                className={`${styles.readingThemeOption} ${readingTheme === option.id ? styles.activeReadingTheme : ''}`}
+                onClick={() => updateReadingTheme(option.id)}
+                aria-pressed={readingTheme === option.id}
+              >
+                <span
+                  className={styles.readingThemeSwatch}
+                  style={{ backgroundColor: option.color, color: option.foreground }}
+                  aria-hidden="true"
+                >
+                  Aa
+                </span>
+                <span>{strings.settings.bible[`reading_theme_${option.id.replace('-', '_')}`]}</span>
+              </button>
+            ))}
+          </div>
+        </div>
 
         {parallelLanguage === null && (
           <div className={styles.settingItem}>
@@ -854,7 +953,8 @@ const Settings = () => {
             style={{
               fontSize: `${fontSize}px`,
               fontFamily: currentFontValue,
-              fontWeight: fontWeight
+              fontWeight: fontWeight,
+              lineHeight: lineHeight
             }}
           >
             {(versePerLine || parallelLanguage !== null) ? (
@@ -907,6 +1007,119 @@ const Settings = () => {
                 updateFontSize(fontSize + 1)
               }
               disabled={fontSize >= 40}
+            >
+              +
+            </button>
+          </div>
+        </div>
+
+        <div className={styles.fontControlGroup} style={{ marginTop: '20px' }}>
+          <div className={styles.settingInfo} style={{ marginBottom: '15px' }}>
+            <span className={styles.settingLabel}>
+              <LayoutList size={20} className={styles.iconPrimary} />
+              {strings.settings.bible.line_spacing.replace(
+                '{height}',
+                lineHeight.toFixed(1)
+              )}
+            </span>
+            <p className={styles.subText}>
+              {strings.settings.bible.line_spacing_desc}
+            </p>
+          </div>
+
+          <div className={styles.fontPreview} style={{ lineHeight }}>
+            {strings.settings.bible.preview.line_1}<br />
+            {strings.settings.bible.preview.line_2}
+          </div>
+
+          <div className={styles.controlsWrapper}>
+            <input
+              type="range"
+              min="1.6"
+              max="3"
+              step="0.1"
+              value={lineHeight}
+              onChange={(e) => updateLineHeight(parseFloat(e.target.value))}
+              className={styles.slider}
+              aria-label={strings.settings.bible.line_spacing.replace(
+                '{height}',
+                lineHeight.toFixed(1)
+              )}
+            />
+          </div>
+        </div>
+
+        <div
+          className={styles.fontControlGroup}
+          style={{ marginTop: '20px' }}
+        >
+          <div
+            className={styles.settingInfo}
+            style={{ marginBottom: '15px' }}
+          >
+            <span className={styles.settingLabel}>
+              <CaseSensitive
+                size={20}
+                className={styles.iconPrimary}
+              />
+              {strings.settings.bible.letter_spacing.replace(
+                '{spacing}',
+                letterSpacing.toFixed(1)
+              )}
+            </span>
+          </div>
+
+          <div
+            className={styles.fontPreview}
+            style={{
+              fontSize: `${fontSize}px`,
+              fontFamily: currentFontValue,
+              fontWeight: fontWeight,
+              letterSpacing: currentLang === 'ar' ? 0 : `${letterSpacing}px`,
+              wordSpacing: currentLang === 'ar' ? `${letterSpacing}px` : undefined,
+              direction: dir
+            }}
+          >
+            {currentLang === 'ar'
+              ? renderArabicText(
+                  strings.settings.bible.preview.line_1
+                )
+              : strings.settings.bible.preview.line_1}
+          </div>
+
+          <div className={styles.controlsWrapper}>
+            <button
+              className={styles.stepBtn}
+              onClick={() => updateLetterSpacing(letterSpacing - 0.1)}
+              disabled={letterSpacing <= -1}
+              aria-label="Decrease letter spacing"
+            >
+              −
+            </button>
+
+            <div className={styles.sliderContainer}>
+              <input
+                type="range"
+                min="-1"
+                max="3"
+                step="0.1"
+                value={letterSpacing}
+                onChange={(e) =>
+                  updateLetterSpacing(parseFloat(e.target.value))
+                }
+                className={styles.slider}
+                aria-label={strings.settings.bible.letter_spacing.replace(
+                  '{spacing}',
+                  letterSpacing.toFixed(1)
+                )}
+              />
+            </div>
+
+            <button
+              className={styles.stepBtn}
+              onClick={() => updateLetterSpacing(letterSpacing + 0.1)}
+              disabled={letterSpacing >= 3}
+              aria-label="Increase letter spacing"
             >
               +
             </button>

@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { ChevronRight, Clock, Trash2, ArrowRight, BookOpen, ChevronLeft } from 'lucide-react';
 import { StorageService, KEYS } from '../../../lib/storage';
 import { useLanguage } from '../../context/LanguageContext';
+import LoadingScreen from '../../../components/LoadingScreen';
 
 const HistoryPage = () => {
     const { strings, formatNumber, dir } = useLanguage();
@@ -29,7 +30,7 @@ const HistoryPage = () => {
         }
     };
 
-    if (isLoading) return <div className={styles.loading}>{strings.common.loading}</div>;
+    if (isLoading) return <LoadingScreen message={strings.common.loading} />;
 
     return (
         <div className={`${styles.container} ${dir === 'rtl' ? styles.rtl : styles.ltr}`} dir={dir}>
