@@ -11,6 +11,7 @@ import { Capacitor } from '@capacitor/core';
 import { StorageService, KEYS } from '../lib/storage';
 import { useLanguage } from '../app/context/LanguageContext';
 import StreakCelebration from './StreakCelebration/StreakCelebration';
+import { markChristmasChallengeDay } from '../lib/christmasChallenge';
 
 const auth = typeof window !== 'undefined' ? getAuth() : null;
 
@@ -173,6 +174,11 @@ export default function UserTracker() {
 
         if (Capacitor.isNativePlatform() && window.AgiosScannerNative?.updateUserStats) {
           window.AgiosScannerNative.updateUserStats(nativeStats?.streak || 0, null, nativeStats?.points || 0);
+        }
+
+        // تتبع تحدي عيد الميلاد (يوم تسجيل دخول واحد لكل تاريخ)
+        if (user) {
+          await markChristmasChallengeDay(user, 'login', today);
         }
 
       } catch (error) {

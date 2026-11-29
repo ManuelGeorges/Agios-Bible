@@ -93,7 +93,8 @@
       "plans": "Study Plans",
       "competitions": "Competitions",
       "favorites": "Favorites",
-      "widgets": "Widgets"
+      "widgets": "Widgets",
+      "nativity": "Nativity Journey 🌟"
     },
     "badges_section": "Your Badges & Achievements",
     "badges_all": "All Badges",
@@ -144,7 +145,19 @@
       "badge_unlocked": " Congratulations! You unlocked: {badgeName}",
       "good_morning": "Good morning {userName}! +10 points ",
       "welcome_back": "Welcome back! Today's streak: {streak}"
-    }
+    },
+    "home_quick_link": "Nativity Journey 🌟",
+    "home_season_badge": "Nativity Fast & Feast Season 🌟",
+    "home_title_active": "The Nativity fasting atmosphere is active ✨ Happy Feast!",
+    "home_title": "Experience the joy of the Nativity Fast and Feast in Agios",
+    "home_desc_active": "Enjoy the shining spiritual theme, Bethlehem's star, and blessed prophecies awaiting the Savior",
+    "home_desc": "Activate the festive theme with Bethlehem colors, falling stars, and golden glow",
+    "home_calendar": "December Calendar Journey (31 Days)",
+    "home_theme_title": "Switch the Nativity theme",
+    "home_theme_enabled": "Theme enabled 🌟",
+    "home_theme_enable": "Enable theme",
+    "home_theme_toast": "The Nativity Fast theme is now enabled 🌟 Happy Feast!",
+    "home_theme_dark_toast": "Switched to dark theme"
   },
   "widgets": {
     "title": "Widgets",
@@ -172,6 +185,48 @@
     },
     "success_toast": "The system will now ask you to confirm adding the tool"
   },
+  "nativity": {
+    "badge": "December Journey to the Manger (31 Days)",
+    "title": "December Journey to the Manger",
+    "subtitle": "31 days of readings, prophecies, and patristic reflections awaiting the Nativity of Christ",
+    "countdown_label": "Countdown to Feast of the Nativity (January 7)",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Mins",
+    "seconds": "Secs",
+    "progress_title": "Your December Journey Progress",
+    "days_of_31": "{done} / {total} days ({percent}%)",
+    "finished_journey": "🎉 Congratulations on completing the whole journey!",
+    "keep_going": "Read daily to reach the Holy Manger by God's grace",
+    "points_earned": "+{points} XP Points",
+    "grid_title": "Daily Calendar (Dec 1 - 31)",
+    "today_reflection": "Today's Reflection (Dec {day})",
+    "starts_dec1": "Challenge starts Dec 1 🌟",
+    "today_label": "Today",
+    "day_label": "Day {day}",
+    "test_mode_notice": "Testing Mode: Days temporarily unlocked for review 🧪",
+    "source_ref": "Source: {source}",
+    "reading_ref": "Today's Reading: {ref}",
+    "read_passage": "Read Passage",
+    "reflection_title": "Daily Reflection",
+    "prayer_title": "Daily Prayer & Practice",
+    "mark_completed": "I have read & reflected today (+25 XP)",
+    "completed_success": "Completed successfully today ⭐",
+    "share_thought": "Share Reflection",
+    "open_book": "Open {book} {chapter}",
+    "open_bible": "Open the Holy Bible",
+    "toast_unlocked_on": "This day unlocks on {date} God willing 🌟",
+    "toast_starts_dec1": "The journey starts on {date} God willing 🌟",
+    "toast_completed": "Blessed! You completed Day {day} reflection 🌟",
+    "toast_uncompleted": "Day uncompleted",
+    "toast_copied": "Verse and reflection copied successfully!",
+    "month_december": "December",
+    "close_label": "Close",
+    "aria_day": "Day {day}: {title}",
+    "verse_hint": "Tap to read the full chapter in the Holy Bible",
+    "share_dialog_title": "Share today's reflection",
+    "share_suffix": "December Journey reflections in Agios Bible 🌟"
+  },
   "settings": {
     "title": "Settings",
     "language": "App Language",
@@ -179,7 +234,8 @@
       "title": "App Appearance",
       "light": "Light",
       "dark": "Dark",
-      "system": "System"
+      "system": "System",
+      "nativity": "Nativity & Christmas 🌟"
     },
     "bible": {
       "title": "Verse Settings",
@@ -497,7 +553,8 @@
     "private_profile_desc": "Hide your profile from others",
     "private_account_title": "This account is private",
     "private_account_message": "The owner of this account prefers to keep their achievements private.",
-    "no_badges_yet": "No badges yet"
+    "no_badges_yet": "No badges yet",
+    "invited_friends": "Invited friends"
   },
   "points": {
     "title": "Points & Achievements",
@@ -1062,5 +1119,15 @@
   "metadata": {
     "title": "Official Site | Agios Bible",
     "description": "Integrated Bible website with advanced features like search, interactive maps, study plans, and competitions."
+  },
+  "challenge_badges": {
+    "login28": { "name": "Star of Consistency", "desc": "Sign in and interact on at least 28 of 31 challenge days.", "action": "Sign in" },
+    "quiz28": { "name": "Star of Wisdom", "desc": "Answer the daily question correctly on at least 28 days.", "action": "Open today's quiz" },
+    "referral20": { "name": "Star of Invitation", "desc": "Invite 20 successfully registered users through your link.", "action": "Invite a friend" },
+    "message28": { "name": "Star of the Message", "desc": "Read the daily verse or message on at least 28 days.", "action": "Read daily verse" },
+    "ai50": { "name": "Star of Intelligence", "desc": "Use Agios AI successfully 50 times.", "action": "Open Agios AI" },
+    "annotations50": { "name": "Star of Reflection", "desc": "Highlight 50 verses and write a personal reflection for each one.", "action": "Highlight a verse" },
+    "plan15": { "name": "Star of the Plan", "desc": "Complete a study plan of at least 15 days at 100%.", "action": "Open study plans" },
+    "chosen_star": { "name": "The Chosen Star", "desc": "Complete all seven challenge badges.", "action": "View progress" }
   }
 }

@@ -7,7 +7,7 @@ export const metadata = {
     title: 'Favorites | Agios Bible',
     description: 'Save and access your favorite Bible verses in one convenient place.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/favourites',
+    url: 'https://agios-bible.com/favourites',
     siteName: 'Agios Bible',
     locale: 'en_US',
   },

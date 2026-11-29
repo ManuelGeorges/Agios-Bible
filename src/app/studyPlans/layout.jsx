@@ -5,7 +5,7 @@ export const metadata = {
     title: 'Reading Plans | Agios Bible',
     description: 'Explore guided Bible reading plans designed for daily, weekly, and thematic study.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/studyPlans',
+    url: 'https://agios-bible.com/studyPlans',
     siteName: 'Agios Bible',
     locale: 'en_US',
   },

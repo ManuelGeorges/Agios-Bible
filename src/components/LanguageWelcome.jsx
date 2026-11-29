@@ -3,7 +3,7 @@
 import React from 'react';
 import { useLanguage } from '../app/context/LanguageContext';
 import { useTheme } from 'next-themes';
-import { Sun, Moon } from 'lucide-react';
+import { Sun, Moon, Sparkles } from 'lucide-react';
 import styles from './LanguageWelcome.module.css';
 
 const languages = [

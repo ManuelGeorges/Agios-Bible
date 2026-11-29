@@ -18,6 +18,7 @@ import { syncLocalDataToFirebase } from '../../lib/SyncService';
 import styles from './login.module.css';
 import { Apple } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { bindPendingReferral, ensureReferralCode } from '../../lib/referrals';
 
 const LoginPage = () => {
   const { strings, dir } = useLanguage();
@@ -65,6 +66,8 @@ const LoginPage = () => {
       }
     } catch (err) { console.error("Firestore Sync Error:", err); }
     await syncLocalDataToFirebase(user);
+    await ensureReferralCode(user);
+    await bindPendingReferral(user);
   };
 
   // وظيفة لضمان مزامنة نسخة الـ JS SDK مع الدخول النيتيف (Native)

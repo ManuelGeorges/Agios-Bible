@@ -144,920 +144,986 @@
       "badge_unlocked": " Herzlichen Glückwunsch! Du hast freigeschaltet: {badgeName}",
       "good_morning": "Guten Morgen {userName}! +10 Punkte ",
       "welcome_back": "Willkommen zurück! Heutiger Streak: {streak}"
-    }
-  },
-  "widgets": {
-    "title": "Widgets",
-    "subtitle": "Füge deine wichtigsten Infos zu deinem Startbildschirm hinzu für schnellen Zugriff",
-    "add_to_home": "Zum Startbildschirm hinzufügen",
-    "android_only": "Diese Funktion ist nun sowohl für Android- als auch für iOS-Benutzer verfügbar",
-    "how_to_ios": "Um ein Widget auf dem iPhone hinzuzufügen, drücke lange auf den Startbildschirm und wähle Agios Bible",
-    "items": {
-      "verse": {
-        "title": "Vers des Tages",
-        "desc": "Ein ermutigender Vers, der sich jeden Tag automatisch ändert"
+    },
+    "home_quick_link": "Nativitätsreise 🌟",
+    "home_season_badge": "Zeit der Geburtsfastenzeit und des Geburtsfestes 🌟",
+    "home_title_active": "Die festliche Weihnachtsatmosphäre ist aktiviert ✨ Frohes Fest!",
+    "home_title": "Erlebe die Freude der Geburtsfastenzeit und des Geburtsfestes in Agios",
+    "home_desc_active": "Genieße das strahlende geistliche Thema, den Stern von Bethlehem und die gesegneten Prophezeiungen",
+    "home_desc": "Aktiviere das festliche Thema mit Bethlehem-Farben, Sternen und goldenem Glanz",
+    "home_calendar": "Dezember-Reise (31 Tage)",
+    "home_theme_title": "Geburtstags-Thema wechseln",
+    "home_theme_enabled": "Thema aktiviert 🌟",
+    "home_theme_enable": "Thema aktivieren",
+    "home_theme_toast": "Das Thema der Geburtsfastenzeit ist aktiviert 🌟 Frohes Fest!",
+    "home_theme_dark_toast": "Dunkles Thema wurde aktiviert",
+    "widgets": {
+      "title": "Widgets",
+      "subtitle": "Füge deine wichtigsten Infos zu deinem Startbildschirm hinzu für schnellen Zugriff",
+      "add_to_home": "Zum Startbildschirm hinzufügen",
+      "android_only": "Diese Funktion ist nun sowohl für Android- als auch für iOS-Benutzer verfügbar",
+      "how_to_ios": "Um ein Widget auf dem iPhone hinzuzufügen, drücke lange auf den Startbildschirm und wähle Agios Bible",
+      "items": {
+        "verse": {
+          "title": "Vers des Tages",
+          "desc": "Ein ermutigender Vers, der sich jeden Tag automatisch ändert"
+        },
+        "question": {
+          "title": "Frage des Tages",
+          "desc": "Schnelle tägliche Herausforderungen und Fragen"
+        },
+        "studyPlan": {
+          "title": "Leseplan",
+          "desc": "Verfolge deinen Fortschritt im aktuellen Leseplan"
+        },
+        "points": {
+          "title": "Meine Punkte & Streak",
+          "desc": "Überwache deine Punkte und aufeinanderfolgenden Interaktionstage"
+        }
       },
-      "question": {
-        "title": "Frage des Tages",
-        "desc": "Schnelle tägliche Herausforderungen und Fragen"
+      "success_toast": "Das System wird dich nun bitten, das Hinzufügen des Tools zu bestätigen"
+    },
+    "nativity": {
+      "badge": "Dezember-Reise zur Krippe (31 Tage)",
+      "title": "Dezember-Reise zur Krippe",
+      "subtitle": "31 Tage mit Lesungen, Prophezeiungen und patristischen Meditationen im Warten auf Christi Geburt",
+      "countdown_label": "Countdown zum Geburtsfest Christi (7. Januar)",
+      "days": "Tage",
+      "hours": "Std.",
+      "minutes": "Min.",
+      "seconds": "Sek.",
+      "progress_title": "Ihr Fortschritt auf der Dezember-Reise",
+      "days_of_31": "{done} / {total} Tage ({percent}%)",
+      "finished_journey": "🎉 Herzlichen Glückwunsch zum Abschluss der gesamten Reise!",
+      "keep_going": "Lesen Sie täglich, um durch Gottes Gnade die heilige Krippe zu erreichen",
+      "points_earned": "+{points} XP-Punkte",
+      "grid_title": "Tageskalender (1. - 31. Dez.)",
+      "today_reflection": "Heutige Betrachtung ({day}. Dez.)",
+      "starts_dec1": "Herausforderung beginnt am 1. Dez. 🌟",
+      "today_label": "Heute",
+      "day_label": "Tag {day}",
+      "test_mode_notice": "Testmodus: Tage vorübergehend zur Überprüfung freigeschaltet 🧪",
+      "source_ref": "Quelle: {source}",
+      "reading_ref": "Heutige Lesung: {ref}",
+      "read_passage": "Abschnitt lesen",
+      "reflection_title": "Heutige Betrachtung",
+      "prayer_title": "Tägliches Gebet & Übung",
+      "mark_completed": "Heute gelesen & meditiert (+25 XP)",
+      "completed_success": "Heute erfolgreich abgeschlossen ⭐",
+      "share_thought": "Betrachtung teilen",
+      "open_book": "{book} {chapter} öffnen",
+      "open_bible": "Heilige Schrift öffnen",
+      "toast_unlocked_on": "Dieser Tag wird am {date} freigeschaltet 🌟",
+      "toast_starts_dec1": "Die Reise beginnt am {date} 🌟",
+      "toast_completed": "Gesegnet! Sie haben die Betrachtung für Tag {day} abgeschlossen 🌟",
+      "toast_uncompleted": "Tag als unvollständig markiert",
+      "toast_copied": "Vers und Betrachtung erfolgreich kopiert!",
+      "month_december": "Dezember",
+      "close_label": "Schließen",
+      "aria_day": "Tag {day}: {title}",
+      "verse_hint": "Tippen, um das vollständige Kapitel in der Heiligen Schrift zu lesen",
+      "share_dialog_title": "Heutige Betrachtung teilen",
+      "share_suffix": "Betrachtungen zur Dezember-Reise in Agios Bible 🌟"
+    },
+    "settings": {
+      "title": "Einstellungen",
+      "language": "App-Sprache",
+      "appearance": {
+        "title": "App-Erscheinungsbild",
+        "light": "Hell",
+        "dark": "Dunkel",
+        "system": "System",
+        "nativity": "Weihnachten & Nativität 🌟"
       },
-      "studyPlan": {
-        "title": "Leseplan",
-        "desc": "Verfolge deinen Fortschritt im aktuellen Leseplan"
+      "bible": {
+        "title": "Vers-Einstellungen",
+        "verse_per_line": "Jeder Vers in einer neuen Zeile",
+        "verse_per_line_desc": "Text als Liste statt als Absatz anzeigen",
+        "show_tashkeel": "Taschkil anzeigen (Vokalisierung)",
+        "show_tashkeel_desc": "Text mit oder ohne Diakritika anzeigen",
+        "parallel_language": "Parallelsprache (Nebeneinander)",
+        "parallel_language_desc": "Eine weitere Übersetzung neben dem Haupttext anzeigen",
+        "none": "Aus",
+        "font_type": "Schriftart (Arabisch)",
+        "font_weight": "Schriftstärke ({weight})",
+        "font_size": "Schriftgröße beim Lesen ({size}px)",
+        "letter_spacing": "Buchstaben- und Wortabstand ({spacing}px)",
+        "reading_background": "Lesehintergrund",
+        "reading_background_desc": "Wählen Sie angenehme Farben oder einen stärkeren Kontrast für bessere Lesbarkeit.",
+        "reading_theme_default": "Standard",
+        "reading_theme_warm": "Warm",
+        "reading_theme_sepia": "Sepia",
+        "reading_theme_dark": "Dunkel",
+        "reading_theme_high_contrast": "Hoher Kontrast",
+        "line_spacing": "Zeilenabstand ({height})",
+        "line_spacing_desc": "Vergrößern Sie den Abstand zwischen Zeilen, damit Sie leichter weiterlesen können.",
+        "keep_app_awake": "App-Bildschirm wach halten",
+        "keep_app_awake_desc": "Verhindert das Ausschalten des Bildschirms in allen App-Bereichen",
+        "keep_bible_awake": "Bibel-Bildschirm wach halten",
+        "keep_bible_awake_desc": "Verhindert das Ausschalten des Bildschirms nur beim Lesen",
+        "preview": {
+          "line_1": "1 So werden die Verse aussehen",
+          "line_2": "2 Wenn die Option 'Jeder Vers in einer neuen Zeile' aktiviert ist",
+          "paragraph": "1 So werden Verse im kontinuierlichen Absatzsystem aussehen, bei dem Zahlen nebeneinander erscheinen."
+        }
       },
-      "points": {
-        "title": "Meine Punkte & Streak",
-        "desc": "Überwache deine Punkte und aufeinanderfolgenden Interaktionstage"
+      "notifications": {
+        "title": "Benachrichtigungen",
+        "master_label": "Benachrichtigungen aktivieren",
+        "alert_time": "Alarmzeit:",
+        "verse": {
+          "title": "Vers des Tages",
+          "desc": "Täglich einen ermutigenden Vers erhalten"
+        },
+        "question": {
+          "title": "Frage des Tages",
+          "desc": "Tägliche Herausforderungen und Wettbewerbe"
+        },
+        "study_plans": {
+          "title": "Leseplan-Erinnerung",
+          "desc": "Erinnerung an verbleibende täliche Lesungen"
+        },
+        "streak": {
+          "title": "Streak-Schutz-Alarm",
+          "desc": "Erinnerung vor Tagesende, um deinen Streak zu halten"
+        },
+        "app_suggestions": {
+          "title": "App-Vorschläge & Funktionen",
+          "desc": "Erfahre mehr über neue Agios-Funktionen"
+        },
+        "updates": {
+          "title": "Update-Benachrichtigungen",
+          "desc": "Benachrichtigung, wenn eine neue Version der App verfügbar ist"
+        }
+      },
+      "account": {
+        "title": "Kontoverwaltung",
+        "desc": "Verwalte hier dein Konto. Bitte beachte, dass das Verlieren des Kontos alle deine Daten dauerhaft löscht.",
+        "logout": "Abmelden",
+        "delete_account": "Konto dauerhaft löschen",
+        "delete_confirm": "Bist du sicher, dass du dein Konto dauerhaft löschen möchtest? Diese Aktion kann nicht rückgängig gemacht werden und alle deine Daten werden aus der Cloud gelöscht.",
+        "fresh_login_required": "Aus Sicherheitsgründen erfordert das Löschen des Kontos eine aktuelle Anmeldung. Bitte melde dich ab, melde dich erneut an und versuche es noch einmal.",
+        "delete_success": "Konto und Daten erfolgreich gelöscht.",
+        "delete_error": "Beim Löschen des Kontos ist ein Fehler aufgetreten. Bitte versuche es später noch einmal.",
+        "reauth_required": "Sicherheitssitzung abgelaufen. Bitte melde dich erneut an und versuche es noch einmal."
+      },
+      "sync": {
+        "title": "Synchronisierung & Cloud",
+        "desc": "Melde dich jetzt an, um deinen Fortschritt, deine Notizen und deine Punkte zu sichern und sie auf allen deinen Geräten zu synchronisieren.",
+        "login_button": "Anmelden zum Synchronisieren"
+      },
+      "permission_modal": {
+        "title": "Benachrichtigungen aktivieren",
+        "desc": "Bitte aktiviere die Benachrichtigungen in den Telefenneinstellungen, um tägliche Inhalte zu erhalten."
       }
     },
-    "success_toast": "Das System wird dich nun bitten, das Hinzufügen des Tools zu bestätigen"
-  },
-  "settings": {
-    "title": "Einstellungen",
-    "language": "App-Sprache",
-    "appearance": {
-      "title": "App-Erscheinungsbild",
-      "light": "Hell",
-      "dark": "Dunkel",
-      "system": "System"
+    "about": {
+      "title": "Über die Agios App",
+      "tagline": "\"Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege\" (Ps 119,105)",
+      "story": {
+        "title": "Geschichte & Ziel",
+        "p1": "Das Agios-Projekt wurde mit der Vision gestartet, eine anspruchsvolle digitale Erfahrung für das Bibelstudium zu bieten. Die Anfangsphase begann mit der Teilnahme am St.-Markus-Verkündigungsfestival in Alexandria, wo das Projekt innovative technische Lösungen wie eine fortgeschrittene linguistische Suche, interaktive Karten heiliger Stätten und eine moderne Benutzeroberfläche anstrebte.",
+        "p2": "Nach dem Erfolg in den frühen Stadien wurde die Plattform weiterentwickelt, um eine umfassende Referenz zu werden, die tägliche Lernwerkzeuge und moderne technische Funktionen kombiniert und den Bedürfnissen von Jugendlichen und Studenten im digitalen Zeitalter gerecht wird."
+      },
+      "developer": {
+        "title": "Über den Entwickler",
+        "desc": "Das Agios-System wurde von Manuel Georges entwickelt, einem Softwareentwickler, der sich auf den Aufbau innovativer Web- und Mobilanwendungen im Dienste der Kirche spezialisiert hat.",
+        "portfolio": "Portfolio"
+      },
+      "vision": {
+        "title": "Unsere Vision",
+        "desc": "Die Vision von Agios ist es, eine technische Brücke zu sein, die Generationen mit dem Wort Gottes verbindet, indem moderne Werkzeuge verwendet werden, um biblische Inhalte attraktiv und vereinfacht zu präsentieren, unter voller Einhaltung des rechtgräubigen orthodoxen Glaubens."
+      },
+      "thanks": {
+        "title": "Danksagungen",
+        "priest_name": "Ehrw. Pfr. Athanasius",
+        "priest_desc": "Wir sprechen {name} unseren tiefsten Dank und unsere Liebe für seine ständige väterliche Fürsorge für diese Arbeit von Anfang an aus.",
+        "priest_abraam_name": "Hochehrwürden Pfr. Abraam Emil",
+        "priest_abraam_desc": "Wir sprechen {name} (Generalvikar des Patriarchats in Alexandria) unsere besondere Wertschätzung und unseren tiefen Dank aus für seine große väterliche Unterstützung der Anwendung in den ersten Phasen ihrer Einführung sowie für seine wirksame Hilfe bei ihrer Verbreitung, Finanzierung und Bereitstellung aller materiellen und moralischen Möglichkeiten für den Erfolg dieser Arbeit.",
+        "fcbh": "Ein besonderer Dank geht an 'Faith Comes By Hearing' für die Bereitstellung der wunderbaren Audio-Bibliothek von Herrn Adel Noshy und für ihre kontinuierliche technische Unterstützung.",
+        "church": "Wir danken unserer Heimatkirche, der Erzengel-Michael-Kirche in Mostafa Kamel - Alexandria, für die ständige Unterstützung.",
+        "translations": "Für das Deutsche wird die Luther-Übersetzung verwendet, für das Arabische Smith & Van Dyke, für das Englische die World English Bible und für das Französische Louis Segond. Alle diese Übersetzungen sind Open-Source und gesetzlich zur Verwendung zugelassen.",
+        "general": "Besonderer Dank an alle, die durch technischen oder geistlichen Rat beigetragen haben, und an alle, die diese Arbeit geteilt haben."
+      },
+      "footer": "© 2026 Agios System - Alle Rechte vorbehalten"
     },
     "bible": {
-      "title": "Vers-Einstellungen",
-      "verse_per_line": "Jeder Vers in einer neuen Zeile",
-      "verse_per_line_desc": "Text als Liste statt als Absatz anzeigen",
-      "show_tashkeel": "Taschkil anzeigen (Vokalisierung)",
-      "show_tashkeel_desc": "Text mit oder ohne Diakritika anzeigen",
-      "parallel_language": "Parallelsprache (Nebeneinander)",
-      "parallel_language_desc": "Eine weitere Übersetzung neben dem Haupttext anzeigen",
-      "none": "Aus",
-      "font_type": "Schriftart (Arabisch)",
-      "font_weight": "Schriftstärke ({weight})",
-      "font_size": "Schriftgröße beim Lesen ({size}px)",
-      "letter_spacing": "Buchstaben- und Wortabstand ({spacing}px)",
-      "reading_background": "Lesehintergrund",
-      "reading_background_desc": "Wählen Sie angenehme Farben oder einen stärkeren Kontrast für bessere Lesbarkeit.",
-      "reading_theme_default": "Standard",
-      "reading_theme_warm": "Warm",
-      "reading_theme_sepia": "Sepia",
-      "reading_theme_dark": "Dunkel",
-      "reading_theme_high_contrast": "Hoher Kontrast",
-      "line_spacing": "Zeilenabstand ({height})",
-      "line_spacing_desc": "Vergrößern Sie den Abstand zwischen Zeilen, damit Sie leichter weiterlesen können.",
-      "keep_app_awake": "App-Bildschirm wach halten",
-      "keep_app_awake_desc": "Verhindert das Ausschalten des Bildschirms in allen App-Bereichen",
-      "keep_bible_awake": "Bibel-Bildschirm wach halten",
-      "keep_bible_awake_desc": "Verhindert das Ausschalten des Bildschirms nur beim Lesen",
-      "preview": {
-        "line_1": "1 So werden die Verse aussehen",
-        "line_2": "2 Wenn die Option 'Jeder Vers in einer neuen Zeile' aktiviert ist",
-        "paragraph": "1 So werden Verse im kontinuierlichen Absatzsystem aussehen, bei dem Zahlen nebeneinander erscheinen."
-      }
-    },
-    "notifications": {
-      "title": "Benachrichtigungen",
-      "master_label": "Benachrichtigungen aktivieren",
-      "alert_time": "Alarmzeit:",
-      "verse": {
-        "title": "Vers des Tages",
-        "desc": "Täglich einen ermutigenden Vers erhalten"
+      "title": "Heilige Schrift",
+      "chapter_label": "Kapitel",
+      "ask_agios": "Frag Agios",
+      "loading": "Inhalt wird geladen...",
+      "share_title": "Vers aus der Heiligen Schrift",
+      "share_dialog": "Vers teilen über...",
+      "share_not_supported": "Teilen nicht unterstützt, Text wurde kopiert",
+      "reading_history": "Leseverlauf",
+      "reasons": {
+        "share_verse": "Vers teilen",
+        "copy_verse": "Vers kopieren",
+        "share_verses": "Mehrere Verse teilen",
+        "favourite": "Vers zu Favoriten hinzufügen",
+        "note": "Persönliche Reflexion schreiben",
+        "undo_chapter": "Kapitel-Lesung rückgängig machen",
+        "complete_chapter": "Ganzes Kapitel gelesen"
       },
-      "question": {
-        "title": "Frage des Tages",
-        "desc": "Tägliche Herausforderungen und Wettbewerbe"
+      "toasts": {
+        "copied": "Kopiert",
+        "copied_precise": "Präzise kopiert",
+        "highlighted": "Markiert",
+        "highlight_removed": "Markierung entfernt",
+        "note_saved": "Notiz gespeichert",
+        "plan_day_complete": "Glückwunsch! Heutige Lesungen im Plan abgeschlossen",
+        "plan_all_complete": "Großartig! Du hast den gesamten Leseplan abgeschlossen",
+        "chapter_undo": "Kapitelauswahl aufgehoben",
+        "audio_not_found": "Audio für dieses Kapitel nicht verfügbar",
+        "audio_not_available_lang": "Audio für diese Sprache aktuell nicht verfügbar"
       },
-      "study_plans": {
-        "title": "Leseplan-Erinnerung",
-        "desc": "Erinnerung an verbleibende täliche Lesungen"
+      "tooltips": {
+        "copy": "Kopieren",
+        "image_design": "Bilddesign",
+        "note": "Notiz",
+        "ai_analysis": "KI-Analyse",
+        "text_settings": "Texteinstellungen"
       },
-      "streak": {
-        "title": "Streak-Schutz-Alarm",
-        "desc": "Erinnerung vor Tagesende, um deinen Streak zu halten"
+      "notes": {
+        "title": "Füge deine persönliche Reflexion hinzu",
+        "placeholder": "Schreibe hier, what dein Herz in diesem Vers berührt hat..."
       },
-      "app_suggestions": {
-        "title": "App-Vorschläge & Funktionen",
-        "desc": "Erfahre mehr über neue Agios-Funktionen"
-      },
-      "updates": {
-        "title": "Update-Benachrichtigungen",
-        "desc": "Benachrichtigung, wenn eine neue Version der App verfügbar ist"
-      }
-    },
-    "account": {
-      "title": "Kontoverwaltung",
-      "desc": "Verwalte hier dein Konto. Bitte beachte, dass das Verlieren des Kontos alle deine Daten dauerhaft löscht.",
-      "logout": "Abmelden",
-      "delete_account": "Konto dauerhaft löschen",
-      "delete_confirm": "Bist du sicher, dass du dein Konto dauerhaft löschen möchtest? Diese Aktion kann nicht rückgängig gemacht werden und alle deine Daten werden aus der Cloud gelöscht.",
-      "fresh_login_required": "Aus Sicherheitsgründen erfordert das Löschen des Kontos eine aktuelle Anmeldung. Bitte melde dich ab, melde dich erneut an und versuche es noch einmal.",
-      "delete_success": "Konto und Daten erfolgreich gelöscht.",
-      "delete_error": "Beim Löschen des Kontos ist ein Fehler aufgetreten. Bitte versuche es später noch einmal.",
-      "reauth_required": "Sicherheitssitzung abgelaufen. Bitte melde dich erneut an und versuche es noch einmal."
-    },
-    "sync": {
-      "title": "Synchronisierung & Cloud",
-      "desc": "Melde dich jetzt an, um deinen Fortschritt, deine Notizen und deine Punkte zu sichern und sie auf allen deinen Geräten zu synchronisieren.",
-      "login_button": "Anmelden zum Synchronisieren"
-    },
-    "permission_modal": {
-      "title": "Benachrichtigungen aktivieren",
-      "desc": "Bitte aktiviere die Benachrichtigungen in den Telefenneinstellungen, um tägliche Inhalte zu erhalten."
-    }
-  },
-  "about": {
-    "title": "Über die Agios App",
-    "tagline": "\"Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege\" (Ps 119,105)",
-    "story": {
-      "title": "Geschichte & Ziel",
-      "p1": "Das Agios-Projekt wurde mit der Vision gestartet, eine anspruchsvolle digitale Erfahrung für das Bibelstudium zu bieten. Die Anfangsphase begann mit der Teilnahme am St.-Markus-Verkündigungsfestival in Alexandria, wo das Projekt innovative technische Lösungen wie eine fortgeschrittene linguistische Suche, interaktive Karten heiliger Stätten und eine moderne Benutzeroberfläche anstrebte.",
-      "p2": "Nach dem Erfolg in den frühen Stadien wurde die Plattform weiterentwickelt, um eine umfassende Referenz zu werden, die tägliche Lernwerkzeuge und moderne technische Funktionen kombiniert und den Bedürfnissen von Jugendlichen und Studenten im digitalen Zeitalter gerecht wird."
-    },
-    "developer": {
-      "title": "Über den Entwickler",
-      "desc": "Das Agios-System wurde von Manuel Georges entwickelt, einem Softwareentwickler, der sich auf den Aufbau innovativer Web- und Mobilanwendungen im Dienste der Kirche spezialisiert hat.",
-      "portfolio": "Portfolio"
-    },
-    "vision": {
-      "title": "Unsere Vision",
-      "desc": "Die Vision von Agios ist es, eine technische Brücke zu sein, die Generationen mit dem Wort Gottes verbindet, indem moderne Werkzeuge verwendet werden, um biblische Inhalte attraktiv und vereinfacht zu präsentieren, unter voller Einhaltung des rechtgläubigen orthodoxen Glaubens."
-    },
-    "thanks": {
-      "title": "Danksagungen",
-      "priest_name": "Ehrw. Pfr. Athanasius",
-      "priest_desc": "Wir sprechen {name} unseren tiefsten Dank und unsere Liebe für seine ständige väterliche Fürsorge für diese Arbeit von Anfang an aus.",
-      "priest_abraam_name": "Hochehrwürden Pfr. Abraam Emil",
-      "priest_abraam_desc": "Wir sprechen {name} (Generalvikar des Patriarchats in Alexandria) unsere besondere Wertschätzung und unseren tiefen Dank aus für seine große väterliche Unterstützung der Anwendung in den ersten Phasen ihrer Einführung sowie für seine wirksame Hilfe bei ihrer Verbreitung, Finanzierung und Bereitstellung aller materiellen und moralischen Möglichkeiten für den Erfolg dieser Arbeit.",
-      "fcbh": "Ein besonderer Dank geht an 'Faith Comes By Hearing' für die Bereitstellung der wunderbaren Audio-Bibliothek von Herrn Adel Noshy und für ihre kontinuierliche technische Unterstützung.",
-      "church": "Wir danken unserer Heimatkirche, der Erzengel-Michael-Kirche in Mostafa Kamel - Alexandria, für die ständige Unterstützung.",
-      "translations": "Für das Deutsche wird die Luther-Übersetzung verwendet, für das Arabische Smith & Van Dyke, für das Englische die World English Bible und für das Französische Louis Segond. Alle diese Übersetzungen sind Open-Source und gesetzlich zur Verwendung zugelassen.",
-      "general": "Besonderer Dank an alle, die durch technischen oder geistlichen Rat beigetragen haben, und an alle, die diese Arbeit geteilt haben."
-    },
-    "footer": "© 2026 Agios System - Alle Rechte vorbehalten"
-  },
-  "bible": {
-    "title": "Heilige Schrift",
-    "chapter_label": "Kapitel",
-    "ask_agios": "Frag Agios",
-    "loading": "Inhalt wird geladen...",
-    "share_title": "Vers aus der Heiligen Schrift",
-    "share_dialog": "Vers teilen über...",
-    "share_not_supported": "Teilen nicht unterstützt, Text wurde kopiert",
-    "reading_history": "Leseverlauf",
-    "reasons": {
-      "share_verse": "Vers teilen",
-      "copy_verse": "Vers kopieren",
-      "share_verses": "Mehrere Verse teilen",
-      "favourite": "Vers zu Favoriten hinzufügen",
-      "note": "Persönliche Reflexion schreiben",
-      "undo_chapter": "Kapitel-Lesung rückgängig machen",
-      "complete_chapter": "Ganzes Kapitel gelesen"
-    },
-    "toasts": {
-      "copied": "Kopiert",
-      "copied_precise": "Präzise kopiert",
-      "highlighted": "Markiert",
-      "highlight_removed": "Markierung entfernt",
-      "note_saved": "Notiz gespeichert",
-      "plan_day_complete": "Glückwunsch! Heutige Lesungen im Plan abgeschlossen",
-      "plan_all_complete": "Großartig! Du hast den gesamten Leseplan abgeschlossen",
-      "chapter_undo": "Kapitelauswahl aufgehoben",
-      "audio_not_found": "Audio für dieses Kapitel nicht verfügbar",
-      "audio_not_available_lang": "Audio für diese Sprache aktuell nicht verfügbar"
-    },
-    "tooltips": {
-      "copy": "Kopieren",
-      "image_design": "Bilddesign",
-      "note": "Notiz",
-      "ai_analysis": "KI-Analyse",
-      "text_settings": "Texteinstellungen"
-    },
-    "notes": {
-      "title": "Füge deine persönliche Reflexion hinzu",
-      "placeholder": "Schreibe hier, what dein Herz in diesem Vers berührt hat..."
-    },
-    "chapter_complete_btn": "Kapitel abgeschlossen",
-    "books_title": "Buch auswählen",
-    "testament_ot": "Altes Testament",
-    "testament_nt": "Neues Testament",
-    "search_book": "Nach einem Buch suchen...",
-    "chapters_subtitle": "Wähle das Kapitel, das du lesen möchtest:"
-  },
-  "maps": {
-    "title": "Bibelkarten",
-    "search_placeholder": "Suche nach einem ort oder einer Stadt...",
-    "no_results": "Keine Ergebnisse für deine Suche",
-    "eras_placeholder": "Epochen",
-    "choose_era": "Epoche wählen",
-    "all_eras": "Alle Epochen",
-    "jump_to_place": "Zu Ort springen...",
-    "style_map": "Karte",
-    "style_satellite": "Satellit",
-    "style_topo": "3D Topo",
-    "default_point_book": "Historisches Wahrzeichen",
-    "no_info": "Keine zusätzlichen Informationen für diesen Ort verfügbar.",
-    "read_in_bible": "In der Bibel lesen",
-    "era_names": {
-      "0": "Tage Abrahams",
-      "1": "Exodus & Eroberung",
-      "2": "Richter & Vereinigtes Königreich",
-      "3": "Geteiltes Königreich & Exil",
-      "4": "Nach dem Exil & Altes Testament",
-      "5": "Evangelien",
-      "6": "Frühe Kirche & Missionsreisen"
-    },
-    "points_reason": "Wahrzeichen entdeckt: {name}",
-    "toasts": {
-      "points_earned": "+{amount} Punkte: {reason}"
-    },
-    "error_offline": "3D-Karten erfordern eine Internetverbindung"
-  },
-  "search": {
-    "title": "Bibelsuche",
-    "placeholder_derivatives": "Gib nur ein Wort ein...",
-    "placeholder_default": "Suchwort eingeben...",
-    "button_search": "Jetzt suchen",
-    "type_literal": "Wörtliche Suche",
-    "type_derivatives": "Wurzelsuche (KI)",
-    "type_semantic": "Semantische Suche (KI)",
-    "cooldown_text": "Verfügbar in {time}s",
-    "display_settings": "Anzeigeeinstellungen:",
-    "option_title": "Titel",
-    "option_reason": "Erklärung",
-    "label_testament": "Testament",
-    "testament_all": "Beide Testamente",
-    "testament_ot": "Altes Testament",
-    "testament_nt": "Neues Testament",
-    "label_book": "Buch",
-    "book_all": "Alle Bücher",
-    "label_chapter": "Kapitel",
-    "chapter_all": "Alle",
-    "status_analyzing": "Wort wird linguistisch analysiert...",
-    "status_searching": "Suche in der Heiligen Schrift...",
-    "warning_static_word": "Warnung: Statisches Wort oder Eigenname",
-    "warning_static_word_desc": "Dieses Wort hat im Arabischen keine tatsächlichen Ableitungen. Es wurde nur nach direkten Vorkommen gesuchten.",
-    "ai_verified": "Linguistisch verifiziert durch den intelligenten Agios-Assistenten",
-    "toggle_derivatives_hide": "Wurzeloptionen ausblenden ▲",
-    "toggle_derivatives_show": "Suchwörter anpassen ▼",
-    "extracted_root": "Extrahierte Wurzel:",
-    "select_all": "Alle auswählen",
-    "deselect_all": "Alle abwählen",
-    "loading_wait": "Suche läuft, bitte warten...",
-    "results_count_semantic": "Intelligente Suchergebnisse: {count} Verse",
-    "results_count_default": "Suchergebnisse: {count} Verse",
-    "copy_all": "Alle kopieren",
-    "share_all": "Alle teilen",
-    "selection_copy": "{count} Verse kopieren",
-    "selection_share": "{count} Verse teilen",
-    "selection_fav": "Alle zu Favoriten",
-    "selection_analyze": "Intelligente Analyse",
-    "selection_cancel": "Abbrechen",
-    "copy_group": "Abschnitt kopieren",
-    "share_group": "Abschnitt teilen",
-    "toast_login_required": "Bitte zuerst anmelden",
-    "toast_delete_success": "Markierung gelöscht",
-    "toast_save_success": "Erfolgreich gespeichert",
-    "toast_fav_exists": "Ausgewählte Verse bereits in Favoriten",
-    "toast_fav_added": "{count} Verse zu Favoriten hinzugefügt",
-    "toast_analyze_chapter_limit": "Analyse nur für Verse aus demselben Kapitel verfügbar",
-    "toast_copy_success": "Vers kopiert ✨",
-    "toast_semantic_error": "Entschuldigung, der Server ist momentan überlastet. Bitte versuche es in einer Minute erneut.",
-    "error_derivatives_limit": "Die Derivatsuche erfordert zur Genauigkeit nur ein Wort.",
-    "error_arabic_only": "Bitte gib nur ein korrektes arabisches Wort ein.",
-    "reason_search": "Suche nach Vers/Wort",
-    "reason_highlight": "Vers aus Suche markieren",
-    "reason_highlight_multi": "Mehrere Verse markieren",
-    "reason_copy": "Vers aus Suche kopieren",
-    "reason_share": "Vers aus Suche teilen",
-    "reason_copy_multi": "Mehrere Verse kopieren",
-    "reason_share_multi": "Mehrere Verse teilen",
-    "reason_copy_all": "Alle Suchergebnisse kopieren",
-    "reason_share_all": "Alle Suchergebnisse teilen",
-    "reason_copy_semantic": "Abschnitt aus intelligenter Suche kopieren",
-    "reason_share_semantic": "Abschnitt aus intelligenter Suche teilen",
-    "note_placeholder": "Schreibe hier deine persönliche Reflexion...",
-    "select_prompt": "Wähle {label}",
-    "ai_disclaimer": "Diese Ergebnisse wurden von KI generiert oder analysiert, um bei der Forschung zu helfen. Überprüfen Sie immer die Referenzen und konsultieren Sie offizielle Quellen."
-  },
-  "more": {
-    "title": "Mehr",
-    "items": {
-      "favourites": "Notizen & Favoriten",
-      "competitions": "Wettbewerbe",
-      "studyPlans": "Lesepläne",
-      "profile": "Profil",
-      "settings": "Einstellungen",
-      "points": "Erfolge",
-      "widgets": "Widgets",
-      "readingHistory": "Verlauf",
-      "shop": "Shop"
-    },
-    "footer": {
-      "about": "Über uns",
-      "contact": "Kontakt",
-      "versions": "Updates",
-      "privacy": "Datenschutz"
-    }
-  },
-  "profile": {
-    "guest_date": "Gast",
-    "guest_user": "Guestkonto",
-    "friend_agios": "Agios Freund",
-    "member_since": "Mitglied seit: {date}",
-    "fav_verses": "Favorisierte Verse",
-    "xp": "XP",
-    "active_plans_count": "Aktive Pläne",
-    "account_section": "Konto",
-    "logout": "Abmelden",
-    "general_options": "Allgemeine Optionen",
-    "app_settings": "App-Einstellungen",
-    "points_badges": "Punkte & Abzeichen",
-    "invite_friend": "Freund zur App einladen",
-    "delete_account": "Konto löschen",
-    "delete_confirm": "Bist du sicher, dass du dein Konto dauerhaft löschen möchtest?",
-    "version": "Agios App - Version 2.6.2",
-    "share_title": "Agios App",
-    "share_text": "Lade die Agios-App herunter und lies die Bibel auf eine neue Weise!",
-    "share_dialog": "App mit Freunden teilen",
-    "share_not_supported": "Teilen im Browser nicht unterstützt",
-    "points_label": "XP",
-    "search_friends": "Nach Freunden suchen...",
-    "streak_days": "Tage Streak",
-    "community": "Gemeinschaft",
-    "leaderboard": "Bestenliste",
-    "friends": "Freunde",
-    "my_activity": "Meine Aktivität",
-    "my_notes_reflections": "Meine Notizen & Reflexionen",
-    "achievements": "Erfolge",
-    "start_collecting_badges": "Starte deine Reise, um Abzeichen zu sammeln",
-    "badges_section": "Abzeichen",
-    "private_profile": "Privates Profil",
-    "private_profile_desc": "Verbirgt dein Profil vor anderen",
-    "private_account_title": "Dieses Konto ist privat",
-    "private_account_message": "Der Besitzer dieses Kontos möchte seine Erfolge privat halten.",
-    "no_badges_yet": "Noch keine Abzeichen"
-  },
-  "points": {
-    "title": "Punkte & Erfolge",
-    "tab_points": "Punkte",
-    "tab_badges": "Abzeichen",
-    "tab_history": "Verlauf",
-    "level": "Level {level}",
-    "next_level": "Noch {points} Punkte bis zum nächsten Level",
-    "total_points_label": "Gesamtpunkte",
-    "streak_label": "Engagement-Streak: {streak} Tage",
-    "daily_goals_title": "Tagesziele",
-    "rarity": {
-      "all": "Alle Seltenheiten",
-      "common": "Gewöhnlich",
-      "uncommon": "Ungewöhnlich",
-      "rare": "Selten",
-      "epic": "Episch",
-      "mythic": "Mythisch"
-    },
-    "no_history": "Noch kein Aktivitätsverlauf vorhanden.",
-    "daily_bonus_toast": "Du hast heute 10 Punkte für dein Engagement erhalten! ",
-    "goals": {
-      "dailyLogin": "Tägliche Anmeldung",
-      "dailyQuestion": "Herausforderungsfrage lösen",
-      "mapExploration": "Wahrzeichen auf Karte erkunden",
-      "share": "Vers oder Inhalt teilen",
-      "completedChapter": "Ganzes Kapitel lesen",
-      "favouriteVerse": "Einen Vers markieren",
-      "verseAnalysis": "Vers-Analyse durch KI",
-      "studyPlanProgress": "Fortschritt im Leseplan"
-    },
-    "points_reasons": {
-      "daily_login": "Tägliche Anmeldung",
-      "share_daily_verse": "Täglichen Vers von der Startseite teilen",
-      "highlight_daily_verse": "Täglichen Vers von der Startseite markieren",
-      "verse_analysis": "Vers-Analyse durch den Agios KI-Assistenten",
-      "study_plan_progress": "Fortschritt im täglichen Leseplan"
-    }
-  },
-  "shop": {
-    "title": "Agios Shop",
-    "subtitle": "Tausche deine Punkte gegen exklusive Funktionen ein",
-    "insufficient_points": "Entschuldigung, deine Punkte reichen nicht aus",
-    "purchase_success": "Herzlichen Glückwunsch! Du hast {item} erfolgreich gekauft",
-    "owned": "Besessen",
-    "use_freeze_toast": "Streak-Schutz verwendet, um dich zu schützen! ❄️",
-    "categories": {
-      "utility": "Hilfsmittel",
-      "appearance": "Erscheinungsbild & Stil",
-      "social": "Soziale Interaktion"
-    },
-    "items": {
-      "streak_freeze": {
-        "name": "Streak-Schutz",
-        "desc": "Schützt deinen Streak vor dem Abreißen, wenn du mal einen Tag vergisst, die App zu öffnen."
-      },
-      "theme_gold": {
-        "name": "Goldenes Design",
-        "desc": "Genieße eine luxuriöse goldene Benutzeroberfläche, die eines herausragenden Lesers würdig ist."
-      },
-      "title_word_lover": {
-        "name": "Titel: Wortliebhaber",
-        "desc": "Ein Ehrentitel, der neben deinem Namen in der Rangliste erscheint."
-      }
-    }
-  },
-  "competitions": {
-    "title": "Agios Wettbewerbe",
-    "greeting": "Hallo, {name}",
-    "guest_user": "Agios Guest",
-    "select_book": "Wähle ein Buch zum Starten",
-    "welcome_title": "Bücher-Herausforderung",
-    "welcome_desc": "Teste dein Wissen im Wort Gottes und sammle Punkte und Abzeichen",
-    "history_title": "Dein Ergebnisverlauf",
-    "redo": "Wiederholen",
-    "final_results": "Endergebnisse",
-    "back_to_books": "Zurück zu den Büchern",
-    "question_progress": "Frage {current} von {total}",
-    "streak_count": "{count} hintereinander",
-    "correct_feedback": "Richtige Antwort",
-    "incorrect_feedback": "Die richtige Antwort ist: {answer}",
-    "next_question": "Nächste Frage",
-    "cancel_quiz": "Wettbewerb abbrechen",
-    "error_no_questions": "Entschuldigung, momentan sind keine Fragen für diese Kategorie verfügbar.",
-    "points_reason_complete": "Abschluss des Wettbewerbs: {category}",
-    "points_reason_perfect": "Volle Punktzahl: {category}"
-  },
-  "studyPlans": {
-    "title": "Lesepläne",
-    "ai_button": "Jetzt intelligenten Plan entwerfen",
-    "search_placeholder": "Nach einem Plan suchen (z.B. Evangelium, Pfalmen...)",
-    "filters": {
-      "all": "Alle",
-      "custom": "Benutzerdefiniert",
-      "shared": "Geteilte Pläne"
-    },
-    "card": {
-      "ai_badge": "Intelligenter Agios-Assistent",
-      "shared_badge": "Geteilter Plan",
-      "community_plan": "Community-Plan",
-      "personal_plan": "Persönlicher Plan",
-      "by_author": "Von: {name}",
-      "completed_percent": "{percent}% abgeschlossen",
-      "continue": "Fortsetzen",
-      "start": "Jetzt starten"
-    },
-    "empty": {
-      "no_search_results": "Keine Ergebnisse für diese Suche",
-      "no_plans": "Momentan keine Pläne vorhanden",
-      "reset_search": "Alle Pläne anzeigen"
-    },
-    "delete_toast": {
-      "confirm_title": "Möchtest du diesen Plan dauerhaft löschen?",
-      "delete_success": "Erfolgreich gelöscht"
-    },
-    "details": {
-      "loading": "Dein Plan wird geladen...",
-      "not_found": "Plan nicht gefunden",
-      "progress_label": "Fortschritt in Prozent",
-      "by_author": "Von: {name}",
-      "undo_manual": "Manuelle Auswahl aufgehoben",
-      "done_manual": "Manuell ausgewählt",
-      "sync_error": "Fehler beim Synchronisieren der Daten",
-      "day_label": "Tag {day}"
-    },
-    "custom": {
-      "loading_title": "Agios entwirft eine besondere geistliche Reise für dich...",
-      "loading_sub": "Dies kann einige Sekunden dauern",
-      "form_title": "Intelligenter Plan-Designer",
-      "form_subtitle": "Sag 'Agios', wie du dein Herz heute beschäftigt, und es wird dir personalisierte biblische Lesungen vorschlagen.",
-      "mood_label": "Wie fühlst du dich momentan? Oder nach welchem Thema suchst du?",
-      "mood_placeholder": "Z.B.: Ich fühl mich besorgt um die Zukunft, oder ich möchte eine Studie über Geduld..",
-      "duration_label": "Was ist die bevorzugte Dauer des Plans?",
-      "duration_custom_placeholder": "Z.B.: 40",
-      "duration_suffix": "Tage",
-      "duration_limit_hint": "(Maximal 180 Tage)",
-      "intensity_label": "Wie viele Kapitel möchtest du täglich lesen?",
-      "share_label": "Teilungsoptionen",
-      "share_check": "Diesen Plan mit anderen im Bereich 'Geteilte Pläne' teilen",
-      "author_check": "Meinen Namen als Autor dieses Plans anzeigen",
-      "author_preview": "Der Plan wird erscheinen von: {name}",
-      "author_default": "Agios Benutzer",
-      "guest_hint": "Der Plan wird als 'Anonymer Beitrag' veröffentlicht, da du nicht angemeldet bist.",
-      "submit_btn": "Meine personalisierte Reise starten",
-      "submitting": "Vorbereitung läuft...",
-      "error_incomplete": "Bitte fülle zuerst die Daten aus",
-      "error_duration": "Bitte gib die Anzahl der Tage an",
-      "error_duration_max": "Die maximale Dauer für einen benutzerdefinierten Plan beträgt 180 Tage.",
-      "error_mood_short": "Die Beschreibung ist zu kurz. Erzähle uns mehr Details.",
-      "success_toast": "Dein Plan wurde erfolgreich erstellt!",
-      "ai_error": "KI konnte den Plan nicht erstellen",
-      "generic_error": "Fehler beim Erstellen des Plans",
-      "durations": {
-        "3": "3 Tage",
-        "7": "Eine Woche",
-        "14": "Zwei Wochen",
-        "30": "Ein Monat",
-        "90": "3 Monate",
-        "180": "6 Monate",
-        "custom": "Benutzerdefinierte Dauer"
-      },
-      "intensities": {
-        "1": "1 Kapitel täglich",
-        "2": "2 Kapitel täglich",
-        "3": "3 Kapitel täglich",
-        "default": "Ein Kapitel täglich"
-      }
-    }
-  },
-  "intro": {
-    "title": "Vergiss nicht, dich anzumelden",
-    "subtitle": "Erhalte mehr Vorteile nach der Erstellung eines neuen Kontos",
-    "features_title": "Warum solltest du dich anmelden?",
-    "features": [
-      { "title": "Völlig kostenlos", "desc": "Dieses System enthält keine Abonnements oder Gebühren, da es primär dem Dienst dient." },
-      { "title": "Deine Informationen sind sicher", "desc": "Alle eingegebenen Informationen sind sicher und verschlüsselt." },
-      { "title": "Mehrere Geräte", "desc": "Du kannst dasselbe Konto auf vielen Geräten nutzen." },
-      { "title": "Verse zu Favoriten hinzufügen", "desc": "Verliere nie wieder deine Lieblingsverse oder Notizen." },
-      { "title": "Lesepläne abschließen", "desc": "Behalte deinen Fortschritt in biblischen Plänen bei." },
-      { "title": "Punktesystem", "desc": "Verfolge dein geistliches Leben beim Bibellesen." },
-      { "title": "Mehr Vorteile", "desc": "Kontoinhaber erhalten frühzeitigen Zugriff auf neue Funktionen." }
-    ],
-    "cta_text": "Starte heute deine geistliche Reise und schließe dich uns an.",
-    "signup_btn": "Noch kein Konto? Erstelle ein neues",
-    "login_btn": "Bereits ein Konto? Melde dich an"
-  },
-  "contact": {
-    "title": "Kontakt",
-    "tagline": "Wir freuen uns über deine Meinungen und Vorschläge.",
-    "reasons_title": "Warum solltest du uns kontaktieren?",
-    "reasons": [
-      "Vorschläge zur Entwicklung von App-Funktionen teilen.",
-      "Ein technisches Problem oder einen Fehler in den Texten melden.",
-      "Technische Unterstützung bieten oder bei der Inhaltsverbesserung helfen.",
-      "Allgemeine Anfragen zu Agios-Diensten."
-    ],
-    "methods_title": "Offizielle Kontaktwege",
-    "email_btn": "E-Mail senden",
-    "facebook_btn": "Facebook-Seite",
-    "footer": "Wir bemühen uns, alle Anfragen so schnell wie möglich zu beantworten."
-  },
-  "privacy": {
-    "title": "Datenschutzerklärung",
-    "subtitle": "Agios Bibel App",
-    "sections": {
-      "desc": "Diese Datenschutzerklärung gilt für die Agios Bibel App.",
-      "collection_title": "Datenerhebung und -verwendung",
-      "collection_text": "Die Anwendung sammelt Informationen, wenn du sie herunterlädst und verwendest.",
-      "collection_items": [
-        "IP-Adresse deines Geräts.",
-        "Besuchte Seiten und verbrachte Zeit in der App.",
-        "Betriebssystemversion deines mobilen Geräts."
-      ],
-      "ai_title": "Künstliche Intelligenz (KI)",
-      "ai_text": "Die Anwendung nutzt KI-Technologien, um die Benutzererfahrung zu verbessern.",
-      "third_party_title": "Zugriff durch Dritte",
-      "third_party_text": "Wir nutzen vertrauenswürdigere Drittanbieter-Dienste.",
-      "children_title": "Privatsphäre von Kindern",
-      "children_text": "Die Anwendung richtet sich nicht an Personen unter 13 Jahren.",
-      "contact_title": "Kontakt",
-      "contact_text": "Bei Fragen zum Datenschutz wende dich bitte an:"
-    },
-    "footer_effective": "Gültig ab: 22.03.2026",
-    "footer_rights": "© 2026 Agios System. All rights reserved."
-  },
-  "favourites": {
-    "title": "Meine Favoriten",
-    "tab_favs": "Favoriten",
-    "tab_notes": "Notizen",
-    "color_categories": "Farbenkategorien:",
-    "no_title": "Kein Titel",
-    "modal_title": "Farbe benennen",
-    "modal_placeholder": "Z.B.: Trostverse, Versprechen...",
-    "empty_color_prompt": "Wähle oben eine Kategorie aus, um Verse anzuzeigen",
-    "empty_list": "Noch keine Elemente vorhanden",
-    "error_save": "Fehler beim Speichern des Namens"
-  },
-  "share_preview": {
-    "title": "Design-Studio",
-    "subtitle": "Passe den Vers an und bewege ihn nach Belieben",
-    "label_font": "Schriftart",
-    "label_font_size": "Schriftgröße: {size}px",
-    "label_box_width": "Boxbreite: {width}%",
-    "label_line_height": "Zeilenabstand: {height}",
-    "label_background": "Hintergrund wählen",
-    "share_btn": "Teilen",
-    "download_btn": "Bild speichern",
-    "save_success": "Vers erfolgreich gespeichert",
-    "error_generic": "Fehler bei der Bearbeitung der Anfrage",
-    "share_title": "Vers aus der Agios App",
-    "share_dialog": "Design teilen über..."
-  },
-  "versions": {
-    "title": "Update-Verlauf",
-    "intro": "Wir befinden uns momentan in der Test- und Verbesserungsphase.",
-    "labels": {
-      "features": "Funktionen & Verbesserungen",
-      "fixes": "Fehlerbehebungen & Lösungen"
-    },
-    "history": [
-      {
-        "version": "2.6.2",
-        "date": "Aktuelles Update",
-        "title": "Umfassende Leistungs-, Design- und KI-Verbesserungen",
-        "features": [
-          "Extreme App-Verlangsamung behoben, funktioniert jetzt schnell in allen Netzwerken",
-          "Radikale Design- und Farbumstellungen für besseren Augenkomfort",
-          "Verbesserungen am Bibelausgabe-Design und der Buch-/Kapitelauswahl",
-          "Kopieren von arabischen Versen mit Diakritika hinzugefügt",
-          "Verbesserte KI-Analyse und Antwortgeschwindigkeit",
-          "Wesentliche Audio-Bibel-Erweiterungen mit Textsynchronisation"
-        ],
-        "fixes": [
-          "Mehrere von Benutzern gemeldete Fehler und Probleme behoben"
-        ]
-      },
-      {
-        "version": "2.5.0",
-        "date": "Aktuelles Update",
-        "title": "Umfassendes Profil-Update & allgemeine Verbesserungen",
-        "features": [
-          "Radikale Weiterentwicklung der persönlichen Profilseite, um sie interaktiver und moderner zu gestalten",
-          "Verbessertes und entwickeltes Abzeichen- und Punktesystem (XP), um die tägliche Interaktion zu fördern",
-          "Das Buch Ester wurde vollständig abgeschlossen und dem System hinzugefügt",
-          "Fehler bei der Berechnung des Interaktions-Streaks behoben, um Genauigkeit zu gewährleisten",
-          "Synchronisierungsprobleme bei Lieblingsversen zwischen verschiedenen Geräten behoben"
-        ],
-        "fixes": []
-      },
-      {
-        "version": "2.3.0",
-        "date": "Vorheriges Update",
-        "title": "Umfassende Verbesserungen & wichtige Korrekturen",
-        "features": [
-          "Radikale Fehlerbehebung und Verbesserung der Karten für ein besseres Erkundungسرlebnis",
-          "Erhebliche Absicherung der App and Daten zur Gewährleistung höchster Privatsphäre",
-          "Verbesserte KI-Leistung für Reaktionsfähigkeit auch bei schwacher Internetverbindung",
-          "Möglichkeit zur getrennten Auswahl von Buch und Kapitel für einfachere Navigation hinzugefügt",
-          "Vollständiges Protokoll aller Benutzerlesungen zur Verfolgung des geistlichen Wachstums hinzugefügt",
-          "Problem mit dem automatischen Ausschalten des Bildschirms während der App-Nutzung behoben"
-        ],
-        "fixes": []
-      },
-      {
-        "version": "2.2.0",
-        "date": "Vorheriges Update",
-        "title": "Sicherheitsupdate & KI-Verbesserungen",
-        "features": [
-          "Radikales Sicherheitsupdate zum Schutz der App und der Benutzerdaten",
-          "Verbesserter KI-Engine und Unterstützung für präzisere semantische Suche",
-          "Mehrsprachige Unterstützung und Parallelübersetzungen auf der Bibelseite",
-          "Verbesserte Leistung der Lesepläne zur Gewährleistung des Betriebs unter hohem Druck"
-        ],
-        "fixes": [
-          "Problem behoben, bei dem tägliche Aufgaben im Local-First-Modus nicht abgeschlossen wurden"
-        ]
-      },
-      {
-        "version": "2.1.2",
-        "date": "Vorheriges Update",
-        "title": "App-Größenreduزierung & iOS-Widget-Unterstützung",
-        "features": [
-          "App-Größe für schnellere Ladevorgänge und bessere Leistung deutlich reduziert",
-          "Umfassende Widget-Verbesserungen und offizielle Unterstützung für iPhone-Geräte",
-          "Seite 'Über die App' für klarere Informationen aktualisiert"
-        ],
-        "fixes": [
-          "Problem behoben, bei dem 'Vers des Tages' in nicht-arabischen Sprachen nicht funktionierte"
-        ]
-      },
-      {
-        "version": "2.1.1",
-        "date": "Vorheriges Update",
-        "title": "Audio & KI-Verbesserungen und UI-Korrekturen",
-        "features": [
-          "Umfassende Verbesserungen am Audio-Bibel-System zur Unterstützung aller Sprachen und Bücher",
-          "Verbesserte Reaktion und Zuverlässigkeit der KI-Funktionen in Suche und Analyse"
-        ],
-        "fixes": [
-          "Problem behoben, bei dem einige KI-Funktionen nicht mehr funktionierten",
-          "Problem mit doppeltem Zurück-Button auf Analyse- und Widget-Seiten behoben"
-        ]
-      },
-      {
-        "version": "2.1.0",
-        "date": "Vorheriges Update",
-        "title": "Widget-Unterstützung & Performance-Überholung",
-        "features": [
-          "Startbildschirm-Widgets hinzugefügt (Vers des Tages, Frage des Tages, Meine Punkte, Leseplan)",
-          "Die App-Leistung wurde für ein schnelleres Erlebnis deutlich verbessert",
-          "UI-Navigation und Interaktion vereinfacht",
-          "Verbesserte Datensynchronisation zwischen der App and den Widgets"
-        ],
-        "fixes": [
-          "Allgemeine technische Korrekturen und besserer Batterieverbrauch"
-        ]
-      },
-      {
-        "version": "2.0.4",
-        "date": "Vorheriges Update",
-        "title": "Wichtige Korrekturen, Sprachunterstützung & Entwickler-Links",
-        "features": [
-          "App Store, Google Play und Entwickler-Links auf der Seite 'Über uns' hinzugefügt",
-          "Unterstützung der französischen Sprache in Bibelkarten aktiviert"
-        ],
-        "fixes": [
-          "Absturz der KI-Analyseseite behoben",
-          "App-Absturz bei Auswahl der französischen Sprache behoben",
-          "Allgemeine Verbesserungen der Systemstabilität"
-        ]
-      },
-      {
-        "version": "2.0.3",
-        "date": "Vorheriges Update",
-        "title": "Einfacherer Zugang, einfachere Suche & UI-Verbesserungen",
-        "features": [
-          "Zugang zur Facebook-Seite vereinfacht",
-          "Sucherlebnis vereinfacht, damit es für mehr Nutzer leichter ist",
-          "Design der Bibel- und Suchseiten verbessert",
-          "Gesamته Versinteraktion vereinfacht"
-        ],
-        "fixes": [
-          "Problem behoben, bei dem Versbilder auf iPhone-Geräten nicht korrekt geteilt wurden",
-          "Problem mit der Referenz beim Teilen mehrerer Verse behoben"
-        ]
-      },
-      {
-        "version": "2.0.2",
-        "date": "Vorheriges Update",
-        "title": "Verbesserungen bei Suche, Auswahl & Tagesfrage",
-        "features": [
-          "Verbesserte Suche nach Geschwindigkeit in der App",
-          "Bessere Auswahl und Kopie von Verse",
-          "Wesentliche Verbesserungen der Tagesfrage",
-          "Vereinfachte Darstellung der Versanalyse"
-        ],
-        "fixes": [
-          "Problem behoben, das das Funktionieren der Karten verhinderte",
-          "Fehler bei Auswahl and Kopie von Versen behoben"
-        ]
-      },
-      {
-        "version": "2.0.1",
-        "date": "Vorheriges Update",
-        "title": "Technische Korrekturen & Verbesserungen",
-        "features": [],
-        "fixes": [
-          "Fehler der umgekehrten Referenzrichtung auf der Vers-Teilen-Seite behoben",
-          "Farbabweichung bei favorisierten Versen zwischen Such- und Bibelseite behoben",
-          "Fehler beim Speichern des Vers-des-Tages-Bildes bei iPhone-Nutzern behoben",
-          "Fehler beim Verlassen der App durch doppeltes Drücken der Zurück-Taste behoben"
-        ]
-      },
-      {
-        "version": "2.0.0",
-        "date": "Vorheriges Update",
-        "title": "Großes Update & Mehrsprachigkeits-Unterstützung",
-        "features": [
-          "Vollständige Umstrukturierung der App zur Unterstützung mehrerer Sprachen",
-          "Unterstützung für 3 neue Sprachen (Englisch, Französisch, Deutsch) mit den wichtigsten Funktionen",
-          "Verbesserte Anzeige und Formatierung des arabischen Textes in der Heiligen Schrift",
-          "Design-Verbesserungen und bessere Reaktionsfähigkeit für kleine Bildschirme",
-          "Verbesserte Benutzererfahrung und Weiterentwicklung der Homepage"
-        ],
-        "fixes": [
-          "Allgemeine Leistungsverbesserungen und Systemstabilität"
-        ]
-      },
-      {
-        "version": "1.8.4",
-        "date": "Vorheriges Update",
-        "title": "Taschkil-Präزision, Suchverbesserungen und Abzeichen",
-        "features": [
-          "Taschkil durch eine zu 100% präzise Version ersetzt",
-          "Suche in Leseplänen flexibler gestaltet",
-          "Design der Abzeichen-Seite verbessert"
-        ],
-        "fixes": [
-          "Problem behoben, bei dem Fortsetzungen auf der Kapitelseite nicht angezeigt wurden"
-        ]
-      },
-      {
-        "version": "1.8.3",
-        "date": "Vorheriges Update",
-        "title": "Schriftanpassung und Leseplan-Verbesserungen",
-        "features": [
-          "Möglichkeit hinzugefügt, die Schriftart des biblischen Textes zu ändern",
-          "Möglichkeit hinzugefügt, die Schriftstärke zu ändern",
-          "KI-Reaktionsfähigkeit in Leseplänen verbessert"
-        ],
-        "fixes": [
-          "Problem mit doppeltem Zurück-Button auf der Leseplan-Seite behoben"
-        ]
-      },
-      {
-        "version": "1.8.2",
-        "date": "Vorheriges Update",
-        "title": "Leistungsverbesserungen und Systemstabilität",
-        "features": [
-          "Reaktionsfähigkeit des Systems für angemeldete Benutzer verbessert",
-          "Schaltfläche zur Buchauswahl in der Bibel verbessert",
-          "System für die Derivatsuche verbessert"
-        ],
-        "fixes": [
-          "Kartenprobleme bei hoher Last behoben",
-          "Facebook-Link auf der Kontaktseite repariert",
-          "Fehler behoben, bei dem Tasten der Vers-Steuerung im hellen Modوس nicht erschienen",
-          "Falsche Auswahl der Navigationsleisten-Schaltflächen korrigiert"
-        ]
-      },
-      {
-        "version": "1.1.0",
-        "date": "13. Mai 2026",
-        "title": "Veröffentlichung verbesserter Karten",
-        "features": [
-          "Kartenbibliothek um neue Karten erweitert",
-          "Intelligente Suche nach Orten und historischen Wahrzeichen hinzugefügt",
-          "Funktion zum Anzeigen eines Wahrzeichens und Navigieren zu dessen biblischen Erwähnungen hinzugefügt",
-          "Bereich 'KI testen' auf der Startseite für eine bessere Benutzererfahrung hinzugefügt"
-        ],
-        "fixes": [
-          "Langsamkeit in den Auswahl-Listen für Bücher und Kapitel behoben",
-          "Radikale Verbesserungen im Design der Wettbewerbsseite",
-          "Unschärfe in Dropdown-Menüs behoben"
-        ]
-      },
-      {
-        "version": "1.0.0",
-        "date": "12. Mai 2026",
-        "title": "Erste offizielle Veröffentlichung",
-        "features": [
-          "Die erste offizielle Version mit allen Kernfunktionen"
-        ],
-        "fixes": [
-          "Keine"
-        ]
-      }
-    ]
-  },
-  "offline": {
-    "title": "Keine Internetverbindung",
-    "desc": "Es scheint, dass du momentan nicht mit dem Netzwerk verbunden bist. Du kannst bereits geladene Inhalte lesen."
-  },
-  "analysis": {
-    "title_prefix": "Studie",
-    "ai_badge": "KI-gestützt",
-    "status_analyzing": "Der intelligente Agios-Assistent analysiert jetzt den Text...",
-    "wait_title": "Bitte warte ein wenig",
-    "wait_desc": "Um den Server zu schützen, warte bitte vor einer neuen Analyse. Die Analyse startet automatisch nach dem Countdown.",
-    "streaming_text": "Der intelligente Agios-Assistent schreibt gerade für dich...",
-    "disclaimer": "Diese Analyse wurde von einer KI erstellt. Bitte beziehe dich immer auf die Priester und die genehmigten Auslegungsbücher der koptischen Kirche.",
-    "toast_copy": "Analyse erfolgreich kopiert",
-    "toast_copy_paragraph": "Absatz kopiert",
-    "error_incomplete": "Verbindung unterbrochen, Analyse könnte unvollständig sein",
-    "error_generic": "Fehler beim Laden der Analyse. Bitte überprüfe deine Internetverbindung."
-  },
-  "interpretations": {
-    "no_data": "Auslegungsdaten nicht gefunden",
-    "title_prefix": "Bookauslegung",
-    "subtitle": "Analyse und Erklärung der Kapitel",
-    "default_title": "Bibelauslegung",
-    "chapter_title": "Kapitel {chapter}"
-  },
-  "components": {
-    "bible_nav": {
-      "title": "Schnellindex",
-      "search_placeholder": "Buch suchen...",
-      "home": "Start",
-      "read": "Lesen",
-      "maps": "Karten",
-      "search": "Suche",
-      "more": "Mehr"
-    },
-    "audio_player": {
-      "loading": "Ladevorgang...",
-      "speed": "Geschwindigkeit",
-      "settings": "Wiedergabeeinstellungen",
-      "volume": "Lautstärke",
-      "repeat": "Wiederholen",
-      "auto_play": "Autoplay",
-      "highlight": "Hervorheben",
-      "stop": "Stopp"
-    },
-    "book_selector": {
-      "title": "Bücher lesen",
-      "search_placeholder": "Nach einem Buch suchen...",
-      "no_results": "Wir haben kein Buch mit dem Namen \"{name}\" gefunden",
+      "chapter_complete_btn": "Kapitel abgeschlossen",
+      "books_title": "Buch auswählen",
       "testament_ot": "Altes Testament",
-      "testament_nt": "Neues Testament"
+      "testament_nt": "Neues Testament",
+      "search_book": "Nach einem Buch suchen...",
+      "chapters_subtitle": "Wähle das Kapitel, das du lesen möchtest:"
     },
-    "top_header": {
-      "back": "Zurück"
+    "maps": {
+      "title": "Bibelkarten",
+      "search_placeholder": "Suche nach einem ort oder einer Stadt...",
+      "no_results": "Keine Ergebnisse für deine Suche",
+      "eras_placeholder": "Epochen",
+      "choose_era": "Epoche wählen",
+      "all_eras": "Alle Epochen",
+      "jump_to_place": "Zu Ort springen...",
+      "style_map": "Karte",
+      "style_satellite": "Satellit",
+      "style_topo": "3D Topo",
+      "default_point_book": "Historisches Wahrzeichen",
+      "no_info": "Keine zusätzlichen Informationen für diesen Ort verfügbar.",
+      "read_in_bible": "In der Bibel lesen",
+      "era_names": {
+        "0": "Tage Abrahams",
+        "1": "Exodus & Eroberung",
+        "2": "Richter & Vereinigtes Königreich",
+        "3": "Geteiltes Königreich & Exil",
+        "4": "Nach dem Exil & Altes Testament",
+        "5": "Evangelien",
+        "6": "Frühe Kirche & Missionsreisen"
+      },
+      "points_reason": "Wahrzeichen entdeckt: {name}",
+      "toasts": {
+        "points_earned": "+{amount} Punkte: {reason}"
+      },
+      "error_offline": "3D-Karten erfordern eine Internetverbindung"
     },
-    "badges": {
-      "congrats": "Glückwunsch! Neuer Erfolg",
-      "share_achievement": "Erfolg teilen",
-      "view_all": "Alle Abzeichen anzeigen",
-      "share_title": "Neues Abzeichen!",
-      "share_text": "🎉 Ich habe ein neues Abzeichen in der Agios-App erhalten: {badge}!\n\"{req}\"\nLade die App herunter und schließe dich uns an.",
-      "share_dialog": "Abzeichen teilen über..."
+    "search": {
+      "title": "Bibelsuche",
+      "placeholder_derivatives": "Gib nur ein Wort ein...",
+      "placeholder_default": "Suchwort eingeben...",
+      "button_search": "Jetzt suchen",
+      "type_literal": "Wörtliche Suche",
+      "type_derivatives": "Wurzelsuche (KI)",
+      "type_semantic": "Semantische Suche (KI)",
+      "cooldown_text": "Verfügbar in {time}s",
+      "display_settings": "Anzeigeeinstellungen:",
+      "option_title": "Titel",
+      "option_reason": "Erklärung",
+      "label_testament": "Testament",
+      "testament_all": "Beide Testamente",
+      "testament_ot": "Altes Testament",
+      "testament_nt": "Neues Testament",
+      "label_book": "Buch",
+      "book_all": "Alle Bücher",
+      "label_chapter": "Kapitel",
+      "chapter_all": "Alle",
+      "status_analyzing": "Wort wird linguistisch analysiert...",
+      "status_searching": "Suche in der Heiligen Schrift...",
+      "warning_static_word": "Warnung: Statisches Wort oder Eigenname",
+      "warning_static_word_desc": "Dieses Wort hat im Arabischen keine tatsächlichen Ableitungen. Es wurde nur nach direkten Vorkommen gesuchten.",
+      "ai_verified": "Linguistisch verifiziert durch den intelligenten Agios-Assistenten",
+      "toggle_derivatives_hide": "Wurzeloptionen ausblenden ▲",
+      "toggle_derivatives_show": "Suchwörter anpassen ▼",
+      "extracted_root": "Extrahierte Wurzel:",
+      "select_all": "Alle auswählen",
+      "deselect_all": "Alle abwählen",
+      "loading_wait": "Suche läuft, bitte warten...",
+      "results_count_semantic": "Intelligente Suchergebnisse: {count} Verse",
+      "results_count_default": "Suchergebnisse: {count} Verse",
+      "copy_all": "Alle kopieren",
+      "share_all": "Alle teilen",
+      "selection_copy": "{count} Verse kopieren",
+      "selection_share": "{count} Verse teilen",
+      "selection_fav": "Alle zu Favoriten",
+      "selection_analyze": "Intelligente Analyse",
+      "selection_cancel": "Abbrechen",
+      "copy_group": "Abschnitt kopieren",
+      "share_group": "Abschnitt teilen",
+      "toast_login_required": "Bitte zuerst anmelden",
+      "toast_delete_success": "Markierung gelöscht",
+      "toast_save_success": "Erfolgreich gespeichert",
+      "toast_fav_exists": "Ausgewählte Verse bereits in Favoriten",
+      "toast_fav_added": "{count} Verse zu Favoriten hinzugefügt",
+      "toast_analyze_chapter_limit": "Analyse nur für Verse aus demselben Kapitel verfügbar",
+      "toast_copy_success": "Vers kopiert ✨",
+      "toast_semantic_error": "Entschuldigung, der Server ist momentan überlastet. Bitte versuche es in einer Minute erneut.",
+      "error_derivatives_limit": "Die Derivatsuche erfordert zur Genauigkeit nur ein Wort.",
+      "error_arabic_only": "Bitte gib nur ein korrektes arabisches Wort ein.",
+      "reason_search": "Suche nach Vers/Wort",
+      "reason_highlight": "Vers aus Suche markieren",
+      "reason_highlight_multi": "Mehrere Verse markieren",
+      "reason_copy": "Vers aus Suche kopieren",
+      "reason_share": "Vers aus Suche teilen",
+      "reason_copy_multi": "Mehrere Verse kopieren",
+      "reason_share_multi": "Mehrere Verse teilen",
+      "reason_copy_all": "Alle Suchergebnisse kopieren",
+      "reason_share_all": "Alle Suchergebnisse teilen",
+      "reason_copy_semantic": "Abschnitt aus intelligenter Suche kopieren",
+      "reason_share_semantic": "Abschnitt aus intelligenter Suche teilen",
+      "note_placeholder": "Schreibe hier deine persönliche Reflexion...",
+      "select_prompt": "Wähle {label}",
+      "ai_disclaimer": "Diese Ergebnisse wurden von KI generiert oder analysiert, um bei der Forschung zu helfen. Überprüfen Sie immer die Referenzen und konsultieren Sie offizielle Quellen."
+    },
+    "more": {
+      "title": "Mehr",
+      "items": {
+        "favourites": "Notizen & Favoriten",
+        "competitions": "Wettbewerbe",
+        "studyPlans": "Lesepläne",
+        "profile": "Profil",
+        "settings": "Einstellungen",
+        "points": "Erfolge",
+        "widgets": "Widgets",
+        "readingHistory": "Verlauf",
+        "shop": "Shop"
+      },
+      "footer": {
+        "about": "Über uns",
+        "contact": "Kontakt",
+        "versions": "Updates",
+        "privacy": "Datenschutz"
+      }
+    },
+    "profile": {
+      "guest_date": "Gast",
+      "guest_user": "Guestkonto",
+      "friend_agios": "Agios Freund",
+      "member_since": "Mitglied seit: {date}",
+      "fav_verses": "Favorisierte Verse",
+      "xp": "XP",
+      "active_plans_count": "Aktive Pläne",
+      "account_section": "Konto",
+      "logout": "Abmelden",
+      "general_options": "Allgemeine Optionen",
+      "app_settings": "App-Einstellungen",
+      "points_badges": "Punkte & Abzeichen",
+      "invite_friend": "Freund zur App einladen",
+      "delete_account": "Konto löschen",
+      "delete_confirm": "Bist du sicher, dass du dein Konto dauerhaft löschen möchtest?",
+      "version": "Agios App - Version 2.6.2",
+      "share_title": "Agios App",
+      "share_text": "Lade die Agios-App herunter und lies die Bibel auf eine neue Weise!",
+      "share_dialog": "App mit Freunden teilen",
+      "share_not_supported": "Teilen im Browser nicht unterstützt",
+      "points_label": "XP",
+      "search_friends": "Nach Freunden suchen...",
+      "streak_days": "Tage Streak",
+      "community": "Gemeinschaft",
+      "leaderboard": "Bestenliste",
+      "friends": "Freunde",
+      "my_activity": "Meine Aktivität",
+      "my_notes_reflections": "Meine Notizen & Reflexionen",
+      "achievements": "Erfolge",
+      "start_collecting_badges": "Starte deine Reise, um Abzeichen zu sammeln",
+      "badges_section": "Abzeichen",
+      "private_profile": "Privates Profil",
+      "private_profile_desc": "Verbirgt dein Profil vor anderen",
+      "private_account_title": "Dieses Konto ist privat",
+      "private_account_message": "Der Besitzer dieses Kontos möchte seine Erfolge privat halten.",
+      "no_badges_yet": "Noch keine Abzeichen",
+      "invited_friends": "Eingeladene Freunde"
+    },
+    "points": {
+      "title": "Punkte & Erfolge",
+      "tab_points": "Punkte",
+      "tab_badges": "Abzeichen",
+      "tab_history": "Verlauf",
+      "level": "Level {level}",
+      "next_level": "Noch {points} Punkte bis zum nächsten Level",
+      "total_points_label": "Gesamtpunkte",
+      "streak_label": "Engagement-Streak: {streak} Tage",
+      "daily_goals_title": "Tagesziele",
+      "rarity": {
+        "all": "Alle Seltenheiten",
+        "common": "Gewöhnlich",
+        "uncommon": "Ungewöhnlich",
+        "rare": "Selten",
+        "epic": "Episch",
+        "mythic": "Mythisch"
+      },
+      "no_history": "Noch kein Aktivitätsverlauf vorhanden.",
+      "daily_bonus_toast": "Du hast heute 10 Punkte für dein Engagement erhalten! ",
+      "goals": {
+        "dailyLogin": "Tägliche Anmeldung",
+        "dailyQuestion": "Herausforderungsfrage lösen",
+        "mapExploration": "Wahrzeichen auf Karte erkunden",
+        "share": "Vers oder Inhalt teilen",
+        "completedChapter": "Ganzes Kapitel lesen",
+        "favouriteVerse": "Einen Vers markieren",
+        "verseAnalysis": "Vers-Analyse durch KI",
+        "studyPlanProgress": "Fortschritt im Leseplan"
+      },
+      "points_reasons": {
+        "daily_login": "Tägliche Anmeldung",
+        "share_daily_verse": "Täglichen Vers von der Startseite teilen",
+        "highlight_daily_verse": "Täglichen Vers von der Startseite markieren",
+        "verse_analysis": "Vers-Analyse durch den Agios KI-Assistenten",
+        "study_plan_progress": "Fortschritt im täglichen Leseplan"
+      }
+    },
+    "shop": {
+      "title": "Agios Shop",
+      "subtitle": "Tausche deine Punkte gegen exklusive Funktionen ein",
+      "insufficient_points": "Entschuldigung, deine Punkte reichen nicht aus",
+      "purchase_success": "Herzlichen Glückwunsch! Du hast {item} erfolgreich gekauft",
+      "owned": "Besessen",
+      "use_freeze_toast": "Streak-Schutz verwendet, um dich zu schützen! ❄️",
+      "categories": {
+        "utility": "Hilfsmittel",
+        "appearance": "Erscheinungsbild & Stil",
+        "social": "Soziale Interaktion"
+      },
+      "items": {
+        "streak_freeze": {
+          "name": "Streak-Schutz",
+          "desc": "Schützt deinen Streak vor dem Abreißen, wenn du mal einen Tag vergisst, die App zu öffnen."
+        },
+        "theme_gold": {
+          "name": "Goldenes Design",
+          "desc": "Genieße eine luxuriöse goldene Benutzeroberfläche, die eines herausragenden Lesers würdig ist."
+        },
+        "title_word_lover": {
+          "name": "Titel: Wortliebhaber",
+          "desc": "Ein Ehrentitel, der neben deinem Namen in der Rangliste erscheint."
+        }
+      }
+    },
+    "competitions": {
+      "title": "Agios Wettbewerbe",
+      "greeting": "Hallo, {name}",
+      "guest_user": "Agios Guest",
+      "select_book": "Wähle ein Buch zum Starten",
+      "welcome_title": "Bücher-Herausforderung",
+      "welcome_desc": "Teste dein Wissen im Wort Gottes und sammle Punkte und Abzeichen",
+      "history_title": "Dein Ergebnisverlauf",
+      "redo": "Wiederholen",
+      "final_results": "Endergebnisse",
+      "back_to_books": "Zurück zu den Büchern",
+      "question_progress": "Frage {current} von {total}",
+      "streak_count": "{count} hintereinander",
+      "correct_feedback": "Richtige Antwort",
+      "incorrect_feedback": "Die richtige Antwort ist: {answer}",
+      "next_question": "Nächste Frage",
+      "cancel_quiz": "Wettbewerb abbrechen",
+      "error_no_questions": "Entschuldigung, momentan sind keine Fragen für diese Kategorie verfügbar.",
+      "points_reason_complete": "Abschluss des Wettbewerbs: {category}",
+      "points_reason_perfect": "Volle Punktzahl: {category}"
+    },
+    "studyPlans": {
+      "title": "Lesepläne",
+      "ai_button": "Jetzt intelligenten Plan entwerfen",
+      "search_placeholder": "Nach einem Plan suchen (z.B. Evangelium, Pfalmen...)",
+      "filters": {
+        "all": "Alle",
+        "custom": "Benutzerdefiniert",
+        "shared": "Geteilte Pläne"
+      },
+      "card": {
+        "ai_badge": "Intelligenter Agios-Assistent",
+        "shared_badge": "Geteilter Plan",
+        "community_plan": "Community-Plan",
+        "personal_plan": "Persönlicher Plan",
+        "by_author": "Von: {name}",
+        "completed_percent": "{percent}% abgeschlossen",
+        "continue": "Fortsetzen",
+        "start": "Jetzt starten"
+      },
+      "empty": {
+        "no_search_results": "Keine Ergebnisse für diese Suche",
+        "no_plans": "Momentan keine Pläne vorhanden",
+        "reset_search": "Alle Pläne anzeigen"
+      },
+      "delete_toast": {
+        "confirm_title": "Möchtest du diesen Plan dauerhaft löschen?",
+        "delete_success": "Erfolgreich gelöscht"
+      },
+      "details": {
+        "loading": "Dein Plan wird geladen...",
+        "not_found": "Plan nicht gefunden",
+        "progress_label": "Fortschritt in Prozent",
+        "by_author": "Von: {name}",
+        "undo_manual": "Manuelle Auswahl aufgehoben",
+        "done_manual": "Manuell ausgewählt",
+        "sync_error": "Fehler beim Synchronisieren der Daten",
+        "day_label": "Tag {day}"
+      },
+      "custom": {
+        "loading_title": "Agios entwirft eine besondere geistliche Reise für dich...",
+        "loading_sub": "Dies kann einige Sekunden dauern",
+        "form_title": "Intelligenter Plan-Designer",
+        "form_subtitle": "Sag 'Agios', wie du dein Herz heute beschäftigt, und es wird dir personalisierte biblische Lesungen vorschlagen.",
+        "mood_label": "Wie fühlst du dich momentan? Oder nach welchem Thema suchst du?",
+        "mood_placeholder": "Z.B.: Ich fühl mich besorgt um die Zukunft, oder ich möchte eine Studie über Geduld..",
+        "duration_label": "Was ist die bevorzugte Dauer des Plans?",
+        "duration_custom_placeholder": "Z.B.: 40",
+        "duration_suffix": "Tage",
+        "duration_limit_hint": "(Maximal 180 Tage)",
+        "intensity_label": "Wie viele Kapitel möchtest du täglich lesen?",
+        "share_label": "Teilungsoptionen",
+        "share_check": "Diesen Plan mit anderen im Bereich 'Geteilte Pläne' teilen",
+        "author_check": "Meinen Namen als Autor dieses Plans anzeigen",
+        "author_preview": "Der Plan wird erscheinen von: {name}",
+        "author_default": "Agios Benutzer",
+        "guest_hint": "Der Plan wird als 'Anonymer Beitrag' veröffentlicht, da du nicht angemeldet bist.",
+        "submit_btn": "Meine personalisierte Reise starten",
+        "submitting": "Vorbereitung läuft...",
+        "error_incomplete": "Bitte fülle zuerst die Daten aus",
+        "error_duration": "Bitte gib die Anzahl der Tage an",
+        "error_duration_max": "Die maximale Dauer für einen benutzerdefinierten Plan beträgt 180 Tage.",
+        "error_mood_short": "Die Beschreibung ist zu kurz. Erzähle uns mehr Details.",
+        "success_toast": "Dein Plan wurde erfolgreich erstellt!",
+        "ai_error": "KI konnte den Plan nicht erstellen",
+        "generic_error": "Fehler beim Erstellen des Plans",
+        "durations": {
+          "3": "3 Tage",
+          "7": "Eine Woche",
+          "14": "Zwei Wochen",
+          "30": "Ein Monat",
+          "90": "3 Monate",
+          "180": "6 Monate",
+          "custom": "Benutzerdefinierte Dauer"
+        },
+        "intensities": {
+          "1": "1 Kapitel täglich",
+          "2": "2 Kapitel täglich",
+          "3": "3 Kapitel täglich",
+          "default": "Ein Kapitel täglich"
+        }
+      }
+    },
+    "intro": {
+      "title": "Vergiss nicht, dich anzumelden",
+      "subtitle": "Erhalte mehr Vorteile nach der Erstellung eines neuen Kontos",
+      "features_title": "Warum solltest du dich anmelden?",
+      "features": [
+        { "title": "Völlig kostenlos", "desc": "Dieses System enthält keine Abonnements oder Gebühren, da es primär dem Dienst dient." },
+        { "title": "Deine Informationen sind sicher", "desc": "Alle eingegebenen Informationen sind sicher und verschlüsselt." },
+        { "title": "Mehrere Geräte", "desc": "Du kannst dasselbe Konto auf vielen Geräten nutzen." },
+        { "title": "Verse zu Favoriten hinzufügen", "desc": "Verliere nie wieder deine Lieblingsverse oder Notizen." },
+        { "title": "Lesepläne abschließen", "desc": "Behalte deinen Fortschritt in biblischen Plänen bei." },
+        { "title": "Punktesystem", "desc": "Verfolge dein geistliches Leben beim Bibellesen." },
+        { "title": "Mehr Vorteile", "desc": "Kontoinhaber erhalten frühzeitigen Zugriff auf neue Funktionen." }
+      ],
+      "cta_text": "Starte heute deine geistliche Reise und schließe dich uns an.",
+      "signup_btn": "Noch kein Konto? Erstelle ein neues",
+      "login_btn": "Bereits ein Konto? Melde dich an"
+    },
+    "contact": {
+      "title": "Kontakt",
+      "tagline": "Wir freuen uns über deine Meinungen und Vorschläge.",
+      "reasons_title": "Warum solltest du uns kontaktieren?",
+      "reasons": [
+        "Vorschläge zur Entwicklung von App-Funktionen teilen.",
+        "Ein technisches Problem oder einen Fehler in den Texten melden.",
+        "Technische Unterstützung bieten oder bei der Inhaltsverbesserung helfen.",
+        "Allgemeine Anfragen zu Agios-Diensten."
+      ],
+      "methods_title": "Offizielle Kontaktwege",
+      "email_btn": "E-Mail senden",
+      "facebook_btn": "Facebook-Seite",
+      "footer": "Wir bemühen uns, alle Anfragen so schnell wie möglich zu beantworten."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "subtitle": "Agios Bibel App",
+      "sections": {
+        "desc": "Diese Datenschutzerklärung gilt für die Agios Bibel App.",
+        "collection_title": "Datenerhebung und -verwendung",
+        "collection_text": "Die Anwendung sammelt Informationen, wenn du sie herunterlädst und verwendest.",
+        "collection_items": [
+          "IP-Adresse deines Geräts.",
+          "Besuchte Seiten und verbrachte Zeit in der App.",
+          "Betriebssystemversion deines mobilen Geräts."
+        ],
+        "ai_title": "Künstliche Intelligenz (KI)",
+        "ai_text": "Die Anwendung nutzt KI-Technologien, um die Benutzererfahrung zu verbessern.",
+        "third_party_title": "Zugriff durch Dritte",
+        "third_party_text": "Wir nutzen vertrauenswürdigere Drittanbieter-Dienste.",
+        "children_title": "Privatsphäre von Kindern",
+        "children_text": "Die Anwendung richtet sich nicht an Personen unter 13 Jahren.",
+        "contact_title": "Kontakt",
+        "contact_text": "Bei Fragen zum Datenschutz wende dich bitte an:"
+      },
+      "footer_effective": "Gültig ab: 22.03.2026",
+      "footer_rights": "© 2026 Agios System. All rights reserved."
+    },
+    "favourites": {
+      "title": "Meine Favoriten",
+      "tab_favs": "Favoriten",
+      "tab_notes": "Notizen",
+      "color_categories": "Farbenkategorien:",
+      "no_title": "Kein Titel",
+      "modal_title": "Farbe benennen",
+      "modal_placeholder": "Z.B.: Trostverse, Versprechen...",
+      "empty_color_prompt": "Wähle oben eine Kategorie aus, um Verse anzuzeigen",
+      "empty_list": "Noch keine Elemente vorhanden",
+      "error_save": "Fehler beim Speichern des Namens"
+    },
+    "share_preview": {
+      "title": "Design-Studio",
+      "subtitle": "Passe den Vers an und bewege ihn nach Belieben",
+      "label_font": "Schriftart",
+      "label_font_size": "Schriftgröße: {size}px",
+      "label_box_width": "Boxbreite: {width}%",
+      "label_line_height": "Zeilenabstand: {height}",
+      "label_background": "Hintergrund wählen",
+      "share_btn": "Teilen",
+      "download_btn": "Bild speichern",
+      "save_success": "Vers erfolgreich gespeichert",
+      "error_generic": "Fehler bei der Bearbeitung der Anfrage",
+      "share_title": "Vers aus der Agios App",
+      "share_dialog": "Design teilen über..."
+    },
+    "versions": {
+      "title": "Update-Verlauf",
+      "intro": "Wir befinden uns momentan in der Test- und Verbesserungsphase.",
+      "labels": {
+        "features": "Funktionen & Verbesserungen",
+        "fixes": "Fehlerbehebungen & Lösungen"
+      },
+      "history": [
+        {
+          "version": "2.6.2",
+          "date": "Aktuelles Update",
+          "title": "Umfassende Leistungs-, Design- und KI-Verbesserungen",
+          "features": [
+            "Extreme App-Verlangsamung behoben, funktioniert jetzt schnell in allen Netzwerken",
+            "Radikale Design- und Farbumstellungen für besseren Augenkomfort",
+            "Verbesserungen am Bibelausgabe-Design und der Buch-/Kapitelauswahl",
+            "Kopieren von arabischen Versen mit Diakritika hinzugefügt",
+            "Verbesserte KI-Analyse und Antwortgeschwindigkeit",
+            "Wesentliche Audio-Bibel-Erweiterungen mit Textsynchronisation"
+          ],
+          "fixes": [
+            "Mehrere von Benutzern gemeldete Fehler und Probleme behoben"
+          ]
+        },
+        {
+          "version": "2.5.0",
+          "date": "Aktuelles Update",
+          "title": "Umfassendes Profil-Update & allgemeine Verbesserungen",
+          "features": [
+            "Radikale Weiterentwicklung der persönlichen Profilseite, um sie interaktiver und moderner zu gestalten",
+            "Verbessertes und entwickeltes Abzeichen- und Punktesystem (XP), um die tägliche Interaktion zu fördern",
+            "Das Buch Ester wurde vollständig abgeschlossen und dem System hinzugefügt",
+            "Fehler bei der Berechnung des Interaktions-Streaks behoben, um Genauigkeit zu gewährleisten",
+            "Synchronisierungsprobleme bei Lieblingsversen zwischen verschiedenen Geräten behoben"
+          ],
+          "fixes": []
+        },
+        {
+          "version": "2.3.0",
+          "date": "Vorheriges Update",
+          "title": "Umfassende Verbesserungen & wichtige Korrekturen",
+          "features": [
+            "Radikale Fehlerbehebung und Verbesserung der Karten für ein besseres Erkundungسرlebnis",
+            "Erhebliche Absicherung der App and Daten zur Gewährleistung höchster Privatsphäre",
+            "Verbesserte KI-Leistung für Reaktionsfähigkeit auch bei schwacher Internetverbindung",
+            "Möglichkeit zur getrennten Auswahl von Buch und Kapitel für einfachere Navigation hinzugefügt",
+            "Vollständiges Protokoll aller Benutzerlesungen zur Verfolgung des geistlichen Wachstums hinzugefügt",
+            "Problem mit dem automatischen Ausschalten des Bildschirms während der App-Nutzung behoben"
+          ],
+          "fixes": []
+        },
+        {
+          "version": "2.2.0",
+          "date": "Vorheriges Update",
+          "title": "Sicherheitsupdate & KI-Verbesserungen",
+          "features": [
+            "Radikales Sicherheitsupdate zum Schutz der App und der Benutzerdaten",
+            "Verbesserter KI-Engine und Unterstützung für präzisere semantische Suche",
+            "Mehrsprachige Unterstützung und Parallelübersetzungen auf der Bibelseite",
+            "Verbesserte Leistung der Lesepläne zur Gewährleistung des Betriebs unter hohem Druck"
+          ],
+          "fixes": [
+            "Problem behoben, bei dem tägliche Aufgaben im Local-First-Modus nicht abgeschlossen wurden"
+          ]
+        },
+        {
+          "version": "2.1.2",
+          "date": "Vorheriges Update",
+          "title": "App-Größenreduzierung & iOS-Widget-Unterstützung",
+          "features": [
+            "App-Größe für schnellere Ladevorgänge und bessere Leistung deutlich reduziert",
+            "Umfassende Widget-Verbesserungen und offizielle Unterstützung für iPhone-Geräte",
+            "Seite 'Über die App' für klarere Informationen aktualisiert"
+          ],
+          "fixes": [
+            "Problem behoben, bei dem 'Vers des Tages' in nicht-arabischen Sprachen nicht funktionierte"
+          ]
+        },
+        {
+          "version": "2.1.1",
+          "date": "Vorheriges Update",
+          "title": "Audio & KI-Verbesserungen und UI-Korrekturen",
+          "features": [
+            "Umfassende Verbesserungen am Audio-Bibel-System zur Unterstützung aller Sprachen und Bücher",
+            "Verbesserte Reaktion und Zuverlässigkeit der KI-Funktionen in Suche und Analyse"
+          ],
+          "fixes": [
+            "Problem behoben, bei dem einige KI-Funktionen nicht mehr funktionierten",
+            "Problem mit doppeltem Zurück-Button auf Analyse- und Widget-Seiten behoben"
+          ]
+        },
+        {
+          "version": "2.1.0",
+          "date": "Vorheriges Update",
+          "title": "Widget-Unterstützung & Performance-Überholung",
+          "features": [
+            "Startbildschirm-Widgets hinzugefügt (Vers des Tages, Frage des Tages, Meine Punkte, Leseplan)",
+            "Die App-Leistung wurde für ein schnelleres Erlebnis deutlich verbessert",
+            "UI-Navigation und Interaktion vereinfacht",
+            "Verbesserte Datensynchronisation zwischen der App and den Widgets"
+          ],
+          "fixes": [
+            "Allgemeine technische Korrekturen und besserer Batterieverbrauch"
+          ]
+        },
+        {
+          "version": "2.0.4",
+          "date": "Vorheriges Update",
+          "title": "Wichtige Korrekturen, Sprachunterstützung & Entwickler-Links",
+          "features": [
+            "App Store, Google Play und Entwickler-Links auf der Seite 'Über uns' hinzugefügt",
+            "Unterstützung der französischen Sprache in Bibelkarten aktiviert"
+          ],
+          "fixes": [
+            "Absturz der KI-Analyseseite behoben",
+            "App-Absturz bei Auswahl der französischen Sprache behoben",
+            "Allgemeine Verbesserungen der Systemstabilität"
+          ]
+        },
+        {
+          "version": "2.0.3",
+          "date": "Vorheriges Update",
+          "title": "Einfacherer Zugang, einfachere Suche & UI-Verbesserungen",
+          "features": [
+            "Zugang zur Facebook-Seite vereinfacht",
+            "Sucherlebnis vereinfacht, damit es für mehr Nutzer leichter ist",
+            "Design der Bibel- und Suchseiten verbessert",
+            "Gesamته Versinteraktion vereinfacht"
+          ],
+          "fixes": [
+            "Problem behoben, bei dem Versbilder auf iPhone-Geräten nicht korrekt geteilt wurden",
+            "Problem mit der Referenz beim Teilen mehrerer Verse behoben"
+          ]
+        },
+        {
+          "version": "2.0.2",
+          "date": "Vorheriges Update",
+          "title": "Verbesserungen bei Suche, Auswahl & Tagesfrage",
+          "features": [
+            "Verbesserte Suche nach Geschwindigkeit in der App",
+            "Bessere Auswahl und Kopie von Verse",
+            "Wesentliche Verbesserungen der Tagesfrage",
+            "Vereinfachte Darstellung der Versanalyse"
+          ],
+          "fixes": [
+            "Problem behoben, das das Funktionieren der Karten verhinderte",
+            "Fehler bei Auswahl and Kopie von Versen behoben"
+          ]
+        },
+        {
+          "version": "2.0.1",
+          "date": "Vorheriges Update",
+          "title": "Technische Korrekturen & Verbesserungen",
+          "features": [],
+          "fixes": [
+            "Fehler der umgekehrten Referenzrichtung auf der Vers-Teilen-Seite behoben",
+            "Farbabweichung bei favorisierten Versen zwischen Such- und Bibelseite behoben",
+            "Fehler beim Speichern des Vers-des-Tages-Bildes bei iPhone-Nutzern behoben",
+            "Fehler beim Verlassen der App durch doppeltes Drücken der Zurück-Taste behoben"
+          ]
+        },
+        {
+          "version": "2.0.0",
+          "date": "Vorheriges Update",
+          "title": "Großes Update & Mehrsprachigkeits-Unterstützung",
+          "features": [
+            "Vollständige Umstrukturierung der App zur Unterstützung mehrerer Sprachen",
+            "Unterstützung für 3 neue Sprachen (Englisch, Französisch, Deutsch) mit den wichtigsten Funktionen",
+            "Verbesserte Anzeige und Formatierung des arabischen Textes in der Heiligen Schrift",
+            "Design-Verbesserungen und bessere Reaktionsfähigkeit für kleine Bildschirme",
+            "Verbesserte Benutzererfahrung und Weiterentwicklung der Homepage"
+          ],
+          "fixes": [
+            "Allgemeine Leistungsverbesserungen und Systemstabilität"
+          ]
+        },
+        {
+          "version": "1.8.4",
+          "date": "Vorheriges Update",
+          "title": "Taschkil-Präzision, Suchverbesserungen und Abzeichen",
+          "features": [
+            "Taschkil durch eine zu 100% präzise Version ersetzt",
+            "Suche in Leseplänen flexibler gestaltet",
+            "Design der Abzeichen-Seite verbessert"
+          ],
+          "fixes": [
+            "Problem behoben, bei dem Fortsetzungen auf der Kapitelseite nicht angezeigt wurden"
+          ]
+        },
+        {
+          "version": "1.8.3",
+          "date": "Vorheriges Update",
+          "title": "Schriftanpassung und Leseplan-Verbesserungen",
+          "features": [
+            "Möglichkeit hinzugefügt, die Schriftart des biblischen Textes zu ändern",
+            "Möglichkeit hinzugefügt, die Schriftstärke zu ändern",
+            "KI-Reaktionsfähigkeit in Leseplänen verbessert"
+          ],
+          "fixes": [
+            "Problem mit doppeltem Zurück-Button auf der Leseplan-Seite behoben"
+          ]
+        },
+        {
+          "version": "1.8.2",
+          "date": "Vorheriges Update",
+          "title": "Leistungsverbesserungen und Systemstabilität",
+          "features": [
+            "Reaktionsfähigkeit des Systems für angemeldete Benutzer verbessert",
+            "Schaltfläche zur Buchauswahl in der Bibel verbessert",
+            "System für die Derivatsuche verbessert"
+          ],
+          "fixes": [
+            "Kartenprobleme bei hoher Last behoben",
+            "Facebook-Link auf der Kontaktseite repariert",
+            "Fehler behoben, bei dem Tasten der Vers-Steuerung im hellen Modوس nicht erschienen",
+            "Falsche Auswahl der Navigationsleisten-Schaltflächen korrigiert"
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "date": "13. Mai 2026",
+          "title": "Veröffentlichung verbesserter Karten",
+          "features": [
+            "Kartenbibliothek um neue Karten erweitert",
+            "Intelligente Suche nach Orten und historischen Wahrzeichen hinzugefügt",
+            "Funktion zum Anzeigen eines Wahrzeichens und Navigieren zu dessen biblischen Erwähnungen hinzugefügt",
+            "Bereich 'KI testen' auf der Startseite für eine bessere Benutzererfahrung hinzugefügt"
+          ],
+          "fixes": [
+            "Langsamkeit in den Auswahl-Listen für Bücher und Kapitel behoben",
+            "Radikale Verbesserungen im Design der Wettbewerbsseite",
+            "Unschärfe in Dropdown-Menüs behoben"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "date": "12. Mai 2026",
+          "title": "Erste offizielle Veröffentlichung",
+          "features": [
+            "Die erste offizielle Version mit allen Kernfunktionen"
+          ],
+          "fixes": [
+            "Keine"
+          ]
+        }
+      ]
+    },
+    "offline": {
+      "title": "Keine Internetverbindung",
+      "desc": "Es scheint, dass du momentan nicht mit dem Netzwerk verbunden bist. Du kannst bereits geladene Inhalte lesen."
+    },
+    "analysis": {
+      "title_prefix": "Studie",
+      "ai_badge": "KI-gestützt",
+      "status_analyzing": "Der intelligente Agios-Assistent analysiert jetzt den Text...",
+      "wait_title": "Bitte warte ein wenig",
+      "wait_desc": "Um den Server zu schützen, warte bitte vor einer neuen Analyse. Die Analyse startet automatisch nach dem Countdown.",
+      "streaming_text": "Der intelligente Agios-Assistent schreibt gerade für dich...",
+      "disclaimer": "Diese Analyse wurde von einer KI erstellt. Bitte beziehe dich immer auf die Priester und die genehmigten Auslegungsbücher der koptischen Kirche.",
+      "toast_copy": "Analyse erfolgreich kopiert",
+      "toast_copy_paragraph": "Absatz kopiert",
+      "error_incomplete": "Verbindung unterbrochen, Analyse könnte unvollständig sein",
+      "error_generic": "Fehler beim Laden der Analyse. Bitte überprüfe deine Internetverbindung."
+    },
+    "interpretations": {
+      "no_data": "Auslegungsdaten nicht gefunden",
+      "title_prefix": "Bookauslegung",
+      "subtitle": "Analyse und Erklärung der Kapitel",
+      "default_title": "Bibelauslegung",
+      "chapter_title": "Kapitel {chapter}"
+    },
+    "components": {
+      "bible_nav": {
+        "title": "Schnellindex",
+        "search_placeholder": "Buch suchen...",
+        "home": "Start",
+        "read": "Lesen",
+        "maps": "Karten",
+        "search": "Suche",
+        "more": "Mehr"
+      },
+      "audio_player": {
+        "loading": "Ladevorgang...",
+        "speed": "Geschwindigkeit",
+        "settings": "Wiedergabeeinstellungen",
+        "volume": "Lautstärke",
+        "repeat": "Wiederholen",
+        "auto_play": "Autoplay",
+        "highlight": "Hervorheben",
+        "stop": "Stopp"
+      },
+      "book_selector": {
+        "title": "Bücher lesen",
+        "search_placeholder": "Nach einem Buch suchen...",
+        "no_results": "Wir haben kein Buch mit dem Namen \"{name}\" gefunden",
+        "testament_ot": "Altes Testament",
+        "testament_nt": "Neues Testament"
+      },
+      "top_header": {
+        "back": "Zurück"
+      },
+      "badges": {
+        "congrats": "Glückwunsch! Neuer Erfolg",
+        "share_achievement": "Erfolg teilen",
+        "view_all": "Alle Abzeichen anzeigen",
+        "share_title": "Neues Abzeichen!",
+        "share_text": "🎉 Ich habe ein neues Abzeichen in der Agios-App erhalten: {badge}!\n\"{req}\"\nLade die App herunter und schließe dich uns an.",
+        "share_dialog": "Abzeichen teilen über..."
+      }
+    },
+    "metadata": {
+      "title": "Offizielle Website | Agios Bible",
+      "description": "Eine integrierte Bibel-Website mit erweiterten Funktionen wie Suche, interaktiven Karten, Leseplänen und Wettbewerben."
+    },
+    "challenge_badges": {
+      "login28": { "name": "Stern der Beharrlichkeit", "desc": "Melde dich an und interagieren an mindestens 28 von 31 Tagen.", "action": "Anmelden" },
+      "quiz28": { "name": "Stern der Weisheit", "desc": "Beantworte das tägliche Quiz an mindestens 28 Tagen richtig.", "action": "Quiz öffnen" },
+      "referral20": { "name": "Stern der Einladung", "desc": "Gewinne 20 registrierte Nutzer über deinen Einladungslink.", "action": "Freund einladen" },
+      "message28": { "name": "Stern der Botschaft", "desc": "Lies den täglichen Vers oder die Botschaft an mindestens 28 Tagen.", "action": "Tagesvers lesen" },
+      "ai50": { "name": "Stern der Intelligenz", "desc": "Nutze Agios AI mindestens 50-mal erfolgreich.", "action": "Agios AI öffnen" },
+      "annotations50": { "name": "Stern der Betrachtung", "desc": "Markiere 50 Verse und schreibe für jeden eine persönliche Betrachtung.", "action": "Vers markieren" },
+      "plan15": { "name": "Stern des Plans", "desc": "Schließe einen Lernplan von mindestens 15 Tagen zu 100 % ab.", "action": "Lernpläne öffnen" },
+      "chosen_star": { "name": "The Chosen Star", "desc": "Erfülle alle sieben Herausforderungen der Weihnachtsaktion.", "action": "Fortschritt anzeigen" }
     }
-  },
-  "metadata": {
-    "title": "Offizielle Website | Agios Bible",
-    "description": "Eine integrierte Bibel-Website mit erweiterten Funktionen wie Suche, interaktiven Karten, Leseplänen und Wettbewerben."
   }
 }

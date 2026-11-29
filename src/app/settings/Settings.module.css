@@ -86,6 +86,16 @@
 .themeOption.active .themeCircle.light { background: #ffffff; color: #fbbf24; border-color: #fbbf24; box-shadow: 0 0 15px rgba(251, 191, 36, 0.3); }
 .themeOption.active .themeCircle.dark { background: #0f172a; color: #60a5fa; border-color: #60a5fa; box-shadow: 0 0 15px rgba(96, 165, 250, 0.3); }
 .themeOption.active .themeCircle.gold { background: #3f3101; color: #f59e0b; border-color: #f59e0b; box-shadow: 0 0 15px rgba(245, 158, 11, 0.4); }
+.themeOption.active .themeCircle.nativity {
+  background: linear-gradient(135deg, #1e1b4b 0%, #881337 50%, #b45309 100%);
+  color: #fef08a;
+  border-color: #fbbf24;
+  box-shadow: 0 0 20px rgba(251, 191, 36, 0.55), 0 0 10px rgba(220, 38, 38, 0.4);
+}
+.themeCircle.nativity {
+  background: #0f172a;
+  color: #fbbf24;
+}
 .themeOption.active .themeCircle.system { background: #475569; color: #e2e8f0; border-color: #e2e8f0; box-shadow: 0 0 15px rgba(226, 232, 240, 0.3); }
 
 .themeOption.active .themeLabel {

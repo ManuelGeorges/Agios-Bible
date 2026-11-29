@@ -20,7 +20,7 @@ const Footer = () => {
                 await navigator.share({
                     title: strings.profile.share_title,
                     text: strings.profile.share_text,
-                    url: 'https://agios-bible.vercel.app/',
+                    url: 'https://agios-bible.com/',
                 });
             } catch (error) {
                 console.error('Error sharing:', error);
@@ -34,7 +34,7 @@ const Footer = () => {
         <footer className={styles.footer}>
             <div className={styles.footerContent}>
                 <div className={styles.footerBrand}>
-                    <a href="https://agios-bible.vercel.app/">
+                    <a href="https://agios-bible.com/">
                         <img
                             src="/images/Agios.png"
                             alt="Agios Bible official logo"

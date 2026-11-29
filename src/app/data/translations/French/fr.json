@@ -1,9 +1,9 @@
 {
   "welcome": {
     "title": "Bienvenue sur Agios",
-    "subtitle": "Choisissez votre langue préférée pour continuer",
+    "subtitle": "Choisissez votre langue pr├⌐f├⌐r├⌐e pour continuer",
     "theme_title": "Apparence de l'application",
-    "theme_subtitle": "Choisissez le look qui convient à vos yeux, vous pourrez le changer plus tard dans les paramètres",
+    "theme_subtitle": "Choisissez le look qui convient ├á vos yeux, vous pourrez le changer plus tard dans les param├¿tres",
     "light_mode": "Mode Clair",
     "dark_mode": "Mode Sombre"
   },
@@ -15,14 +15,14 @@
     "password": "Mot de passe",
     "default_first_name": "Utilisateur",
     "default_last_name": "Nouveau",
-    "sync_error": "Échec de la synchronisation de la session",
+    "sync_error": "├ëchec de la synchronisation de la session",
     "day": "Jour",
     "chapter": "Chapitre",
-    "details": "Détails",
+    "details": "D├⌐tails",
     "view_all": "Voir tout",
     "continue_reading": "Continuer la lecture",
     "cancel": "Annuler",
-    "open_settings": "Ouvrir les paramètres",
+    "open_settings": "Ouvrir les param├¿tres",
     "loading": "Chargement...",
     "save": "Enregistrer",
     "delete": "Supprimer",
@@ -30,14 +30,14 @@
     "copy": "Copier",
     "search": "Rechercher",
     "all": "Tout",
-    "no_results": "Aucun résultat",
+    "no_results": "Aucun r├⌐sultat",
     "confirm": "Confirmer",
     "undo": "Annuler",
-    "download": "Télécharger",
+    "download": "T├⌐l├⌐charger",
     "back": "Retour",
-    "retry": "Réessayer",
-    "error_occurred": "Désolé, une erreur est survenue",
-    "internet_required": "Cette fonctionnalité nécessite une connexion internet",
+    "retry": "R├⌐essayer",
+    "error_occurred": "D├⌐sol├⌐, une erreur est survenue",
+    "internet_required": "Cette fonctionnalit├⌐ n├⌐cessite une connexion internet",
     "confirm_delete": "Voulez-vous supprimer ce fichier de votre appareil ?"
   },
   "login": {
@@ -45,44 +45,44 @@
     "submit": "Se connecter",
     "submitting": "Connexion en cours...",
     "error_auth": "E-mail ou mot de passe incorrect.",
-    "error_google": "Échec de la connexion with Google.",
-    "error_apple": "Échec de la connexion with Apple.",
+    "error_google": "├ëchec de la connexion with Google.",
+    "error_apple": "├ëchec de la connexion with Apple.",
     "no_account": "Vous n'avez pas de compte ?",
-    "create_account": "Créer un compte"
+    "create_account": "Cr├⌐er un compte"
   },
   "signup": {
-    "title": "Créer un nouveau compte",
-    "first_name": "Prénom",
+    "title": "Cr├⌐er un nouveau compte",
+    "first_name": "Pr├⌐nom",
     "last_name": "Nom",
-    "submit": "Créer un compte",
-    "submitting": "Création du compte en cours...",
+    "submit": "Cr├⌐er un compte",
+    "submitting": "Cr├⌐ation du compte en cours...",
     "error_name_required": "Veuillez entrer votre nom complet",
-    "error_generic": "Échec de la création du compte. L'e-mail est peut-être déjà utilisé.",
-    "error_google": "Échec de l'inscription with Google.",
-    "error_apple": "Échec de l'inscription with Apple.",
-    "has_account": "Vous avez déjà un compte ?",
+    "error_generic": "├ëchec de la cr├⌐ation du compte. L'e-mail est peut-├¬tre d├⌐j├á utilis├⌐.",
+    "error_google": "├ëchec de l'inscription with Google.",
+    "error_apple": "├ëchec de l'inscription with Apple.",
+    "has_account": "Vous avez d├⌐j├á un compte ?",
     "login": "Se connecter"
   },
   "home": {
     "greeting_guest": "Bienvenue dans votre voyage",
     "greeting_user": "Bonjour, {name}",
     "daily_goals": "Objectifs du jour",
-    "goals_progress": "{done} sur {total} tâches accomplies",
+    "goals_progress": "{done} sur {total} t├óches accomplies",
     "goals": {
       "dailyLogin": "Interaction quotidienne",
-      "dailyQuestion": "Question du défi",
+      "dailyQuestion": "Question du d├⌐fi",
       "mapExploration": "Exploration de la carte",
       "share": "Partage quotidien",
       "completedChapter": "Lire un chapitre",
       "favouriteVerse": "Surligner un verset",
       "verseAnalysis": "Analyse de verset (IA)",
-      "studyPlanProgress": "Progrès du plan"
+      "studyPlanProgress": "Progr├¿s du plan"
     },
     "quick_links": {
       "bible": "Bible",
       "maps": "Cartes",
       "search": "Recherche",
-      "plans": "Plans d'étude",
+      "plans": "Plans d'├⌐tude",
       "competitions": "Concours",
       "favorites": "Favoris",
       "widgets": "Widgets"
@@ -95,55 +95,55 @@
     "daily_verse": "Verset du jour",
     "verse_copy": "Copier",
     "verse_highlight": "Surligner",
-    "verse_highlighted": "Surligné",
-    "ask_agios": "Demander à Agios",
+    "verse_highlighted": "Surlign├⌐",
+    "ask_agios": "Demander ├á Agios",
     "color_palette_title": "Choisir la couleur de surlignage",
     "clear_highlight": "Supprimer le surlignage",
-    "daily_challenge": "Défi du jour",
-    "ai_features_title": "Essayer les fonctionnalités IA",
+    "daily_challenge": "D├⌐fi du jour",
+    "ai_features_title": "Essayer les fonctionnalit├⌐s IA",
     "ai_features": {
       "derivatives": {
-        "title": "Recherche de racines/dérivés",
+        "title": "Recherche de racines/d├⌐riv├⌐s",
         "desc": "Recherche intelligente de mots et de leurs racines linguistiques"
       },
       "semantic": {
-        "title": "Recherche sémantique et explicative",
+        "title": "Recherche s├⌐mantique et explicative",
         "desc": "Recherchez des versets bibliques en expliquant leur signification ou leur contexte with l'assistant intelligent Agios"
       },
       "custom_plan": {
-        "title": "Créer un plan IA",
-        "desc": "Dites à 'Agios' comment vous vous sentez et il vous suggérera un plan"
+        "title": "Cr├⌐er un plan IA",
+        "desc": "Dites ├á 'Agios' comment vous vous sentez et il vous sugg├⌐rera un plan"
       },
       "analysis": {
-        "title": "Assistant Agios (Analyse & Interprétation)",
-        "desc": "Analyse théologique et interprétation patristique profonde soutenue par l'IA pour tous les textes"
+        "title": "Assistant Agios (Analyse & Interpr├⌐tation)",
+        "desc": "Analyse th├⌐ologique et interpr├⌐tation patristique profonde soutenue par l'IA pour tous les textes"
       }
     },
     "active_plans": "Vos plans actifs",
     "plan_progress": "Jour {done} sur {total}",
     "toasts": {
-      "copied": "Copié",
-      "share_success": "Bravo ! Partage quotidien enregistré +10 points",
-      "correct_answer": "Bonne réponse !",
-      "wrong_answer": "Mauvaise réponse",
-      "deleted_from_treasures": "Supprimé de vos trésors",
-      "deleted_from_favs": "Supprimé de vos favoris",
-      "added_to_favs_points": "Génial ! Ajouté aux favoris +5 points",
-      "highlight_updated": "Couleur de surlignage mise à jour",
-      "added_points": "Génial ! +5 points ajoutés",
+      "copied": "Copi├⌐",
+      "share_success": "Bravo ! Partage quotidien enregistr├⌐ +10 points",
+      "correct_answer": "Bonne r├⌐ponse !",
+      "wrong_answer": "Mauvaise r├⌐ponse",
+      "deleted_from_treasures": "Supprim├⌐ de vos tr├⌐sors",
+      "deleted_from_favs": "Supprim├⌐ de vos favoris",
+      "added_to_favs_points": "G├⌐nial ! Ajout├⌐ aux favoris +5 points",
+      "highlight_updated": "Couleur de surlignage mise ├á jour",
+      "added_points": "G├⌐nial ! +5 points ajout├⌐s",
       "welcome_new": "Bienvenue sur Agios ! ",
-      "streak_bonus": "Bonus de régularité ! +{points} points ",
-      "badge_unlocked": " Félicitations ! Vous avez débloqué : {badgeName}",
+      "streak_bonus": "Bonus de r├⌐gularit├⌐ ! +{points} points ",
+      "badge_unlocked": " F├⌐licitations ! Vous avez d├⌐bloqu├⌐ : {badgeName}",
       "good_morning": "Bonjour {userName} ! +10 points ",
-      "welcome_back": "Bon retour parmi nous ! Série du jour : {streak} "
+      "welcome_back": "Bon retour parmi nous ! S├⌐rie du jour : {streak} "
     }
   },
   "widgets": {
     "title": "Widgets",
-    "subtitle": "Ajoutez vos infos les plus importantes à votre écran d'accueil pour un accès rapide",
-    "add_to_home": "Ajouter à l'écran d'accueil",
-    "android_only": "Cette fonctionnalité est désormais disponible pour les utilisateurs d'Android et d'iOS",
-    "how_to_ios": "Pour ajouter un widget on iPhone, appuyez longuement sur l'écran d'accueil et sélectionnez Agios Bible",
+    "subtitle": "Ajoutez vos infos les plus importantes ├á votre ├⌐cran d'accueil pour un acc├¿s rapide",
+    "add_to_home": "Ajouter ├á l'├⌐cran d'accueil",
+    "android_only": "Cette fonctionnalit├⌐ est d├⌐sormais disponible pour les utilisateurs d'Android et d'iOS",
+    "how_to_ios": "Pour ajouter un widget on iPhone, appuyez longuement sur l'├⌐cran d'accueil et s├⌐lectionnez Agios Bible",
     "items": {
       "verse": {
         "title": "Verset du jour",
@@ -151,58 +151,58 @@
       },
       "question": {
         "title": "Question du jour",
-        "desc": "Défis quotidiens et questions rapides"
+        "desc": "D├⌐fis quotidiens et questions rapides"
       },
       "studyPlan": {
         "title": "Plan de lecture",
         "desc": "Suivez votre progression dans le plan de lecture actuel"
       },
       "points": {
-        "title": "Mes points & Série",
-        "desc": "Suivez vos points et vos jours d'engagement consécutifs"
+        "title": "Mes points & S├⌐rie",
+        "desc": "Suivez vos points et vos jours d'engagement cons├⌐cutifs"
       }
     },
-    "success_toast": "Le système va maintenant vous demander de confirmer l'ajout de l'outil"
+    "success_toast": "Le syst├¿me va maintenant vous demander de confirmer l'ajout de l'outil"
   },
   "settings": {
-    "title": "Paramètres",
+    "title": "Param├¿tres",
     "language": "Langue de l'application",
     "appearance": {
       "title": "Apparence de l'application",
       "light": "Clair",
       "dark": "Sombre",
-      "system": "Système"
+      "system": "Syst├¿me"
     },
     "bible": {
-      "title": "Paramètres des versets",
+      "title": "Param├¿tres des versets",
       "verse_per_line": "Chaque verset sur une nouvelle ligne",
       "verse_per_line_desc": "Afficher le texte sous forme de liste au lieu d'un paragraphe",
       "show_tashkeel": "Afficher le Tashkeel (Vocalisation)",
       "show_tashkeel_desc": "Afficher le texte with ou sans diacritiques",
-      "parallel_language": "Langue parallèle (côte à côte)",
-      "parallel_language_desc": "Afficher une autre traduction à côté du texte principal",
-      "none": "Désactivé",
+      "parallel_language": "Langue parall├¿le (c├┤te ├á c├┤te)",
+      "parallel_language_desc": "Afficher une autre traduction ├á c├┤t├⌐ du texte principal",
+      "none": "D├⌐sactiv├⌐",
       "font_type": "Type de police (Arabe)",
       "font_weight": "Graisse de la police ({weight})",
       "font_size": "Taille de police de lecture ({size}px)",
       "letter_spacing": "Espacement des lettres et des mots ({spacing}px)",
       "reading_background": "Fond de lecture",
-      "reading_background_desc": "Choisissez des couleurs confortables ou un contraste renforcé pour améliorer la lisibilité.",
-      "reading_theme_default": "Par défaut",
+      "reading_background_desc": "Choisissez des couleurs confortables ou un contraste renforc├⌐ pour am├⌐liorer la lisibilit├⌐.",
+      "reading_theme_default": "Par d├⌐faut",
       "reading_theme_warm": "Chaud",
-      "reading_theme_sepia": "Sépia",
+      "reading_theme_sepia": "S├⌐pia",
       "reading_theme_dark": "Sombre",
-      "reading_theme_high_contrast": "Contraste élevé",
+      "reading_theme_high_contrast": "Contraste ├⌐lev├⌐",
       "line_spacing": "Interligne ({height})",
-      "line_spacing_desc": "Augmentez l’espace entre les lignes pour faciliter le suivi de la lecture.",
-      "keep_app_awake": "Garder l'application éveillée",
-      "keep_app_awake_desc": "Empêche l'écran de s'éteindre dans toutes les sections de l'application",
-      "keep_bible_awake": "Garder la Bible éveillée",
-      "keep_bible_awake_desc": "Empêche l'écran de s'éteindre uniquement pendant la lecture",
+      "line_spacing_desc": "Augmentez lΓÇÖespace entre les lignes pour faciliter le suivi de la lecture.",
+      "keep_app_awake": "Garder l'application ├⌐veill├⌐e",
+      "keep_app_awake_desc": "Emp├¬che l'├⌐cran de s'├⌐teindre dans toutes les sections de l'application",
+      "keep_bible_awake": "Garder la Bible ├⌐veill├⌐e",
+      "keep_bible_awake_desc": "Emp├¬che l'├⌐cran de s'├⌐teindre uniquement pendant la lecture",
       "preview": {
-        "line_1": "1 Voici à quoi ressembleront les versets",
-        "line_2": "2 Lorsque l'option 'Chaque verset sur une nouvelle ligne' est activée",
-        "paragraph": "1 Voici à quoi ressembleront les versets dans le système de paragraphe continu."
+        "line_1": "1 Voici ├á quoi ressembleront les versets",
+        "line_2": "2 Lorsque l'option 'Chaque verset sur une nouvelle ligne' est activ├⌐e",
+        "paragraph": "1 Voici ├á quoi ressembleront les versets dans le syst├¿me de paragraphe continu."
       }
     },
     "notifications": {
@@ -215,35 +215,35 @@
       },
       "question": {
         "title": "Question du jour",
-        "desc": "Défis et concours quotidiens"
+        "desc": "D├⌐fis et concours quotidiens"
       },
       "study_plans": {
-        "title": "Rappel des plans d'étude",
+        "title": "Rappel des plans d'├⌐tude",
         "desc": "Rappel pour suivre les lectures quotidiennes restantes"
       },
       "streak": {
-        "title": "Alerte de protection de série",
-        "desc": "Rappel avant la fin de la journée pour maintenir votre série"
+        "title": "Alerte de protection de s├⌐rie",
+        "desc": "Rappel avant la fin de la journ├⌐e pour maintenir votre s├⌐rie"
       },
       "app_suggestions": {
-        "title": "Suggestions et fonctionnalités",
-        "desc": "Découvrez les nouvelles fonctionnalités d'Agios"
+        "title": "Suggestions et fonctionnalit├⌐s",
+        "desc": "D├⌐couvrez les nouvelles fonctionnalit├⌐s d'Agios"
       },
       "updates": {
-        "title": "Notifications de mise à jour",
+        "title": "Notifications de mise ├á jour",
         "desc": "Alerte lorsqu'une nouvelle version de l'application est disponible"
       }
     },
     "account": {
       "title": "Gestion du compte",
-      "desc": "Gérez votre compte ici. Veuillez noter que la suppression du compte effacera définitivement toutes vos données.",
-      "logout": "Déconnexion",
-      "delete_account": "Supprimer le compte définitivement",
-      "delete_confirm": "Êtes-vous sûr de vouloir supprimer votre compte définitivement ? Cette action est irréversible.",
-      "fresh_login_required": "Pour des raisons de sécurité, la suppression du compte nécessite une connexion récente. Veuillez vous déconnecter puis vous reconnecter.",
-      "delete_success": "Compte et données supprimés with succès.",
+      "desc": "G├⌐rez votre compte ici. Veuillez noter que la suppression du compte effacera d├⌐finitivement toutes vos donn├⌐es.",
+      "logout": "D├⌐connexion",
+      "delete_account": "Supprimer le compte d├⌐finitivement",
+      "delete_confirm": "├ètes-vous s├╗r de vouloir supprimer votre compte d├⌐finitivement ? Cette action est irr├⌐versible.",
+      "fresh_login_required": "Pour des raisons de s├⌐curit├⌐, la suppression du compte n├⌐cessite une connexion r├⌐cente. Veuillez vous d├⌐connecter puis vous reconnecter.",
+      "delete_success": "Compte et donn├⌐es supprim├⌐s with succ├¿s.",
       "delete_error": "Une erreur est survenue lors de la suppression du compte.",
-      "reauth_required": "Session de sécurité expirée. Veuillez vous reconnecter."
+      "reauth_required": "Session de s├⌐curit├⌐ expir├⌐e. Veuillez vous reconnecter."
     },
     "sync": {
       "title": "Synchronisation & Cloud",
@@ -252,77 +252,77 @@
     },
     "permission_modal": {
       "title": "Activer les notifications",
-      "desc": "Veuillez activer les notifications dans les paramètres du téléphone pour recevoir le contenu quotidien."
+      "desc": "Veuillez activer les notifications dans les param├¿tres du t├⌐l├⌐phone pour recevoir le contenu quotidien."
     }
   },
   "about": {
-    "title": "À propos d'Agios",
-    "tagline": "\"Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier\" (Ps 119:105)",
+    "title": "├Ç propos d'Agios",
+    "tagline": "\"Ta parole est une lampe ├á mes pieds, Et une lumi├¿re sur mon sentier\" (Ps 119:105)",
     "story": {
       "title": "Histoire & Objectif",
-      "p1": "Le projet Agios a été lancé with la vision de fournir une expérience numérique sophistiquée pour l'étude de la Bible. La phase initiale a commencé par une participation au festival de Kérygme de Saint-Marc à Alexandrie, où le projet a cherché à fournir des solutions techniques innovantes telles que la recherche linguistique avancée, des cartes interactives des lieux saints et une interface utilisateur moderne.",
-      "p2": "Après le succès de ses débuts, le développement de la plateforme s'est poursuivi pour en faire une référence complète combinant outils d'étude et fonctions techniques modernes, répondant aux besoins des jeunes et des étudiants à l'ère numérique."
+      "p1": "Le projet Agios a ├⌐t├⌐ lanc├⌐ with la vision de fournir une exp├⌐rience num├⌐rique sophistiqu├⌐e pour l'├⌐tude de la Bible. La phase initiale a commenc├⌐ par une participation au festival de K├⌐rygme de Saint-Marc ├á Alexandrie, o├╣ le projet a cherch├⌐ ├á fournir des solutions techniques innovantes telles que la recherche linguistique avanc├⌐e, des cartes interactives des lieux saints et une interface utilisateur moderne.",
+      "p2": "Apr├¿s le succ├¿s de ses d├⌐buts, le d├⌐veloppement de la plateforme s'est poursuivi pour en faire une r├⌐f├⌐rence compl├¿te combinant outils d'├⌐tude et fonctions techniques modernes, r├⌐pondant aux besoins des jeunes et des ├⌐tudiants ├á l'├¿re num├⌐rique."
     },
     "developer": {
-      "title": "À propos du développeur",
-      "desc": "Le système Agios a été développé par Manuel Georges, a software developer spécialisé dans la création d'applications web et mobiles innovantes au service de l'Église.",
+      "title": "├Ç propos du d├⌐veloppeur",
+      "desc": "Le syst├¿me Agios a ├⌐t├⌐ d├⌐velopp├⌐ par Manuel Georges, a software developer sp├⌐cialis├⌐ dans la cr├⌐ation d'applications web et mobiles innovantes au service de l'├ëglise.",
       "portfolio": "Portfolio"
     },
     "vision": {
       "title": "Notre Vision",
-      "desc": "La vision d'Agios est d'être un pont technique reliant les générations à la Parole de Dieu, en utilisant des outils modernes pour présenter le contenu biblique de manière attrayante et simplifiée, tout en restant pleinement engagé envers les fondements de la foi orthodoxe."
+      "desc": "La vision d'Agios est d'├¬tre un pont technique reliant les g├⌐n├⌐rations ├á la Parole de Dieu, en utilisant des outils modernes pour pr├⌐senter le contenu biblique de mani├¿re attrayante et simplifi├⌐e, tout en restant pleinement engag├⌐ envers les fondements de la foi orthodoxe."
     },
     "thanks": {
       "title": "Remerciements",
-      "priest_name": "Rév. Père Athanasios",
-      "priest_desc": "Nous exprimons notre profonde gratitude et notre amour à {name} for son soin paternel constant envers ce travail depuis ses débuts.",
-      "priest_abraam_name": "Très Révérend Père Abraam Emil",
-      "priest_abraam_desc": "Nous exprimons notre gratitude particulière et notre profonde reconnaissance au {name} (Vicaire Général du Patriarcat à Alexandrie) for son immense soutien paternel lors des premières phases de lancement de l'application, ainsi que pour son aide précieuse dans sa diffusion, son financement et la mobilisation de tous les moyens matériels et moraux nécessaires à la réussite de ce projet.",
-      "fcbh": "Merci spécial à Faith Comes By Hearing pour avoir fourni la merveilleuse bibliothèque audio de M. Adel Noshy, et pour leur soutien technique continu.",
-      "church": "Merci à notre église locale, l'Église de l'Archange Michel à Mostafa Kamel - Alexandrie, pour son soutien constant.",
-      "translations": "La traduction Louis Segond est utilisée pour le français, Smith & Van Dyke pour l'arabe, World English Bible pour l'anglais et Luther pour l'allemand. Toutes ces traductions sont open-source et légalement autorisées.",
-      "general": "Merci spécial à tous ceux qui ont contribué par des conseils techniques ou spirituels, et à tous ceux qui ont partagé ce travail."
+      "priest_name": "R├⌐v. P├¿re Athanasios",
+      "priest_desc": "Nous exprimons notre profonde gratitude et notre amour ├á {name} for son soin paternel constant envers ce travail depuis ses d├⌐buts.",
+      "priest_abraam_name": "Tr├¿s R├⌐v├⌐rend P├¿re Abraam Emil",
+      "priest_abraam_desc": "Nous exprimons notre gratitude particuli├¿re et notre profonde reconnaissance au {name} (Vicaire G├⌐n├⌐ral du Patriarcat ├á Alexandrie) for son immense soutien paternel lors des premi├¿res phases de lancement de l'application, ainsi que pour son aide pr├⌐cieuse dans sa diffusion, son financement et la mobilisation de tous les moyens mat├⌐riels et moraux n├⌐cessaires ├á la r├⌐ussite de ce projet.",
+      "fcbh": "Merci sp├⌐cial ├á Faith Comes By Hearing pour avoir fourni la merveilleuse biblioth├¿que audio de M. Adel Noshy, et pour leur soutien technique continu.",
+      "church": "Merci ├á notre ├⌐glise locale, l'├ëglise de l'Archange Michel ├á Mostafa Kamel - Alexandrie, pour son soutien constant.",
+      "translations": "La traduction Louis Segond est utilis├⌐e pour le fran├ºais, Smith & Van Dyke pour l'arabe, World English Bible pour l'anglais et Luther pour l'allemand. Toutes ces traductions sont open-source et l├⌐galement autoris├⌐es.",
+      "general": "Merci sp├⌐cial ├á tous ceux qui ont contribu├⌐ par des conseils techniques ou spirituels, et ├á tous ceux qui ont partag├⌐ ce travail."
     },
-    "footer": "© 2026 Agios System - Tous droits réservés"
+    "footer": "┬⌐ 2026 Agios System - Tous droits r├⌐serv├⌐s"
   },
   "audio": {
     "artist_default": "Sainte Bible",
     "album": "Agios Media",
     "track_title": "Louis Segond version - {book} {chapter}",
-    "download_success": "Chapitre enregistré avec succès pour une écoute hors ligne",
-    "download_error": "Échec du téléchargement du fichier, veuillez vérifier votre connexion",
-    "deleted": "Fichier téléchargé supprimé"
+    "download_success": "Chapitre enregistr├⌐ avec succ├¿s pour une ├⌐coute hors ligne",
+    "download_error": "├ëchec du t├⌐l├⌐chargement du fichier, veuillez v├⌐rifier votre connexion",
+    "deleted": "Fichier t├⌐l├⌐charg├⌐ supprim├⌐"
   },
   "bible": {
     "title": "Sainte Bible",
     "chapter_label": "Chapitre",
-    "ask_agios": "Demander à Agios",
+    "ask_agios": "Demander ├á Agios",
     "loading": "Chargement du contenu...",
     "share_title": "Verset de la Sainte Bible",
     "share_dialog": "Partager le verset via...",
-    "share_not_supported": "Partage non supporté, texte copié à la place",
+    "share_not_supported": "Partage non support├⌐, texte copi├⌐ ├á la place",
     "reading_history": "Historique de lecture",
     "no_history": "Pas encore d'historique",
     "start_reading": "Commencer la lecture maintenant",
-    "clear_history_confirm": "Êtes-vous sûr de vouloir effacer votre historique de lecture ?",
+    "clear_history_confirm": "├ètes-vous s├╗r de vouloir effacer votre historique de lecture ?",
     "reasons": {
       "share_verse": "Partager un verset",
       "copy_verse": "Copier un verset",
       "share_verses": "Partager plusieurs versets",
       "favourite": "Ajouter aux favoris",
-      "note": "Écrire une réflexion personnelle",
+      "note": "├ëcrire une r├⌐flexion personnelle",
       "undo_chapter": "Annuler la lecture du chapitre",
-      "complete_chapter": "Chapitre lu entièrement"
+      "complete_chapter": "Chapitre lu enti├¿rement"
     },
     "toasts": {
-      "copied": "Copié",
-      "copied_precise": "Copié with précision",
-      "highlighted": "Surligné",
-      "highlight_removed": "Surlignage supprimé",
-      "note_saved": "Note enregistrée",
-      "plan_day_complete": "Félicitations ! Vous avez terminé les lectures d'aujourd'hui",
-      "plan_all_complete": "Génial ! Vous avez terminé tout le plan d'étude",
-      "chapter_undo": "Chapitre désélectionné",
+      "copied": "Copi├⌐",
+      "copied_precise": "Copi├⌐ with pr├⌐cision",
+      "highlighted": "Surlign├⌐",
+      "highlight_removed": "Surlignage supprim├⌐",
+      "note_saved": "Note enregistr├⌐e",
+      "plan_day_complete": "F├⌐licitations ! Vous avez termin├⌐ les lectures d'aujourd'hui",
+      "plan_all_complete": "G├⌐nial ! Vous avez termin├⌐ tout le plan d'├⌐tude",
+      "chapter_undo": "Chapitre d├⌐s├⌐lectionn├⌐",
       "audio_not_found": "Audio non disponible pour ce chapitre",
       "audio_not_available_lang": "Audio non disponible pour cette langue actuellement"
     },
@@ -331,13 +331,13 @@
       "image_design": "Design d'image",
       "note": "Note",
       "ai_analysis": "Analyse IA",
-      "text_settings": "Paramètres du texte"
+      "text_settings": "Param├¿tres du texte"
     },
     "notes": {
-      "title": "Ajoutez votre réflexion personnelle",
-      "placeholder": "Écrivez ici ce qui a touché votre cœur dans ce verset..."
+      "title": "Ajoutez votre r├⌐flexion personnelle",
+      "placeholder": "├ëcrivez ici ce qui a touch├⌐ votre c┼ôur dans ce verset..."
     },
-    "chapter_complete_btn": "Chapitre terminé",
+    "chapter_complete_btn": "Chapitre termin├⌐",
     "books_title": "Choisir le livre",
     "testament_ot": "Ancien Testament",
     "testament_nt": "Nouveau Testament",
@@ -347,42 +347,42 @@
   "maps": {
     "title": "Cartes Bibliques",
     "search_placeholder": "Rechercher un lieu ou une ville...",
-    "no_results": "Aucune résultat ne correspond à votre recherche",
-    "eras_placeholder": "Époques",
-    "choose_era": "Choisir l'époque",
-    "all_eras": "Toutes les époques",
+    "no_results": "Aucune r├⌐sultat ne correspond ├á votre recherche",
+    "eras_placeholder": "├ëpoques",
+    "choose_era": "Choisir l'├⌐poque",
+    "all_eras": "Toutes les ├⌐poques",
     "jump_to_place": "Aller au lieu...",
     "style_map": "Carte",
     "style_satellite": "Satellite",
     "style_topo": "Topo 3D",
     "default_point_book": "Lieu historique",
-    "no_info": "Aucune information supplémentaire disponible pour ce lieu.",
+    "no_info": "Aucune information suppl├⌐mentaire disponible pour ce lieu.",
     "read_in_bible": "Lire dans la Bible",
     "era_names": {
-      "0": "Épouse d'Abraham",
-      "1": "Exode & Conquête",
+      "0": "├ëpouse d'Abraham",
+      "1": "Exode & Conqu├¬te",
       "2": "Juges & Royaume Uni",
-      "3": "Royaume Divisé & Exil",
+      "3": "Royaume Divis├⌐ & Exil",
       "4": "Post-Exil & Ancien Testament",
-      "5": "Évangiles",
-      "6": "Église primitive & Voyages des Apôtres"
+      "5": "├ëvangiles",
+      "6": "├ëglise primitive & Voyages des Ap├┤tres"
     },
-    "points_reason": "Lieu découvert : {name}",
+    "points_reason": "Lieu d├⌐couvert : {name}",
     "toasts": {
       "points_earned": "+{amount} points : {reason}"
     },
-    "error_offline": "Les cartes 3D nécessitent une connexion internet"
+    "error_offline": "Les cartes 3D n├⌐cessitent une connexion internet"
   },
   "search": {
     "title": "Recherche Biblique",
     "placeholder_derivatives": "Entrez un seul mot...",
-    "placeholder_default": "Entrez le mot à rechercher...",
+    "placeholder_default": "Entrez le mot ├á rechercher...",
     "button_search": "Rechercher maintenant",
-    "type_literal": "Recherche littérale",
+    "type_literal": "Recherche litt├⌐rale",
     "type_derivatives": "Recherche de racines (IA)",
-    "type_semantic": "Recherche sémantique (IA)",
+    "type_semantic": "Recherche s├⌐mantique (IA)",
     "rules_cooldown_text": "Disponible dans {time}s",
-    "display_settings": "Paramètres d'affichage :",
+    "display_settings": "Param├¿tres d'affichage :",
     "option_title": "Titre",
     "option_reason": "Explication",
     "label_testament": "Testament",
@@ -396,16 +396,16 @@
     "status_analyzing": "Analyse linguistique en cours...",
     "status_searching": "Recherche dans la Sainte Bible...",
     "warning_static_word": "Alerte : Mot statique ou nom propre",
-    "warning_static_word_desc": "Ce mot n'a pas de dérivés conjugués réels en arabe. Recherche limitée aux occurrences directes.",
-    "ai_verified": "Vérifié linguistiquement par l'assistant Agios",
-    "toggle_derivatives_hide": "Masquer les options de racine ▲",
-    "toggle_derivatives_show": "Personnaliser les mots de recherche ▼",
+    "warning_static_word_desc": "Ce mot n'a pas de d├⌐riv├⌐s conjugu├⌐s r├⌐els en arabe. Recherche limit├⌐e aux occurrences directes.",
+    "ai_verified": "V├⌐rifi├⌐ linguistiquement par l'assistant Agios",
+    "toggle_derivatives_hide": "Masquer les options de racine Γû▓",
+    "toggle_derivatives_show": "Personnaliser les mots de recherche Γû╝",
     "extracted_root": "Racine extraite :",
-    "select_all": "Tout sélectionner",
-    "deselect_all": "Tout désélectionner",
+    "select_all": "Tout s├⌐lectionner",
+    "deselect_all": "Tout d├⌐s├⌐lectionner",
     "loading_wait": "Recherche en cours, veuillez patienter...",
-    "results_count_semantic": "Résultats intelligents : {count} versets",
-    "results_count_default": "Résultats de recherche : {count} versets",
+    "results_count_semantic": "R├⌐sultats intelligents : {count} versets",
+    "results_count_default": "R├⌐sultats de recherche : {count} versets",
     "copy_all": "Tout copier",
     "share_all": "Tout partager",
     "selection_copy": "Copier {count} versets",
@@ -416,14 +416,14 @@
     "copy_group": "Copier la section",
     "share_group": "Partager la section",
     "toast_login_required": "Connectez-vous d'abord",
-    "toast_delete_success": "Surlignage supprimé",
-    "toast_save_success": "Enregistré with succès",
-    "toast_fav_exists": "Les versets sélectionnés sont déjà dans les favoris",
-    "toast_fav_added": "{count} versets ajoutés aux favoris",
-    "toast_analyze_chapter_limit": "L'analyse est disponible uniquement pour les versets du même chapitre",
-    "toast_copy_success": "Verset copié ✨",
-    "toast_semantic_error": "Désolé, le serveur est occupé. Veuillez réessayer dans une minute.",
-    "error_derivatives_limit": "Le système nécessite un seul mot pour la précision.",
+    "toast_delete_success": "Surlignage supprim├⌐",
+    "toast_save_success": "Enregistr├⌐ with succ├¿s",
+    "toast_fav_exists": "Les versets s├⌐lectionn├⌐s sont d├⌐j├á dans les favoris",
+    "toast_fav_added": "{count} versets ajout├⌐s aux favoris",
+    "toast_analyze_chapter_limit": "L'analyse est disponible uniquement pour les versets du m├¬me chapitre",
+    "toast_copy_success": "Verset copi├⌐ Γ£¿",
+    "toast_semantic_error": "D├⌐sol├⌐, le serveur est occup├⌐. Veuillez r├⌐essayer dans une minute.",
+    "error_derivatives_limit": "Le syst├¿me n├⌐cessite un seul mot pour la pr├⌐cision.",
     "error_arabic_only": "Veuillez entrer un mot arabe correct uniquement.",
     "reason_search": "Recherche de verset/mot",
     "reason_highlight": "Surligner un verset de la recherche",
@@ -432,13 +432,13 @@
     "reason_share": "Partager un verset de la recherche",
     "reason_copy_multi": "Copier plusieurs versets",
     "reason_share_multi": "Partager plusieurs versets",
-    "reason_copy_all": "Copier tous les résultats",
-    "reason_share_all": "Partager tous les résultats",
+    "reason_copy_all": "Copier tous les r├⌐sultats",
+    "reason_share_all": "Partager tous les r├⌐sultats",
     "reason_copy_semantic": "Copier la section de recherche intelligente",
     "reason_share_semantic": "Partager la section de recherche intelligente",
-    "note_placeholder": "Écrivez votre réflexion personnelle ici...",
-    "select_prompt": "Sélectionner {label}",
-    "ai_disclaimer": "Ces résultats ont été générés ou analysés par l'IA pour aider à la recherche. Vérifiez toujours les références et consultez les sources officielles."
+    "note_placeholder": "├ëcrivez votre r├⌐flexion personnelle ici...",
+    "select_prompt": "S├⌐lectionner {label}",
+    "ai_disclaimer": "Ces r├⌐sultats ont ├⌐t├⌐ g├⌐n├⌐r├⌐s ou analys├⌐s par l'IA pour aider ├á la recherche. V├⌐rifiez toujours les r├⌐f├⌐rences et consultez les sources officielles."
   },
   "more": {
     "title": "Plus",
@@ -447,55 +447,55 @@
       "competitions": "Concours",
       "studyPlans": "Plans de lecture",
       "profile": "Profil",
-      "settings": "Paramètres",
+      "settings": "Param├¿tres",
       "points": "Exploits",
       "widgets": "Widgets",
       "readingHistory": "Historique",
       "shop": "Boutique"
     },
     "footer": {
-      "about": "À propos",
+      "about": "├Ç propos",
       "contact": "Contactez-nous",
-      "versions": "Mises à jour",
-      "privacy": "Confidentialité"
+      "versions": "Mises ├á jour",
+      "privacy": "Confidentialit├⌐"
     }
   },
   "profile": {
-    "guest_date": "Invité",
-    "guest_user": "Compte invité",
+    "guest_date": "Invit├⌐",
+    "guest_user": "Compte invit├⌐",
     "friend_agios": "Ami d'Agios",
     "member_since": "Membre depuis : {date}",
     "fav_verses": "Versets favoris",
     "xp": "XP",
     "active_plans_count": "Plans actifs",
     "account_section": "Account",
-    "logout": "Déconnexion",
-    "general_options": "Options générales",
-    "app_settings": "Paramètres de l'application",
+    "logout": "D├⌐connexion",
+    "general_options": "Options g├⌐n├⌐rales",
+    "app_settings": "Param├¿tres de l'application",
     "points_badges": "Points & Badges",
     "invite_friend": "Inviter un ami",
     "delete_account": "Supprimer le compte",
-    "delete_confirm": "Êtes-vous sûr de vouloir supprimer votre compte ?",
+    "delete_confirm": "├ètes-vous s├╗r de vouloir supprimer votre compte ?",
     "version": "Agios App - Version 2.6.2",
     "share_title": "Application Agios",
-    "share_text": "Téléchargez l'application Agios and lisez la Bible d'une nouvelle façon !",
+    "share_text": "T├⌐l├⌐chargez l'application Agios and lisez la Bible d'une nouvelle fa├ºon !",
     "share_dialog": "Partager l'application with des amis",
-    "share_not_supported": "Partage non supporté par le navigateur",
+    "share_not_supported": "Partage non support├⌐ par le navigateur",
     "points_label": "XP",
     "search_friends": "Rechercher des amis...",
-    "streak_days": "jours consécutifs",
-    "community": "Communauté",
+    "streak_days": "jours cons├⌐cutifs",
+    "community": "Communaut├⌐",
     "leaderboard": "Classement",
     "friends": "Amis",
-    "my_activity": "Mon activité",
-    "my_notes_reflections": "Mes notes et réflexions",
-    "achievements": "Succès",
+    "my_activity": "Mon activit├⌐",
+    "my_notes_reflections": "Mes notes et r├⌐flexions",
+    "achievements": "Succ├¿s",
     "start_collecting_badges": "Commencez votre voyage pour collecter des badges",
     "badges_section": "Badges",
-    "private_profile": "Compte privé",
+    "private_profile": "Compte priv├⌐",
     "private_profile_desc": "Masquer votre profil des autres",
-    "private_account_title": "Ce compte est privé",
-    "private_account_message": "Le propriétaire de ce compte préfère garder ses exploits privés.",
+    "private_account_title": "Ce compte est priv├⌐",
+    "private_account_message": "Le propri├⌐taire de ce compte pr├⌐f├¿re garder ses exploits priv├⌐s.",
     "no_badges_yet": "Pas encore de badges"
   },
   "points": {
@@ -506,43 +506,43 @@
     "level": "Niveau {level}",
     "next_level": "Encore {points} points pour le niveau suivant",
     "total_points_label": "Points totaux",
-    "streak_label": "Série : {streak} jours",
+    "streak_label": "S├⌐rie : {streak} jours",
     "daily_goals_title": "Objectifs quotidiens",
     "rarity": {
       "all": "Toutes",
       "common": "Commun",
       "uncommon": "Peu commun",
       "rare": "Rare",
-      "epic": "Épique",
+      "epic": "├ëpique",
       "mythic": "Mythique"
     },
     "no_history": "Aucun historique d'activity pour le moment.",
-    "daily_bonus_toast": "Vous avez reçu 10 points aujourd'hui ! ",
+    "daily_bonus_toast": "Vous avez re├ºu 10 points aujourd'hui ! ",
     "goals": {
       "dailyLogin": "Connexion quotidienne",
-      "dailyQuestion": "Résoudre la question du défi",
+      "dailyQuestion": "R├⌐soudre la question du d├⌐fi",
       "mapExploration": "Explorer un lieu sur la carte",
       "share": "Partager un verset ou du contenu",
       "completedChapter": "Lire un chapitre complet",
       "favouriteVerse": "Surligner un verset",
       "verseAnalysis": "Analyse de verset (IA)",
-      "studyPlanProgress": "Progrès dans le plan"
+      "studyPlanProgress": "Progr├¿s dans le plan"
     },
     "points_reasons": {
       "daily_login": "Connexion quotidienne",
       "share_daily_verse": "Partager le verset du jour depuis la page d'accueil",
       "highlight_daily_verse": "Surligner le verset du jour depuis la page d'accueil",
       "verse_analysis": "Analyse de verset par l'assistant IA Agios",
-      "study_plan_progress": "Progrès dans le plan d'étude quotidien"
+      "study_plan_progress": "Progr├¿s dans le plan d'├⌐tude quotidien"
     }
   },
   "shop": {
     "title": "Boutique Agios",
-    "subtitle": "Échangez vos points contre des avantages et des fonctionnalités exclusives",
-    "insufficient_points": "Désolé, vos points sont insuffisants pour cette opération",
-    "purchase_success": "Félicitations ! Vous avez obtenu {item} avec succès",
-    "owned": "Possédé",
-    "use_freeze_toast": "Gel de série utilisé pour vous protéger ! ❄️",
+    "subtitle": "├ëchangez vos points contre des avantages et des fonctionnalit├⌐s exclusives",
+    "insufficient_points": "D├⌐sol├⌐, vos points sont insuffisants pour cette op├⌐ration",
+    "purchase_success": "F├⌐licitations ! Vous avez obtenu {item} avec succ├¿s",
+    "owned": "Poss├⌐d├⌐",
+    "use_freeze_toast": "Gel de s├⌐rie utilis├⌐ pour vous prot├⌐ger ! Γ¥ä∩╕Å",
     "categories": {
       "utility": "Outils d'aide",
       "appearance": "Apparence et distinction",
@@ -550,86 +550,86 @@
     },
     "items": {
       "streak_freeze": {
-        "name": "Gel de série",
-        "desc": "Protège votre série de jours contre la rupture si vous oubliez d'ouvrir l'application un jour."
+        "name": "Gel de s├⌐rie",
+        "desc": "Prot├¿ge votre s├⌐rie de jours contre la rupture si vous oubliez d'ouvrir l'application un jour."
       },
       "theme_gold": {
-        "name": "Thème Doré",
-        "desc": "Profitez d'une interface dorée luxueuse digne d'un lecteur exceptionnel."
+        "name": "Th├¿me Dor├⌐",
+        "desc": "Profitez d'une interface dor├⌐e luxueuse digne d'un lecteur exceptionnel."
       },
       "title_word_lover": {
         "name": "Titre : Amoureux de la Parole",
-        "desc": "Un titre honorifique qui apparaît à côté de votre nom dans le classement."
+        "desc": "Un titre honorifique qui appara├«t ├á c├┤t├⌐ de votre nom dans le classement."
       }
     }
   },
   "competitions": {
     "title": "Concours Agios",
     "greeting": "Bonjour, {name}",
-    "guest_user": "Invité Agios",
+    "guest_user": "Invit├⌐ Agios",
     "select_book": "Choisissez un livre pour commencer",
-    "welcome_title": "Défi des livres bibliques",
+    "welcome_title": "D├⌐fi des livres bibliques",
     "welcome_desc": "Test vos connaissances et collectez des points",
-    "history_title": "Historique des résultats",
+    "history_title": "Historique des r├⌐sultats",
     "redo": "Recommencer",
-    "final_results": "Résultats finaux",
+    "final_results": "R├⌐sultats finaux",
     "back_to_books": "Retour aux livres",
     "question_progress": "Question {current} on {total}",
-    "streak_count": "{count} consécutifs",
-    "correct_feedback": "Bonne réponse",
-    "incorrect_feedback": "La bonne réponse était : {answer}",
+    "streak_count": "{count} cons├⌐cutifs",
+    "correct_feedback": "Bonne r├⌐ponse",
+    "incorrect_feedback": "La bonne r├⌐ponse ├⌐tait : {answer}",
     "next_question": "Question suivante",
     "cancel_quiz": "Annuler le concours",
-    "error_no_questions": "Aucune question disponible for cette catégorie.",
-    "points_reason_complete": "Concours terminé : {category}",
+    "error_no_questions": "Aucune question disponible for cette cat├⌐gorie.",
+    "points_reason_complete": "Concours termin├⌐ : {category}",
     "points_reason_perfect": "Score parfait : {category}"
   },
   "studyPlans": {
     "title": "Plans de lecture",
     "ai_button": "Concevoir un plan intelligent",
-    "search_placeholder": "Rechercher un plan (ex: Évangile, Psaumes...)",
+    "search_placeholder": "Rechercher un plan (ex: ├ëvangile, Psaumes...)",
     "filters": {
       "all": "Tout",
-      "custom": "Personnalisés",
-      "shared": "Plans partagés"
+      "custom": "Personnalis├⌐s",
+      "shared": "Plans partag├⌐s"
     },
     "card": {
       "ai_badge": "Assistant intelligent Agios",
-      "shared_badge": "Plan partagé",
+      "shared_badge": "Plan partag├⌐",
       "community_type": "Plan communautaire",
       "personal_type": "Plan personnel",
       "by_author": "Par : {name}",
-      "completed_percent": "{percent}% terminé",
+      "completed_percent": "{percent}% termin├⌐",
       "continue": "Continuer",
       "start": "Commencer maintenant"
     },
     "empty": {
-      "no_search_results": "Aucun résultat pour cette recherche",
+      "no_search_results": "Aucun r├⌐sultat pour cette recherche",
       "no_plans": "Aucun plan disponible",
       "reset_search": "Afficher tous les plans"
     },
     "delete_toast": {
       "confirm_title": "Voulez-vous supprimer ce plan ?",
-      "delete_success": "Supprimé with succès"
+      "delete_success": "Supprim├⌐ with succ├¿s"
     },
     "details": {
       "loading": "Chargement du plan...",
-      "not_found": "Plan non trouvé",
+      "not_found": "Plan non trouv├⌐",
       "progress_label": "Pourcentage d'avancement",
       "by_author": "Par : {name}",
-      "undo_manual": "Sélection manuelle annulée",
-      "done_manual": "Sélectionné manuellement",
+      "undo_manual": "S├⌐lection manuelle annul├⌐e",
+      "done_manual": "S├⌐lectionn├⌐ manuellement",
       "sync_error": "Erreur lors de la synchronisation",
       "day_label": "Day {day}"
     },
     "custom": {
-      "loading_title": "Agios conçoit votre voyage spirituel...",
+      "loading_title": "Agios con├ºoit votre voyage spirituel...",
       "loading_sub": "Cela peut prendre quelques secondes",
       "form_title": "Concepteur de plans intelligent",
-      "form_subtitle": "Dites à 'Agios' ce que vous traversez aujourd'hui, et il vous suggérera des lectures.",
+      "form_subtitle": "Dites ├á 'Agios' ce que vous traversez aujourd'hui, et il vous sugg├⌐rera des lectures.",
       "mood_label": "Comment vous sentez-vous ? Quel sujet cherchez-vous ?",
-      "mood_placeholder": "Ex: Je suis anxieux pour l'avenir, ou je cherche une étude sur la patience..",
-      "duration_label": "Durée préférée du plan ?",
+      "mood_placeholder": "Ex: Je suis anxieux pour l'avenir, ou je cherche une ├⌐tude sur la patience..",
+      "duration_label": "Dur├⌐e pr├⌐f├⌐r├⌐e du plan ?",
       "duration_custom_placeholder": "Ex: 40",
       "duration_suffix": "Jours",
       "duration_limit_hint": "(Maximum 180 jours)",
@@ -637,18 +637,18 @@
       "share_label": "Options de partage",
       "share_check": "Partager ce plan with d'autres",
       "author_check": "Afficher mon nom comme auteur",
-      "author_preview": "Le plan apparaîtra par : {name}",
+      "author_preview": "Le plan appara├«tra par : {name}",
       "author_default": "Utilisateur Agios",
-      "guest_hint": "Le plan sera publié anonymement.",
+      "guest_hint": "Le plan sera publi├⌐ anonymement.",
       "submit_btn": "Commencer mon voyage",
-      "submitting": "Préparation...",
-      "error_incomplete": "Veuillez compléter les données",
-      "error_duration": "Précisez le nombre de jours",
+      "submitting": "Pr├⌐paration...",
+      "error_incomplete": "Veuillez compl├⌐ter les donn├⌐es",
+      "error_duration": "Pr├⌐cisez le nombre de jours",
       "error_duration_max": "Maximum 180 jours",
       "error_mood_short": "Description trop courte.",
-      "success_toast": "Plan créé with succès !",
-      "ai_error": "L'IA n'a pas pu créer le plan",
-      "generic_error": "Erreur lors de la création",
+      "success_toast": "Plan cr├⌐├⌐ with succ├¿s !",
+      "ai_error": "L'IA n'a pas pu cr├⌐er le plan",
+      "generic_error": "Erreur lors de la cr├⌐ation",
       "durations": {
         "3": "3 jours",
         "7": "Une semaine",
@@ -656,7 +656,7 @@
         "30": "Un mois",
         "90": "3 mois",
         "180": "6 mois",
-        "custom": "Durée personnalisée"
+        "custom": "Dur├⌐e personnalis├⌐e"
       },
       "intensities": {
         "1": "1 chapitre par jour",
@@ -668,69 +668,69 @@
   },
   "intro": {
     "title": "N'oubliez pas de vous connecter",
-    "subtitle": "Bénéficiez de plus d'avantages en créant un compte",
+    "subtitle": "B├⌐n├⌐ficiez de plus d'avantages en cr├⌐ant un compte",
     "features_title": "Pourquoi se connecter ?",
     "features": [
-      { "title": "Entièrement gratuit", "desc": "Aucun abonnement ou frais." },
-      { "title": "Données sécurisées", "desc": "Toute vos informations sont cryptées." },
-      { "title": "Plusieurs appareils", "desc": "Utilisez le même compte partout." },
-      { "title": "Favoris et Notes", "desc": "Ne perdez jamais vos versets et réflexions." },
-      { "title": "Plans d'étude", "desc": "Conservez votre progression." },
-      { "title": "Système de points", "desc": "Suivez votre vie spirituelle." },
-      { "title": "Avantages exclusifs", "desc": "Accès anticipé aux nouveautés." }
+      { "title": "Enti├¿rement gratuit", "desc": "Aucun abonnement ou frais." },
+      { "title": "Donn├⌐es s├⌐curis├⌐es", "desc": "Toute vos informations sont crypt├⌐es." },
+      { "title": "Plusieurs appareils", "desc": "Utilisez le m├¬me compte partout." },
+      { "title": "Favoris et Notes", "desc": "Ne perdez jamais vos versets et r├⌐flexions." },
+      { "title": "Plans d'├⌐tude", "desc": "Conservez votre progression." },
+      { "title": "Syst├¿me de points", "desc": "Suivez votre vie spirituelle." },
+      { "title": "Avantages exclusifs", "desc": "Acc├¿s anticip├⌐ aux nouveaut├⌐s." }
     ],
     "cta_text": "Commencez votre voyage spirituel aujourd'hui.",
     "signup_btn": "Pas de compte ? Inscrivez-vous",
-    "login_btn": "Déjà un compte ? Connectez-vous"
+    "login_btn": "D├⌐j├á un compte ? Connectez-vous"
   },
   "contact": {
     "title": "Contactez-nous",
-    "tagline": "Nous sommes ravis d'écouter vos suggestions",
+    "tagline": "Nous sommes ravis d'├⌐couter vos suggestions",
     "reasons_title": "Pourquoi nous contacter ?",
     "reasons": [
-      "Suggestions for de nouvelles fonctionnalités.",
+      "Suggestions for de nouvelles fonctionnalit├⌐s.",
       "Signaler un bug ou une erreur.",
       "Support technique ou volontariat.",
-      "Questions générales."
+      "Questions g├⌐n├⌐rales."
     ],
     "methods_title": "Canaux officiels",
     "email_btn": "Envoyer un e-mail",
     "facebook_btn": "Page Facebook",
-    "footer": "Nous répondons à tous dès que possible."
+    "footer": "Nous r├⌐pondons ├á tous d├¿s que possible."
   },
   "privacy": {
-    "title": "Politique de confidentialité",
+    "title": "Politique de confidentialit├⌐",
     "subtitle": "Application Agios Bible",
     "sections": {
-      "desc": "Cette politique s'applique à l'application Agios Bible.",
-      "collection_title": "Collecte des données",
+      "desc": "Cette politique s'applique ├á l'application Agios Bible.",
+      "collection_title": "Collecte des donn├⌐es",
       "collection_text": "L'application collecte des informations lors de l'utilisation.",
       "collection_items": [
         "Adresse IP.",
-        "Pages visitées et temps passé.",
-        "Version du système d'exploitation."
+        "Pages visit├⌐es et temps pass├⌐.",
+        "Version du syst├¿me d'exploitation."
       ],
       "ai_title": "Intelligence Artificielle (IA)",
-      "ai_text": "L'application utilise l'IA pour améliorer l'expérience.",
-      "third_party_title": "Accès tiers",
+      "ai_text": "L'application utilise l'IA pour am├⌐liorer l'exp├⌐rience.",
+      "third_party_title": "Acc├¿s tiers",
       "third_party_text": "We utilisons des services tiers de confiance.",
-      "children_title": "Vie privée des enfants",
+      "children_title": "Vie priv├⌐e des enfants",
       "children_text": "L'application ne s'adresse pas aux moins de 13 ans.",
       "contact_title": "Contact",
-      "contact_text": "Pour toute question, contactez-nous à :"
+      "contact_text": "Pour toute question, contactez-nous ├á :"
     },
     "footer_effective": "Date d'effet : 22-03-2026",
-    "footer_rights": "© 2026 Agios System. Tous droits réservés."
+    "footer_rights": "┬⌐ 2026 Agios System. Tous droits r├⌐serv├⌐s."
   },
   "favourites": {
     "title": "Mes favoris",
     "tab_favs": "Favoris",
     "tab_notes": "Notes",
-    "color_categories": "Catégories de couleurs :",
+    "color_categories": "Cat├⌐gories de couleurs :",
     "no_title": "Sans titre",
     "modal_title": "Nommer la couleur",
-    "modal_placeholder": "Ex: Versets de réconfort, Promesses...",
-    "empty_color_prompt": "Choisissez une catégorie ci-dessus",
+    "modal_placeholder": "Ex: Versets de r├⌐confort, Promesses...",
+    "empty_color_prompt": "Choisissez une cat├⌐gorie ci-dessus",
     "empty_list": "Rien ici pour le moment",
     "error_save": "Erreur lors de l'enregistrement"
   },
@@ -744,251 +744,251 @@
     "label_background": "Choisir le fond",
     "share_btn": "Partager",
     "download_btn": "Enregistrer l'image",
-    "save_success": "Image enregistrée !",
+    "save_success": "Image enregistr├⌐e !",
     "error_generic": "Erreur lors du traitement",
     "share_title": "Verset de l'application Agios",
     "share_dialog": "Partager le design via..."
   },
   "versions": {
     "title": "Historique des versions",
-    "intro": "We sommes en phase de test et d'amélioration continue.",
+    "intro": "We sommes en phase de test et d'am├⌐lioration continue.",
     "labels": {
-      "features": "Fonctions & Améliorations",
+      "features": "Fonctions & Am├⌐liorations",
       "fixes": "Corrections"
     },
     "history": [
       {
         "version": "2.6.2",
-        "date": "Mise à jour actuelle",
-        "title": "Améliorations complètes des performances, du design et de l'IA",
+        "date": "Mise ├á jour actuelle",
+        "title": "Am├⌐liorations compl├¿tes des performances, du design et de l'IA",
         "features": [
-          "Résolution des lenteurs extrêmes de l'application, désormais fluide sur tous les réseaux",
-          "Améliorations radicales du design et des couleurs pour un meilleur confort visuel",
-          "Améliorations du design de l'affichage de la Bible et de la sélection des livres/chapitres",
+          "R├⌐solution des lenteurs extr├¬mes de l'application, d├⌐sormais fluide sur tous les r├⌐seaux",
+          "Am├⌐liorations radicales du design et des couleurs pour un meilleur confort visuel",
+          "Am├⌐liorations du design de l'affichage de la Bible et de la s├⌐lection des livres/chapitres",
           "Ajout de la copie des versets arabes avec diacritiques (Tashkeel)",
-          "Amélioration de l'analyse IA et de sa vitesse de réponse",
-          "Développements majeurs du système de Bible Audio avec synchronisation au texte"
+          "Am├⌐lioration de l'analyse IA et de sa vitesse de r├⌐ponse",
+          "D├⌐veloppements majeurs du syst├¿me de Bible Audio avec synchronisation au texte"
         ],
         "fixes": [
-          "Résolution de nombreux bugs et problèmes signalés par les utilisateurs"
+          "R├⌐solution de nombreux bugs et probl├¿mes signal├⌐s par les utilisateurs"
         ]
       },
       {
         "version": "2.5.0",
-        "date": "Mise à jour précédente",
-        "title": "Développement complet du profil et améliorations générales",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "D├⌐veloppement complet du profil et am├⌐liorations g├⌐n├⌐rales",
         "features": [
-          "Développement radical de la page de profil personnel pour être plus interactive et modern",
-          "Amélioration et développement du système de badges et de points (XP) pour encourager l'interaction quotidienne",
-          "Achèvement complet du livre d'Esther et ajout au système",
-          "Correction d'un problème dans le calcul de la série d'engagement (Streak) pour garantir la précision",
-          "Résolution des problèmes de synchronisation des versets préférés entre différents appareils"
+          "D├⌐veloppement radical de la page de profil personnel pour ├¬tre plus interactive et modern",
+          "Am├⌐lioration et d├⌐veloppement du syst├¿me de badges et de points (XP) pour encourager l'interaction quotidienne",
+          "Ach├¿vement complet du livre d'Esther et ajout au syst├¿me",
+          "Correction d'un probl├¿me dans le calcul de la s├⌐rie d'engagement (Streak) pour garantir la pr├⌐cision",
+          "R├⌐solution des probl├¿mes de synchronisation des versets pr├⌐f├⌐r├⌐s entre diff├⌐rents appareils"
         ],
         "fixes": []
       },
       {
         "version": "2.3.0",
-        "date": "Mise à jour précédente",
-        "title": "Améliorations complètes et corrections importantes",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Am├⌐liorations compl├¿tes et corrections importantes",
         "features": [
-          "Correction radicale et amélioration des cartes pour une meilleure expérience d'exploration",
-          "Sécurisation importante de l'application et des données pour garantir la confidentialité",
-          "Amélioration des performances de l'IA pour assurer une réactivité même avec une faible connexion",
-          "Ajout de la possibilité de sélectionner le livre et le chapitre séparément",
+          "Correction radicale et am├⌐lioration des cartes pour une meilleure exp├⌐rience d'exploration",
+          "S├⌐curisation importante de l'application et des donn├⌐es pour garantir la confidentialit├⌐",
+          "Am├⌐lioration des performances de l'IA pour assurer une r├⌐activit├⌐ m├¬me avec une faible connexion",
+          "Ajout de la possibilit├⌐ de s├⌐lectionner le livre et le chapitre s├⌐par├⌐ment",
           "Ajout d'un historique complet de toutes les lectures de l'utilisateur",
-          "Correction du problème de mise en veille automatique de l'écran pendant l'utilisation"
+          "Correction du probl├¿me de mise en veille automatique de l'├⌐cran pendant l'utilisation"
         ],
         "fixes": []
       },
       {
         "version": "2.2.0",
-        "date": "Mise à jour précédente",
-        "title": "Mise à jour de sécurité & Améliorations de l'IA",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Mise ├á jour de s├⌐curit├⌐ & Am├⌐liorations de l'IA",
         "features": [
-          "Mise à jour de sécurité radicale pour protéger l'application et les données utilisateur",
-          "Moteur d'IA amélioré et prise en charge de la recherche sémantique plus précise",
-          "Support multilingue et traductions parallèles sur la page de la Bible",
-          "Amélioration des performances des plans d'étude pour garantir le fonctionnement sous haute pression"
+          "Mise ├á jour de s├⌐curit├⌐ radicale pour prot├⌐ger l'application et les donn├⌐es utilisateur",
+          "Moteur d'IA am├⌐lior├⌐ et prise en charge de la recherche s├⌐mantique plus pr├⌐cise",
+          "Support multilingue et traductions parall├¿les sur la page de la Bible",
+          "Am├⌐lioration des performances des plans d'├⌐tude pour garantir le fonctionnement sous haute pression"
         ],
         "fixes": [
-          "Correction d'un problème où les tâches quotidiennes ne se terminaient pas en mode Local First"
+          "Correction d'un probl├¿me o├╣ les t├óches quotidiennes ne se terminaient pas en mode Local First"
         ]
       },
       {
         "version": "2.1.2",
-        "date": "Dernière mise à jour",
-        "title": "Réduction de la taille de l'application & Support des widgets iOS",
+        "date": "Derni├¿re mise ├á jour",
+        "title": "R├⌐duction de la taille de l'application & Support des widgets iOS",
         "features": [
-          "Réduction significative de la taille de l'application pour une meilleure performance",
-          "Améliorations complètes des widgets et support officiel pour iPhone",
-          "Mise à jour de la page 'À propos' pour plus de clarté"
+          "R├⌐duction significative de la taille de l'application pour une meilleure performance",
+          "Am├⌐liorations compl├¿tes des widgets et support officiel pour iPhone",
+          "Mise ├á jour de la page '├Ç propos' pour plus de clart├⌐"
         ],
         "fixes": [
-          "Correction du problème où le 'Verset du jour' ne fonctionnait pas dans les langues non arabes"
+          "Correction du probl├¿me o├╣ le 'Verset du jour' ne fonctionnait pas dans les langues non arabes"
         ]
       },
       {
         "version": "2.1.1",
-        "date": "Mise à jour précédente",
-        "title": "Améliorations de l'Audio & de l'IA et corrections de l'interface",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Am├⌐liorations de l'Audio & de l'IA et corrections de l'interface",
         "features": [
-          "Améliorations complètes du système de Bible Audio pour prendre en charge toutes les langues et tous les livres",
-          "Amélioration de la réactivité et de la fiabilité des fonctionnalités d'IA dans la recherche et l'analyse"
+          "Am├⌐liorations compl├¿tes du syst├¿me de Bible Audio pour prendre en charge toutes les langues et tous les livres",
+          "Am├⌐lioration de la r├⌐activit├⌐ et de la fiabilit├⌐ des fonctionnalit├⌐s d'IA dans la recherche et l'analyse"
         ],
         "fixes": [
-          "Correction d'un problème où certaines fonctionnalités d'IA s'arrêtaient de fonctionner",
-          "Correction du problème de double bouton retour sur les pages d'Analyse et de Widgets"
+          "Correction d'un probl├¿me o├╣ certaines fonctionnalit├⌐s d'IA s'arr├¬taient de fonctionner",
+          "Correction du probl├¿me de double bouton retour sur les pages d'Analyse et de Widgets"
         ]
       },
       {
         "version": "2.1.0",
-        "date": "Mise à jour précédente",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
         "title": "Support des Widgets et Refonte des Performances",
         "features": [
-          "Ajout de widgets sur l'écran d'accueil (Verset du jour, Question du jour, Mes points, Plan d'étude)",
-          "Amélioration significative des performances de l'application pour une expérience plus rapide",
-          "Navigation et interaction UI simplifiées",
-          "Amélioration de la synchronisation des données entre l'application et les widgets"
+          "Ajout de widgets sur l'├⌐cran d'accueil (Verset du jour, Question du jour, Mes points, Plan d'├⌐tude)",
+          "Am├⌐lioration significative des performances de l'application pour une exp├⌐rience plus rapide",
+          "Navigation et interaction UI simplifi├⌐es",
+          "Am├⌐lioration de la synchronisation des donn├⌐es entre l'application et les widgets"
         ],
         "fixes": [
-          "Correctifs techniques généraux et meilleure consommation de la batterie"
+          "Correctifs techniques g├⌐n├⌐raux et meilleure consommation de la batterie"
         ]
       },
       {
         "version": "2.0.4",
-        "date": "Mise à jour précédente",
-        "title": "Correctifs critiques, support linguistique et liens développeur",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Correctifs critiques, support linguistique et liens d├⌐veloppeur",
         "features": [
-          "Ajout des liens App Store, Google Play et Développeur dans la page 'À propos'",
-          "Activation du support de la langue française dans les cartes bibliques"
+          "Ajout des liens App Store, Google Play et D├⌐veloppeur dans la page '├Ç propos'",
+          "Activation du support de la langue fran├ºaise dans les cartes bibliques"
         ],
         "fixes": [
-          "Correction du problème de plantage de la page d'analyse IA",
-          "Correction du plantage de l'application lors de la sélection de la langue française",
-          "Améliorations générales de la stabilité du système"
+          "Correction du probl├¿me de plantage de la page d'analyse IA",
+          "Correction du plantage de l'application lors de la s├⌐lection de la langue fran├ºaise",
+          "Am├⌐liorations g├⌐n├⌐rales de la stabilit├⌐ du syst├¿me"
         ]
       },
       {
         "version": "2.0.3",
-        "date": "Mise à jour précédente",
-        "title": "Accès simplifié, recherche plus facile et améliorations UI",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Acc├¿s simplifi├⌐, recherche plus facile et am├⌐liorations UI",
         "features": [
-          "Accès plus simple à la page Facebook",
-          "Expérience de recherche simplifiée pour un usage plus accessible",
-          "Amélioration du design des pages Bible et recherche",
-          "Simplification générale de l'interaction with les versets"
+          "Acc├¿s plus simple ├á la page Facebook",
+          "Exp├⌐rience de recherche simplifi├⌐e pour un usage plus accessible",
+          "Am├⌐lioration du design des pages Bible et recherche",
+          "Simplification g├⌐n├⌐rale de l'interaction with les versets"
         ],
         "fixes": [
-          "Correction du problème d'envoi incorrect de l'image du verset on iPhone",
-          "Résolution du problème de référence lors du partage de plusieurs versets"
+          "Correction du probl├¿me d'envoi incorrect de l'image du verset on iPhone",
+          "R├⌐solution du probl├¿me de r├⌐f├⌐rence lors du partage de plusieurs versets"
         ]
       },
       {
         "version": "2.0.2",
-        "date": "Mise à jour précédente",
-        "title": "Améliorations de la recherche et de l'expérience utilisateur",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Am├⌐liorations de la recherche et de l'exp├⌐rience utilisateur",
         "features": [
-          "Amélioration de la vitesse de recherche",
-          "Meilleure sélection et copie des versets",
-          "Améliorations majeures de la question du jour",
+          "Am├⌐lioration de la vitesse de recherche",
+          "Meilleure s├⌐lection et copie des versets",
+          "Am├⌐liorations majeures de la question du jour",
           "Simplification de l'affichage et de l'analyse des versets"
         ],
         "fixes": [
-          "Correction du problème qui empêchait les cartes de fonctionner",
-          "Correction des bogues de sélection et de copie des versets"
+          "Correction du probl├¿me qui emp├¬chait les cartes de fonctionner",
+          "Correction des bogues de s├⌐lection et de copie des versets"
         ]
       },
       {
         "version": "2.0.1",
-        "date": "Mise à jour précédente",
-        "title": "Corrections techniques et améliorations",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Corrections techniques et am├⌐liorations",
         "features": [],
         "fixes": [
-          "Correction de l'erreur de direction du témo인 inversé dans la page de partage de verset",
-          "Correction de la différence de couleurs des versets favoris entre les pages de recherche et de la Bible",
+          "Correction de l'erreur de direction du t├⌐mo∞¥╕ invers├⌐ dans la page de partage de verset",
+          "Correction de la diff├⌐rence de couleurs des versets favoris entre les pages de recherche et de la Bible",
           "Correction de l'erreur d'enregistrement incorrect de l'image du verset du jour pour les utilisateurs d'iPhone",
           "Correction de l'erreur lors de la sortie de l'application en appuyant deux fois sur le bouton retour"
         ]
       },
       {
         "version": "2.0.0",
-        "date": "Mise à jour précédente",
-        "title": "Mise à jour majeure et support multilingue",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Mise ├á jour majeure et support multilingue",
         "features": [
-          "Restructuration complète de l'application for le support multilingue",
-          "Ajout du support pour 3 nouvelles langues (Anglais, Français, Allemand) with les fonctionnalités principales",
-          "Amélioration de l'affichage et du formatage du texte arabe dans la Sainte Bible",
-          "Améliorations du design et de la réactivité pour les petits écrans",
-          "Amélioration de l'expérience utilisateur et développement de la page d'accueil"
+          "Restructuration compl├¿te de l'application for le support multilingue",
+          "Ajout du support pour 3 nouvelles langues (Anglais, Fran├ºais, Allemand) with les fonctionnalit├⌐s principales",
+          "Am├⌐lioration de l'affichage et du formatage du texte arabe dans la Sainte Bible",
+          "Am├⌐liorations du design et de la r├⌐activit├⌐ pour les petits ├⌐crans",
+          "Am├⌐lioration de l'exp├⌐rience utilisateur et d├⌐veloppement de la page d'accueil"
         ],
         "fixes": [
-          "Améliorations générales des performances et de la stabilité du système"
+          "Am├⌐liorations g├⌐n├⌐rales des performances et de la stabilit├⌐ du syst├¿me"
         ]
       },
       {
         "version": "1.8.4",
-        "date": "Mise à jour précédente",
-        "title": "Précision du Tashkeel, améliorations de la recherche et badges",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Pr├⌐cision du Tashkeel, am├⌐liorations de la recherche et badges",
         "features": [
-          "Remplacement du Tashkeel par une version précise à 100%",
-          "Amélioration de la recherche des plans d'étude pour plus de flexibilité",
-          "Amélioration du design de la page des badges"
+          "Remplacement du Tashkeel par une version pr├⌐cise ├á 100%",
+          "Am├⌐lioration de la recherche des plans d'├⌐tude pour plus de flexibilit├⌐",
+          "Am├⌐lioration du design de la page des badges"
         ],
         "fixes": [
-          "Correction d'un problème d'affichage des suites sur la page des chapitres"
+          "Correction d'un probl├¿me d'affichage des suites sur la page des chapitres"
         ]
       },
       {
         "version": "1.8.3",
-        "date": "Mise à jour précédente",
-        "title": "Personnalisation de la police et améliorations des plans d'étude",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Personnalisation de la police et am├⌐liorations des plans d'├⌐tude",
         "features": [
-          "Ajout de la possibilité de changer la police du texte biblique",
-          "Ajout de la possibilité de changer l'épaisseur du texte",
-          "Amélioration de la réactivité de l'IA dans les plans d'étude"
+          "Ajout de la possibilit├⌐ de changer la police du texte biblique",
+          "Ajout de la possibilit├⌐ de changer l'├⌐paisseur du texte",
+          "Am├⌐lioration de la r├⌐activit├⌐ de l'IA dans les plans d'├⌐tude"
         ],
         "fixes": [
-          "Correction du problème de double bouton retour on the study plans page"
+          "Correction du probl├¿me de double bouton retour on the study plans page"
         ]
       },
       {
         "version": "1.8.2",
-        "date": "Mise à jour précédente",
-        "title": "Améliorations des performances et stabilité du système",
+        "date": "Mise ├á jour pr├⌐c├⌐dente",
+        "title": "Am├⌐liorations des performances et stabilit├⌐ du syst├¿me",
         "features": [
-          "Amélioration de la réactivité du système pour les utilisateurs connectés",
-          "Amélioration du bouton de sélection des livres de la Bible",
-          "Amélioration du système de recherche par racines"
+          "Am├⌐lioration de la r├⌐activit├⌐ du syst├¿me pour les utilisateurs connect├⌐s",
+          "Am├⌐lioration du bouton de s├⌐lection des livres de la Bible",
+          "Am├⌐lioration du syst├¿me de recherche par racines"
         ],
         "fixes": [
-          "Correction des problèmes de carte unter hoher Last",
+          "Correction des probl├¿mes de carte unter hoher Last",
           "Correction du lien Facebook ne fonctionnant pas sur la page de contact",
-          "Correction des boutons de la barre de contrôle des versets n'apparaissant pas en mode clair",
-          "Correction de la sélection incorrecte des boutons de la barre de navigation"
+          "Correction des boutons de la barre de contr├┤le des versets n'apparaissant pas en mode clair",
+          "Correction de la s├⌐lection incorrecte des boutons de la barre de navigation"
         ]
       },
       {
         "version": "1.1.0",
         "date": "13 mai 2026",
-        "title": "Sortie des cartes améliorées",
+        "title": "Sortie des cartes am├⌐lior├⌐es",
         "features": [
-          "Expansion de la bibliothèque de cartes with de nouvelles cartes",
+          "Expansion de la biblioth├¿que de cartes with de nouvelles cartes",
           "Ajout de la recherche intelligente for les lieux et monuments historiques",
-          "Ajout d'une fonctionnalité for voir un monument et naviguer vers ses mentions bibliques",
-          "Ajout de la section 'Essayer l'IA' sur la page d'accueil for une meilleure expérience utilisateur"
+          "Ajout d'une fonctionnalit├⌐ for voir un monument et naviguer vers ses mentions bibliques",
+          "Ajout de la section 'Essayer l'IA' sur la page d'accueil for une meilleure exp├⌐rience utilisateur"
         ],
         "fixes": [
-          "Correction de la lenteur dans les listes de sélection des livres et chapitres",
-          "Améliorations radicales du design de la page des concours",
-          "Correction du flou dans les menus déroulants"
+          "Correction de la lenteur dans les listes de s├⌐lection des livres et chapitres",
+          "Am├⌐liorations radicales du design de la page des concours",
+          "Correction du flou dans les menus d├⌐roulants"
         ]
       },
       {
         "version": "1.0.0",
         "date": "12 mai 2026",
-        "title": "Première version officielle",
+        "title": "Premi├¿re version officielle",
         "features": [
-          "La première version officielle portant toutes les fonctionnalités de base"
+          "La premi├¿re version officielle portant toutes les fonctionnalit├⌐s de base"
         ],
         "fixes": [
           "Aucun"
@@ -998,26 +998,26 @@
   },
   "offline": {
     "title": "Pas de connexion internet",
-    "desc": "Il semble que vous soyez hors ligne. Vous pouvez lire le contenu chargé."
+    "desc": "Il semble que vous soyez hors ligne. Vous pouvez lire le contenu charg├⌐."
   },
   "analysis": {
-    "title_prefix": "Étude",
-    "ai_badge": "Propulsé par l'IA",
+    "title_prefix": "├ëtude",
+    "ai_badge": "Propuls├⌐ par l'IA",
     "status_analyzing": "L'assistant Agios analyse le texte...",
     "wait_title": "Veuillez patienter",
     "wait_desc": "Veuillez attendre avant une nouvelle analyse.",
-    "streaming_text": "L'assistant Agios écrit pour vous...",
-    "disclaimer": "Cette analyse est générée par IA. Référez-vous toujours aux textes officiels et aux pères de l'Église.",
-    "toast_copy": "Analyse copiée",
-    "toast_copy_paragraph": "Paragraphe copié",
+    "streaming_text": "L'assistant Agios ├⌐crit pour vous...",
+    "disclaimer": "Cette analyse est g├⌐n├⌐r├⌐e par IA. R├⌐f├⌐rez-vous toujours aux textes officiels et aux p├¿res de l'├ëglise.",
+    "toast_copy": "Analyse copi├⌐e",
+    "toast_copy_paragraph": "Paragraphe copi├⌐",
     "error_incomplete": "Connexion interrompue",
     "error_generic": "Erreur lors du chargement de l'analyse."
   },
   "interpretations": {
-    "no_data": "Interprétation non trouvée",
-    "title_prefix": "Interprétation",
+    "no_data": "Interpr├⌐tation non trouv├⌐e",
+    "title_prefix": "Interpr├⌐tation",
     "subtitle": "Analyse et explication des chapitres",
-    "default_title": "Interprétation biblique",
+    "default_title": "Interpr├⌐tation biblique",
     "chapter_title": "Chapitre {chapter}"
   },
   "components": {
@@ -1033,9 +1033,9 @@
     "audio_player": {
       "loading": "Chargement...",
       "speed": "Vitesse",
-      "settings": "Réglages",
+      "settings": "R├⌐glages",
       "volume": "Volume",
-      "repeat": "Répéter",
+      "repeat": "R├⌐p├⌐ter",
       "auto_play": "Auto",
       "highlight": "Couleur",
       "stop": "Stop"
@@ -1043,7 +1043,7 @@
     "book_selector": {
       "title": "Lire les Livres",
       "search_placeholder": "Rechercher un livre...",
-      "no_results": "Aucun livre trouvé : \"{name}\"",
+      "no_results": "Aucun livre trouv├⌐ : \"{name}\"",
       "testament_ot": "Ancien Testament",
       "testament_nt": "Nouveau Testament"
     },
@@ -1051,16 +1051,16 @@
       "back": "Retour"
     },
     "badges": {
-      "congrats": "Félicitations ! Nouvel exploit",
+      "congrats": "F├⌐licitations ! Nouvel exploit",
       "share_achievement": "Partager l'exploit",
       "view_all": "Voir tous les badges",
       "share_title": "Nouveau Badge !",
-      "share_text": "🎉 J'ai obtenu un nouveau badge sur Agios : {badge}!\n\"{req}\"\nDownload l'application pour nous rejoindre.",
+      "share_text": "≡ƒÄë J'ai obtenu un nouveau badge sur Agios : {badge}!\n\"{req}\"\nDownload l'application pour nous rejoindre.",
       "share_dialog": "Partager le badge via..."
     }
   },
   "metadata": {
     "title": "Site Officiel | Agios Bible",
-    "description": "Un site biblique intégré with recherche avancée et cartes interactives."
+    "description": "Un site biblique int├⌐gr├⌐ with recherche avanc├⌐e et cartes interactives."
   }
 }

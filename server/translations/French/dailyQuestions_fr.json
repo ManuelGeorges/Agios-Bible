@@ -3,7 +3,12 @@
     "month": 1,
     "day": 1,
     "question": "Combien y a-t-il d'Évangiles dans le Nouveau Testament ?",
-    "options": ["2", "4", "6", "12"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "12"
+    ],
     "answerIndex": 1,
     "hint": "Les Évangiles de Matthieu, Marc, Luc et Jean."
   },
@@ -11,7 +16,12 @@
     "month": 1,
     "day": 2,
     "question": "Qui fut le premier être humain créé par Dieu ?",
-    "options": ["Noé", "Adam", "Abraham", "Moïse"],
+    "options": [
+      "Noé",
+      "Adam",
+      "Abraham",
+      "Moïse"
+    ],
     "answerIndex": 1,
     "hint": "Notre premier père dans le livre de la Genèse."
   },
@@ -19,7 +29,12 @@
     "month": 1,
     "day": 3,
     "question": "Quel prophète fut avalé par un grand poisson ?",
-    "options": ["Élie", "Isaïe", "Jonas", "Daniel"],
+    "options": [
+      "Élie",
+      "Isaïe",
+      "Jonas",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "Son histoire est bien connue dans l'Ancien Testament."
   },
@@ -27,7 +42,12 @@
     "month": 1,
     "day": 4,
     "question": "Dans quelle ville Jésus-Christ est-il né ?",
-    "options": ["Nazareth", "Bethléem", "Jérusalem", "Galilée"],
+    "options": [
+      "Nazareth",
+      "Bethléem",
+      "Jérusalem",
+      "Galilée"
+    ],
     "answerIndex": 1,
     "hint": "La ville annoncée par les prophètes."
   },
@@ -35,7 +55,12 @@
     "month": 1,
     "day": 5,
     "question": "Quel est le premier des Dix Commandements ?",
-    "options": ["Tu ne tueras point", "Honore ton père et ta mère", "Tu n'auras pas d'autres dieux devant moi", "Tu ne voleras point"],
+    "options": [
+      "Tu ne tueras point",
+      "Honore ton père et ta mère",
+      "Tu n'auras pas d'autres dieux devant moi",
+      "Tu ne voleras point"
+    ],
     "answerIndex": 2,
     "hint": "Un commandement concernant l'adoration de Dieu seul."
   },
@@ -43,7 +68,12 @@
     "month": 1,
     "day": 6,
     "question": "Quel disciple du Christ était collecteur d'impôts ?",
-    "options": ["Pierre", "Matthieu", "Jean", "Judas"],
+    "options": [
+      "Pierre",
+      "Matthieu",
+      "Jean",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "L'auteur de l'un des quatre Évangiles."
   },
@@ -51,7 +81,12 @@
     "month": 1,
     "day": 7,
     "question": "Quelle mer Moïse a-t-il divisée ?",
-    "options": ["La mer Morte", "La mer Rouge", "La mer de Galilée", "La mer Méditerranée"],
+    "options": [
+      "La mer Morte",
+      "La mer Rouge",
+      "La mer de Galilée",
+      "La mer Méditerranée"
+    ],
     "answerIndex": 1,
     "hint": "Ce miracle s'est produit lors de l'Exode des Israélites hors d'Égypte."
   },
@@ -59,7 +94,12 @@
     "month": 1,
     "day": 8,
     "question": "Qui était l'homme le plus fort de la Bible, connu pour ses longs cheveux ?",
-    "options": ["Saül", "David", "Samson", "Salomon"],
+    "options": [
+      "Saül",
+      "David",
+      "Samson",
+      "Salomon"
+    ],
     "answerIndex": 2,
     "hint": "Son histoire avec Dalila est célèbre."
   },
@@ -67,7 +107,12 @@
     "month": 1,
     "day": 9,
     "question": "Combien de jours et de nuits le Christ est-il resté dans le tombeau avant de ressusciter ?",
-    "options": ["Un jour", "Deux jours", "Trois jours", "Quatre jours"],
+    "options": [
+      "Un jour",
+      "Deux jours",
+      "Trois jours",
+      "Quatre jours"
+    ],
     "answerIndex": 2,
     "hint": "La Résurrection eut lieu après trois jours."
   },
@@ -75,7 +120,12 @@
     "month": 1,
     "day": 10,
     "question": "Qui fut le premier roi d'Israël ?",
-    "options": ["David", "Saül", "Salomon", "Samuel"],
+    "options": [
+      "David",
+      "Saül",
+      "Salomon",
+      "Samuel"
+    ],
     "answerIndex": 1,
     "hint": "Il fut choisi par Samuel pour être roi."
   },
@@ -83,7 +133,12 @@
     "month": 1,
     "day": 11,
     "question": "Quel était le nom de l'arbre dont Adam et Ève ont mangé dans le jardin d'Éden ?",
-    "options": ["L'arbre de vie", "Le figuier", "L'arbre de la connaissance du bien et du mal", "L'olivier"],
+    "options": [
+      "L'arbre de vie",
+      "Le figuier",
+      "L'arbre de la connaissance du bien et du mal",
+      "L'olivier"
+    ],
     "answerIndex": 2,
     "hint": "Le fruit défendu."
   },
@@ -91,7 +146,12 @@
     "month": 1,
     "day": 12,
     "question": "Qui construisit l'arche avant le déluge ?",
-    "options": ["Abraham", "Joseph", "Moïse", "Noé"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moïse",
+      "Noé"
+    ],
     "answerIndex": 3,
     "hint": "Il sauva sa famille et deux de chaque animal."
   },
@@ -99,7 +159,12 @@
     "month": 1,
     "day": 13,
     "question": "Quel prophète fut jeté dans la fosse aux lions ?",
-    "options": ["Jérémie", "Ézéchiel", "Daniel", "Jonas"],
+    "options": [
+      "Jérémie",
+      "Ézéchiel",
+      "Daniel",
+      "Jonas"
+    ],
     "answerIndex": 2,
     "hint": "Il priait trois fois par jour."
   },
@@ -107,7 +172,12 @@
     "month": 1,
     "day": 14,
     "question": "Quel fut le premier miracle accompli par Jésus ?",
-    "options": ["La résurrection de Lazare", "La multiplication des pains", "La transformation de l'eau en vin", "La guérison de l'aveugle"],
+    "options": [
+      "La résurrection de Lazare",
+      "La multiplication des pains",
+      "La transformation de l'eau en vin",
+      "La guérison de l'aveugle"
+    ],
     "answerIndex": 2,
     "hint": "Cela s'est passé lors des noces de Cana en Galilée."
   },
@@ -115,7 +185,12 @@
     "month": 1,
     "day": 15,
     "question": "Quel berger est devenu roi d'Israël ?",
-    "options": ["Saül", "Joseph", "Salomon", "David"],
+    "options": [
+      "Saül",
+      "Joseph",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "Celui qui tua Goliath."
   },
@@ -123,7 +198,12 @@
     "month": 1,
     "day": 16,
     "question": "Combien de livres compte l'Ancien Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "La Bible comprend 46 livres dans l'Ancien Testament et 27 dans le Nouveau Testament."
   },
@@ -131,7 +211,12 @@
     "month": 1,
     "day": 17,
     "question": "Qui a vendu son droit d'aînesse pour un plat de lentilles ?",
-    "options": ["Jacob", "Joseph", "Ésaü", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Ésaü",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Le frère jumeau de Jacob."
   },
@@ -139,7 +224,12 @@
     "month": 1,
     "day": 18,
     "question": "Quel prophète monta au ciel dans un char de feu ?",
-    "options": ["Élisée", "Élie", "Amos", "Jérémie"],
+    "options": [
+      "Élisée",
+      "Élie",
+      "Amos",
+      "Jérémie"
+    ],
     "answerIndex": 1,
     "hint": "Son disciple était Élisée."
   },
@@ -147,7 +237,12 @@
     "month": 1,
     "day": 19,
     "question": "Quel était le nom de la femme stérile qui donna naissance au prophète Samuel ?",
-    "options": ["Sara", "Rebecca", "Anne", "Marie"],
+    "options": [
+      "Sara",
+      "Rebecca",
+      "Anne",
+      "Marie"
+    ],
     "answerIndex": 2,
     "hint": "Elle pria dans le temple et consacra son fils à Dieu."
   },
@@ -155,7 +250,12 @@
     "month": 1,
     "day": 20,
     "question": "Quelle fut la première parole de Dieu dans la Bible ?",
-    "options": ["Que la lumière soit", "Qu'Adam soit", "Qu'il y ait un firmament", "Que les eaux se rassemblent"],
+    "options": [
+      "Que la lumière soit",
+      "Qu'Adam soit",
+      "Qu'il y ait un firmament",
+      "Que les eaux se rassemblent"
+    ],
     "answerIndex": 0,
     "hint": "Le premier jour de la création."
   },
@@ -163,7 +263,12 @@
     "month": 1,
     "day": 21,
     "question": "Quel est le nom de la montagne où Moïse reçut les Dix Commandements ?",
-    "options": ["Mont des Oliviers", "Mont Sinaï", "Mont Carmel", "Mont Thabor"],
+    "options": [
+      "Mont des Oliviers",
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "La montagne des commandements."
   },
@@ -171,7 +276,12 @@
     "month": 1,
     "day": 22,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "Père, pardonne-leur", "Tout est accompli", "J'ai soif"],
+    "options": [
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "Père, pardonne-leur",
+      "Tout est accompli",
+      "J'ai soif"
+    ],
     "answerIndex": 2,
     "hint": "Avant de rendre l'esprit."
   },
@@ -179,7 +289,12 @@
     "month": 1,
     "day": 23,
     "question": "Quel roi construisit le Temple à Jérusalem ?",
-    "options": ["David", "Salomon", "Saül", "Hérode"],
+    "options": [
+      "David",
+      "Salomon",
+      "Saül",
+      "Hérode"
+    ],
     "answerIndex": 1,
     "hint": "Le fils du roi David."
   },
@@ -187,7 +302,12 @@
     "month": 1,
     "day": 24,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -195,7 +315,12 @@
     "month": 1,
     "day": 25,
     "question": "Combien d'apôtres (disciples) Jésus a-t-il choisis ?",
-    "options": ["7", "10", "12", "15"],
+    "options": [
+      "7",
+      "10",
+      "12",
+      "15"
+    ],
     "answerIndex": 2,
     "hint": "Le groupe de ses apôtres les plus proches."
   },
@@ -203,7 +328,12 @@
     "month": 1,
     "day": 26,
     "question": "Quel est le nom de la ville dont les murs tombèrent avec des cris et des trompettes ?",
-    "options": ["Jéricho", "Jérusalem", "Sodome", "Gabaon"],
+    "options": [
+      "Jéricho",
+      "Jérusalem",
+      "Sodome",
+      "Gabaon"
+    ],
     "answerIndex": 0,
     "hint": "Josué conduisit les Israélites à la conquérir."
   },
@@ -211,7 +341,12 @@
     "month": 1,
     "day": 27,
     "question": "Quel prophète fut jeté dans une citerne sans eau ?",
-    "options": ["Élie", "Jonas", "Joseph", "Jérémie"],
+    "options": [
+      "Élie",
+      "Jonas",
+      "Joseph",
+      "Jérémie"
+    ],
     "answerIndex": 3,
     "hint": "Connu comme 'le prophète pleurant'."
   },
@@ -219,7 +354,12 @@
     "month": 1,
     "day": 28,
     "question": "Que signifie le mot 'Amen' ?",
-    "options": ["Bonjour", "Qu'il en soit ainsi", "Merci", "Au revoir"],
+    "options": [
+      "Bonjour",
+      "Qu'il en soit ainsi",
+      "Merci",
+      "Au revoir"
+    ],
     "answerIndex": 1,
     "hint": "Un mot utilisé à la fin de la prière."
   },
@@ -227,7 +367,12 @@
     "month": 1,
     "day": 29,
     "question": "Quel disciple douta de la résurrection du Christ jusqu'à ce qu'il vît les plaies ?",
-    "options": ["Pierre", "Thomas", "Matthieu", "Judas"],
+    "options": [
+      "Pierre",
+      "Thomas",
+      "Matthieu",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Connu sous le nom de 'Thomas l'incrédule'."
   },
@@ -235,7 +380,12 @@
     "month": 1,
     "day": 30,
     "question": "Quel jour de la création Dieu créa-t-il l'humanité ?",
-    "options": ["Le quatrième", "Le cinquième", "Le sixième", "Le septième"],
+    "options": [
+      "Le quatrième",
+      "Le cinquième",
+      "Le sixième",
+      "Le septième"
+    ],
     "answerIndex": 2,
     "hint": "Avant le jour du repos."
   },
@@ -243,7 +393,12 @@
     "month": 1,
     "day": 31,
     "question": "Quel dirigeant ordonna le massacre des enfants de Bethléem ?",
-    "options": ["Hérode", "Ponce Pilate", "Caïphe", "César"],
+    "options": [
+      "Hérode",
+      "Ponce Pilate",
+      "Caïphe",
+      "César"
+    ],
     "answerIndex": 0,
     "hint": "Il craignait que le Christ ne le remplace comme roi."
   },
@@ -251,7 +406,12 @@
     "month": 2,
     "day": 1,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -259,7 +419,12 @@
     "month": 2,
     "day": 2,
     "question": "Qui fut le premier martyr du christianisme ?",
-    "options": ["Pierre", "Paul", "Étienne", "Jean-Baptiste"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Étienne",
+      "Jean-Baptiste"
+    ],
     "answerIndex": 2,
     "hint": "Il fut lapidé à mort."
   },
@@ -267,7 +432,12 @@
     "month": 2,
     "day": 3,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["Le grec", "L'araméen", "L'hébreu", "Le latin"],
+    "options": [
+      "Le grec",
+      "L'araméen",
+      "L'hébreu",
+      "Le latin"
+    ],
     "answerIndex": 2,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -275,7 +445,12 @@
     "month": 2,
     "day": 4,
     "question": "Quel était le métier de l'apôtre Pierre avant de suivre le Christ ?",
-    "options": ["Charpentier", "Pêcheur", "Soldat", "Fermier"],
+    "options": [
+      "Charpentier",
+      "Pêcheur",
+      "Soldat",
+      "Fermier"
+    ],
     "answerIndex": 1,
     "hint": "Le Christ lui promit d'en faire un pêcheur d'hommes."
   },
@@ -283,7 +458,12 @@
     "month": 2,
     "day": 5,
     "question": "Quel est le nom de la montagne où Élie tua les faux prophètes ?",
-    "options": ["Mont Sinaï", "Mont Carmel", "Mont des Oliviers", "Mont Thabor"],
+    "options": [
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont des Oliviers",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "Il y défia les prophètes de Baal."
   },
@@ -291,7 +471,12 @@
     "month": 2,
     "day": 6,
     "question": "Qui fut guéri de sa lèpre en se baignant dans le Jourdain ?",
-    "options": ["Abram", "Josué", "Naaman le Syrien", "Saül de Tarse"],
+    "options": [
+      "Abram",
+      "Josué",
+      "Naaman le Syrien",
+      "Saül de Tarse"
+    ],
     "answerIndex": 2,
     "hint": "Un commandant d'une grande armée."
   },
@@ -299,7 +484,12 @@
     "month": 2,
     "day": 7,
     "question": "Quel est le nom du village où Jésus ressuscita Lazare d'entre les morts ?",
-    "options": ["Cana", "Béthanie", "Bethléem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Béthanie",
+      "Bethléem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "C'est le village des sœurs de Lazare, Marie et Marthe."
   },
@@ -307,7 +497,12 @@
     "month": 2,
     "day": 8,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -315,7 +510,12 @@
     "month": 2,
     "day": 9,
     "question": "Que faisait Jésus quand il calma la tempête ?",
-    "options": ["Il priait", "Il dormait", "Il mangeait", "Il parlait avec les disciples"],
+    "options": [
+      "Il priait",
+      "Il dormait",
+      "Il mangeait",
+      "Il parlait avec les disciples"
+    ],
     "answerIndex": 1,
     "hint": "Les disciples se plaignirent de ce qu'il dormait."
   },
@@ -323,7 +523,12 @@
     "month": 2,
     "day": 10,
     "question": "Quel prophète fut commandé par un ange de manger un rouleau ?",
-    "options": ["Ézéchiel", "Isaïe", "Jérémie", "Osée"],
+    "options": [
+      "Ézéchiel",
+      "Isaïe",
+      "Jérémie",
+      "Osée"
+    ],
     "answerIndex": 0,
     "hint": "Le prophète de l'Ancien Testament qui eut la vision des roues."
   },
@@ -331,7 +536,12 @@
     "month": 2,
     "day": 11,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -339,7 +549,12 @@
     "month": 2,
     "day": 12,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -347,7 +562,12 @@
     "month": 2,
     "day": 13,
     "question": "Qui Dieu créa-t-il à partir de la côte d'Adam ?",
-    "options": ["Abel", "Ève", "Caïn", "Seth"],
+    "options": [
+      "Abel",
+      "Ève",
+      "Caïn",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "La première femme."
   },
@@ -355,7 +575,12 @@
     "month": 2,
     "day": 14,
     "question": "Que portait Jésus lors de sa crucifixion ?",
-    "options": ["La couronne d'épines", "Un bouclier", "Un sceptre", "La croix"],
+    "options": [
+      "La couronne d'épines",
+      "Un bouclier",
+      "Un sceptre",
+      "La croix"
+    ],
     "answerIndex": 3,
     "hint": "Il porta notre souffrance sur son dos."
   },
@@ -363,7 +588,12 @@
     "month": 2,
     "day": 15,
     "question": "Quelle est la langue originale dans laquelle le Nouveau Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "Le latin", "L'araméen"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "Le latin",
+      "L'araméen"
+    ],
     "answerIndex": 1,
     "hint": "La langue commune de l'Empire romain à cette époque."
   },
@@ -371,7 +601,12 @@
     "month": 2,
     "day": 16,
     "question": "Qui était décrit comme ayant une sagesse extrême dans la Bible ?",
-    "options": ["Abraham", "Moïse", "Salomon", "David"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Fils de David, et roi d'Israël."
   },
@@ -379,7 +614,12 @@
     "month": 2,
     "day": 17,
     "question": "Que firent le soleil et la lune quand Josué fils de Nun pria ?",
-    "options": ["Ils s'obscurcirent", "Ils s'arrêtèrent", "Leur couleur changea", "Leur lumière augmenta"],
+    "options": [
+      "Ils s'obscurcirent",
+      "Ils s'arrêtèrent",
+      "Leur couleur changea",
+      "Leur lumière augmenta"
+    ],
     "answerIndex": 1,
     "hint": "Pour prolonger le temps de la bataille."
   },
@@ -387,7 +627,12 @@
     "month": 2,
     "day": 18,
     "question": "Quel est le premier verset de la Bible ?",
-    "options": ["Au commencement, Dieu créa les cieux et la terre", "Que la lumière soit", "Au commencement était la Parole", "Dieu dit : tu n'es pas seul"],
+    "options": [
+      "Au commencement, Dieu créa les cieux et la terre",
+      "Que la lumière soit",
+      "Au commencement était la Parole",
+      "Dieu dit : tu n'es pas seul"
+    ],
     "answerIndex": 0,
     "hint": "Le verset d'ouverture du livre de la Genèse."
   },
@@ -395,7 +640,12 @@
     "month": 2,
     "day": 19,
     "question": "Qui a dit : 'Car j'ai goûté l'amour de Dieu' ?",
-    "options": ["Pierre", "Paul", "Jean", "Timothée"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Jean",
+      "Timothée"
+    ],
     "answerIndex": 1,
     "hint": "Il s'appelait Saül avant de devenir Paul."
   },
@@ -403,7 +653,12 @@
     "month": 2,
     "day": 20,
     "question": "Combien de poissons Jésus utilisa-t-il pour nourrir la foule ?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "Ils étaient avec cinq pains."
   },
@@ -411,7 +666,12 @@
     "month": 2,
     "day": 21,
     "question": "Quel prophète annonça la venue du Christ ?",
-    "options": ["Jérémie", "Daniel", "Isaïe", "Amos"],
+    "options": [
+      "Jérémie",
+      "Daniel",
+      "Isaïe",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Connu comme 'le prophète du salut'."
   },
@@ -419,7 +679,12 @@
     "month": 2,
     "day": 22,
     "question": "Quel roi essaya de tuer l'enfant Jésus ?",
-    "options": ["Hérode", "Pilate", "Salomon", "David"],
+    "options": [
+      "Hérode",
+      "Pilate",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "Il ordonna le meurtre de tous les enfants mâles de Bethléem."
   },
@@ -427,7 +692,12 @@
     "month": 2,
     "day": 23,
     "question": "Quelle était la profession de saint Luc ?",
-    "options": ["Pêcheur", "Médecin", "Enseignant", "Charpentier"],
+    "options": [
+      "Pêcheur",
+      "Médecin",
+      "Enseignant",
+      "Charpentier"
+    ],
     "answerIndex": 1,
     "hint": "L'un des quatre Évangiles et auteur du livre des Actes."
   },
@@ -435,7 +705,12 @@
     "month": 2,
     "day": 24,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -443,7 +718,12 @@
     "month": 2,
     "day": 25,
     "question": "Combien y a-t-il de grands prophètes dans l'Ancien Testament ?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaïe, Jérémie, Ézéchiel, Daniel."
   },
@@ -451,7 +731,12 @@
     "month": 2,
     "day": 26,
     "question": "Qui tenta de marcher sur l'eau avec Jésus ?",
-    "options": ["Jean", "Pierre", "Jacques", "Thomas"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Jacques",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jésus lui dit : 'Homme de peu de foi'."
   },
@@ -459,7 +744,12 @@
     "month": 2,
     "day": 27,
     "question": "Quel livre du Nouveau Testament ne mentionne pas explicitement le nom de Dieu ?",
-    "options": ["L'Épître de Jude", "L'Épître de Jacques", "L'Apocalypse", "L'Épître aux Philippiens"],
+    "options": [
+      "L'Épître de Jude",
+      "L'Épître de Jacques",
+      "L'Apocalypse",
+      "L'Épître aux Philippiens"
+    ],
     "answerIndex": 0,
     "hint": "Il parle de l'Église et des croyants."
   },
@@ -467,7 +757,12 @@
     "month": 2,
     "day": 28,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Tout est accompli", "Père, pardonne-leur", "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "J'ai soif"],
+    "options": [
+      "Tout est accompli",
+      "Père, pardonne-leur",
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "J'ai soif"
+    ],
     "answerIndex": 0,
     "hint": "Les dernières paroles qu'il prononça avant de rendre l'esprit."
   },
@@ -475,15 +770,38 @@
     "month": 2,
     "day": 29,
     "question": "Quel jour de la création Dieu créa-t-il le soleil, la lune et les étoiles ?",
-    "options": ["Le premier", "Le troisième", "Le quatrième", "Le sixième"],
+    "options": [
+      "Le premier",
+      "Le troisième",
+      "Le quatrième",
+      "Le sixième"
+    ],
     "answerIndex": 2,
     "hint": "Les luminaires dans le ciel."
+  },
+  {
+    "month": 2,
+    "day": 29,
+    "question": "Quel roi essaya de tuer l'enfant Jésus ?",
+    "options": [
+      "Hérode",
+      "Pilate",
+      "Salomon",
+      "David"
+    ],
+    "answerIndex": 0,
+    "hint": "Il ordonna le meurtre de tous les enfants mâles de Bethléem."
   },
   {
     "month": 3,
     "day": 1,
     "question": "Quel roi ordonna la décapitation de Jean-Baptiste à cause d'une danse ?",
-    "options": ["Hérode", "Nabuchodonosor", "Achab", "Salomon"],
+    "options": [
+      "Hérode",
+      "Nabuchodonosor",
+      "Achab",
+      "Salomon"
+    ],
     "answerIndex": 0,
     "hint": "Roi de Galilée, qui fit décapiter Jean-Baptiste."
   },
@@ -491,7 +809,12 @@
     "month": 3,
     "day": 2,
     "question": "Quel type d'arbre Zachée grimpa-t-il pour voir Jésus ?",
-    "options": ["Un olivier", "Un sycomore", "Un figuier", "Un mûrier"],
+    "options": [
+      "Un olivier",
+      "Un sycomore",
+      "Un figuier",
+      "Un mûrier"
+    ],
     "answerIndex": 1,
     "hint": "Il était petit et courut devant Jésus."
   },
@@ -499,7 +822,12 @@
     "month": 3,
     "day": 3,
     "question": "Qui fut jeté dans la fournaise ardente ?",
-    "options": ["Daniel", "Jérémie", "Élie", "Ananias, Misaël et Azarias"],
+    "options": [
+      "Daniel",
+      "Jérémie",
+      "Élie",
+      "Ananias, Misaël et Azarias"
+    ],
     "answerIndex": 3,
     "hint": "Pas un cheveu de leur tête ne fut brûlé."
   },
@@ -507,7 +835,12 @@
     "month": 3,
     "day": 4,
     "question": "Combien de livres compte le Nouveau Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "Le Nouveau Testament commence par l'Évangile de Matthieu."
   },
@@ -515,7 +848,12 @@
     "month": 3,
     "day": 5,
     "question": "Qui envoya une colombe après le déluge ?",
-    "options": ["Abraham", "Moïse", "Noé", "Adam"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Noé",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "Il envoya un oiseau pour voir si les eaux s'étaient retirées."
   },
@@ -523,7 +861,12 @@
     "month": 3,
     "day": 6,
     "question": "Quel roi autorisa la construction du Temple ?",
-    "options": ["David", "Saül", "Salomon", "Hérode"],
+    "options": [
+      "David",
+      "Saül",
+      "Salomon",
+      "Hérode"
+    ],
     "answerIndex": 2,
     "hint": "Le fils de David."
   },
@@ -531,7 +874,12 @@
     "month": 3,
     "day": 7,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "L'araméen", "Le latin"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "L'araméen",
+      "Le latin"
+    ],
     "answerIndex": 0,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -539,7 +887,12 @@
     "month": 3,
     "day": 8,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -547,7 +900,12 @@
     "month": 3,
     "day": 9,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -555,7 +913,12 @@
     "month": 3,
     "day": 10,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -563,7 +926,12 @@
     "month": 3,
     "day": 11,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -571,7 +939,12 @@
     "month": 3,
     "day": 12,
     "question": "Qui fut le premier être humain créé par Dieu ?",
-    "options": ["Noé", "Adam", "Abraham", "Moïse"],
+    "options": [
+      "Noé",
+      "Adam",
+      "Abraham",
+      "Moïse"
+    ],
     "answerIndex": 1,
     "hint": "Notre premier père dans le livre de la Genèse."
   },
@@ -579,7 +952,12 @@
     "month": 3,
     "day": 13,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -587,7 +965,12 @@
     "month": 3,
     "day": 14,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -595,7 +978,12 @@
     "month": 3,
     "day": 15,
     "question": "Quel prophète fut avalé par un grand poisson ?",
-    "options": ["Élie", "Isaïe", "Jonas", "Daniel"],
+    "options": [
+      "Élie",
+      "Isaïe",
+      "Jonas",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "Son histoire est bien connue dans l'Ancien Testament."
   },
@@ -603,7 +991,12 @@
     "month": 3,
     "day": 16,
     "question": "Quelle mer Moïse a-t-il divisée ?",
-    "options": ["La mer Morte", "La mer Rouge", "La mer de Galilée", "La mer Méditerranée"],
+    "options": [
+      "La mer Morte",
+      "La mer Rouge",
+      "La mer de Galilée",
+      "La mer Méditerranée"
+    ],
     "answerIndex": 1,
     "hint": "Ce miracle s'est produit lors de l'Exode des Israélites hors d'Égypte."
   },
@@ -611,7 +1004,12 @@
     "month": 3,
     "day": 17,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -619,7 +1017,12 @@
     "month": 3,
     "day": 18,
     "question": "Quel était le nom de l'arbre dont Adam et Ève ont mangé dans le jardin d'Éden ?",
-    "options": ["L'arbre de vie", "Le figuier", "L'arbre de la connaissance du bien et du mal", "L'olivier"],
+    "options": [
+      "L'arbre de vie",
+      "Le figuier",
+      "L'arbre de la connaissance du bien et du mal",
+      "L'olivier"
+    ],
     "answerIndex": 2,
     "hint": "Le fruit défendu."
   },
@@ -627,7 +1030,12 @@
     "month": 3,
     "day": 19,
     "question": "Qui construisit l'arche avant le déluge ?",
-    "options": ["Abraham", "Joseph", "Moïse", "Noé"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moïse",
+      "Noé"
+    ],
     "answerIndex": 3,
     "hint": "Il sauva sa famille et deux de chaque animal."
   },
@@ -635,7 +1043,12 @@
     "month": 3,
     "day": 20,
     "question": "Quel prophète fut jeté dans la fosse aux lions ?",
-    "options": ["Jérémie", "Ézéchiel", "Daniel", "Jonas"],
+    "options": [
+      "Jérémie",
+      "Ézéchiel",
+      "Daniel",
+      "Jonas"
+    ],
     "answerIndex": 2,
     "hint": "Il priait trois fois par jour."
   },
@@ -643,7 +1056,12 @@
     "month": 3,
     "day": 21,
     "question": "Quel fut le premier miracle accompli par Jésus ?",
-    "options": ["La résurrection de Lazare", "La multiplication des pains", "La transformation de l'eau en vin", "La guérison de l'aveugle"],
+    "options": [
+      "La résurrection de Lazare",
+      "La multiplication des pains",
+      "La transformation de l'eau en vin",
+      "La guérison de l'aveugle"
+    ],
     "answerIndex": 2,
     "hint": "Cela s'est passé lors des noces de Cana en Galilée."
   },
@@ -651,7 +1069,12 @@
     "month": 3,
     "day": 22,
     "question": "Quel berger est devenu roi d'Israël ?",
-    "options": ["Saül", "Joseph", "Salomon", "David"],
+    "options": [
+      "Saül",
+      "Joseph",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "Celui qui tua Goliath."
   },
@@ -659,7 +1082,12 @@
     "month": 3,
     "day": 23,
     "question": "Combien de livres compte l'Ancien Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "La Bible comprend 46 livres dans l'Ancien Testament et 27 dans le Nouveau Testament."
   },
@@ -667,7 +1095,12 @@
     "month": 3,
     "day": 24,
     "question": "Qui a vendu son droit d'aînesse pour un plat de lentilles ?",
-    "options": ["Jacob", "Joseph", "Ésaü", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Ésaü",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Le frère jumeau de Jacob."
   },
@@ -675,7 +1108,12 @@
     "month": 3,
     "day": 25,
     "question": "Quel prophète monta au ciel dans un char de feu ?",
-    "options": ["Élisée", "Élie", "Amos", "Jérémie"],
+    "options": [
+      "Élisée",
+      "Élie",
+      "Amos",
+      "Jérémie"
+    ],
     "answerIndex": 1,
     "hint": "Son disciple était Élisée."
   },
@@ -683,7 +1121,12 @@
     "month": 3,
     "day": 26,
     "question": "Quel était le nom de la femme stérile qui donna naissance au prophète Samuel ?",
-    "options": ["Sara", "Rebecca", "Anne", "Marie"],
+    "options": [
+      "Sara",
+      "Rebecca",
+      "Anne",
+      "Marie"
+    ],
     "answerIndex": 2,
     "hint": "Elle pria dans le temple et consacra son fils à Dieu."
   },
@@ -691,7 +1134,12 @@
     "month": 3,
     "day": 27,
     "question": "Quelle fut la première parole de Dieu dans la Bible ?",
-    "options": ["Que la lumière soit", "Qu'Adam soit", "Qu'il y ait un firmament", "Que les eaux se rassemblent"],
+    "options": [
+      "Que la lumière soit",
+      "Qu'Adam soit",
+      "Qu'il y ait un firmament",
+      "Que les eaux se rassemblent"
+    ],
     "answerIndex": 0,
     "hint": "Le premier jour de la création."
   },
@@ -699,7 +1147,12 @@
     "month": 3,
     "day": 28,
     "question": "Quel est le nom de la montagne où Moïse reçut les Dix Commandements ?",
-    "options": ["Mont des Oliviers", "Mont Sinaï", "Mont Carmel", "Mont Thabor"],
+    "options": [
+      "Mont des Oliviers",
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "La montagne des commandements."
   },
@@ -707,7 +1160,12 @@
     "month": 3,
     "day": 29,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "Père, pardonne-leur", "Tout est accompli", "J'ai soif"],
+    "options": [
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "Père, pardonne-leur",
+      "Tout est accompli",
+      "J'ai soif"
+    ],
     "answerIndex": 2,
     "hint": "Avant de rendre l'esprit."
   },
@@ -715,7 +1173,12 @@
     "month": 3,
     "day": 30,
     "question": "Quel roi construisit le Temple à Jérusalem ?",
-    "options": ["David", "Salomon", "Saül", "Hérode"],
+    "options": [
+      "David",
+      "Salomon",
+      "Saül",
+      "Hérode"
+    ],
     "answerIndex": 1,
     "hint": "Le fils du roi David."
   },
@@ -723,7 +1186,12 @@
     "month": 3,
     "day": 31,
     "question": "Combien de jours et de nuits le Christ est-il resté dans le tombeau avant de ressusciter ?",
-    "options": ["Un jour", "Deux jours", "Trois jours", "Quatre jours"],
+    "options": [
+      "Un jour",
+      "Deux jours",
+      "Trois jours",
+      "Quatre jours"
+    ],
     "answerIndex": 2,
     "hint": "La Résurrection eut lieu après trois jours."
   },
@@ -731,7 +1199,12 @@
     "month": 4,
     "day": 1,
     "question": "Quel disciple douta de la résurrection du Christ jusqu'à ce qu'il vît les plaies ?",
-    "options": ["Pierre", "Thomas", "Matthieu", "Judas"],
+    "options": [
+      "Pierre",
+      "Thomas",
+      "Matthieu",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Connu sous le nom de 'Thomas l'incrédule'."
   },
@@ -739,7 +1212,12 @@
     "month": 4,
     "day": 2,
     "question": "Quel jour de la création Dieu créa-t-il l'humanité ?",
-    "options": ["Le quatrième", "Le cinquième", "Le sixième", "Le septième"],
+    "options": [
+      "Le quatrième",
+      "Le cinquième",
+      "Le sixième",
+      "Le septième"
+    ],
     "answerIndex": 2,
     "hint": "Avant le jour du repos."
   },
@@ -747,7 +1225,12 @@
     "month": 4,
     "day": 3,
     "question": "Quel dirigeant ordonna le massacre des enfants de Bethléem ?",
-    "options": ["Hérode", "Ponce Pilate", "Caïphe", "César"],
+    "options": [
+      "Hérode",
+      "Ponce Pilate",
+      "Caïphe",
+      "César"
+    ],
     "answerIndex": 0,
     "hint": "Il craignait que le Christ ne le remplace comme roi."
   },
@@ -755,7 +1238,12 @@
     "month": 4,
     "day": 4,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -763,7 +1251,12 @@
     "month": 4,
     "day": 5,
     "question": "Qui fut le premier martyr du christianisme ?",
-    "options": ["Pierre", "Paul", "Étienne", "Jean-Baptiste"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Étienne",
+      "Jean-Baptiste"
+    ],
     "answerIndex": 2,
     "hint": "Il fut lapidé à mort."
   },
@@ -771,7 +1264,12 @@
     "month": 4,
     "day": 6,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["Le grec", "L'araméen", "L'hébreu", "Le latin"],
+    "options": [
+      "Le grec",
+      "L'araméen",
+      "L'hébreu",
+      "Le latin"
+    ],
     "answerIndex": 2,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -779,7 +1277,12 @@
     "month": 4,
     "day": 7,
     "question": "Quel était le métier de l'apôtre Pierre avant de suivre le Christ ?",
-    "options": ["Charpentier", "Pêcheur", "Soldat", "Fermier"],
+    "options": [
+      "Charpentier",
+      "Pêcheur",
+      "Soldat",
+      "Fermier"
+    ],
     "answerIndex": 1,
     "hint": "Le Christ lui promit d'en faire un pêcheur d'hommes."
   },
@@ -787,7 +1290,12 @@
     "month": 4,
     "day": 8,
     "question": "Quel est le nom de la montagne où Élie tua les faux prophètes ?",
-    "options": ["Mont Sinaï", "Mont Carmel", "Mont des Oliviers", "Mont Thabor"],
+    "options": [
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont des Oliviers",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "Il y défia les prophètes de Baal."
   },
@@ -795,7 +1303,12 @@
     "month": 4,
     "day": 9,
     "question": "Qui fut guéri de sa lèpre en se baignant dans le Jourdain ?",
-    "options": ["Abram", "Josué", "Naaman le Syrien", "Saül de Tarse"],
+    "options": [
+      "Abram",
+      "Josué",
+      "Naaman le Syrien",
+      "Saül de Tarse"
+    ],
     "answerIndex": 2,
     "hint": "Un commandant d'une grande armée."
   },
@@ -803,7 +1316,12 @@
     "month": 4,
     "day": 10,
     "question": "Quel est le nom du village où Jésus ressuscita Lazare d'entre les morts ?",
-    "options": ["Cana", "Béthanie", "Bethléem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Béthanie",
+      "Bethléem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "C'est le village des sœurs de Lazare, Marie et Marthe."
   },
@@ -811,7 +1329,12 @@
     "month": 4,
     "day": 11,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -819,7 +1342,12 @@
     "month": 4,
     "day": 12,
     "question": "Que faisait Jésus quand il calma la tempête ?",
-    "options": ["Il priait", "Il dormait", "Il mangeait", "Il parlait avec les disciples"],
+    "options": [
+      "Il priait",
+      "Il dormait",
+      "Il mangeait",
+      "Il parlait avec les disciples"
+    ],
     "answerIndex": 1,
     "hint": "Les disciples se plaignirent de ce qu'il dormait."
   },
@@ -827,7 +1355,12 @@
     "month": 4,
     "day": 13,
     "question": "Quel prophète fut commandé par un ange de manger un rouleau ?",
-    "options": ["Ézéchiel", "Isaïe", "Jérémie", "Osée"],
+    "options": [
+      "Ézéchiel",
+      "Isaïe",
+      "Jérémie",
+      "Osée"
+    ],
     "answerIndex": 0,
     "hint": "Le prophète de l'Ancien Testament qui eut la vision des roues."
   },
@@ -835,7 +1368,12 @@
     "month": 4,
     "day": 14,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -843,7 +1381,12 @@
     "month": 4,
     "day": 15,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -851,7 +1394,12 @@
     "month": 4,
     "day": 16,
     "question": "Qui Dieu créa-t-il à partir de la côte d'Adam ?",
-    "options": ["Abel", "Ève", "Caïn", "Seth"],
+    "options": [
+      "Abel",
+      "Ève",
+      "Caïn",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "La première femme."
   },
@@ -859,7 +1407,12 @@
     "month": 4,
     "day": 17,
     "question": "Que portait Jésus lors de sa crucifixion ?",
-    "options": ["La couronne d'épines", "Un bouclier", "Un sceptre", "La croix"],
+    "options": [
+      "La couronne d'épines",
+      "Un bouclier",
+      "Un sceptre",
+      "La croix"
+    ],
     "answerIndex": 3,
     "hint": "Il porta notre souffrance sur son dos."
   },
@@ -867,7 +1420,12 @@
     "month": 4,
     "day": 18,
     "question": "Quelle est la langue originale dans laquelle le Nouveau Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "Le latin", "L'araméen"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "Le latin",
+      "L'araméen"
+    ],
     "answerIndex": 1,
     "hint": "La langue commune de l'Empire romain à cette époque."
   },
@@ -875,7 +1433,12 @@
     "month": 4,
     "day": 19,
     "question": "Qui était décrit comme ayant une sagesse extrême dans la Bible ?",
-    "options": ["Abraham", "Moïse", "Salomon", "David"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Fils de David, et roi d'Israël."
   },
@@ -883,7 +1446,12 @@
     "month": 4,
     "day": 20,
     "question": "Que firent le soleil et la lune quand Josué fils de Nun pria ?",
-    "options": ["Ils s'obscurcirent", "Ils s'arrêtèrent", "Leur couleur changea", "Leur lumière augmenta"],
+    "options": [
+      "Ils s'obscurcirent",
+      "Ils s'arrêtèrent",
+      "Leur couleur changea",
+      "Leur lumière augmenta"
+    ],
     "answerIndex": 1,
     "hint": "Pour prolonger le temps de la bataille."
   },
@@ -891,7 +1459,12 @@
     "month": 4,
     "day": 21,
     "question": "Quel est le premier verset de la Bible ?",
-    "options": ["Au commencement, Dieu créa les cieux et la terre", "Que la lumière soit", "Au commencement était la Parole", "Dieu dit : tu n'es pas seul"],
+    "options": [
+      "Au commencement, Dieu créa les cieux et la terre",
+      "Que la lumière soit",
+      "Au commencement était la Parole",
+      "Dieu dit : tu n'es pas seul"
+    ],
     "answerIndex": 0,
     "hint": "Le verset d'ouverture du livre de la Genèse."
   },
@@ -899,7 +1472,12 @@
     "month": 4,
     "day": 22,
     "question": "Qui a dit : 'Car j'ai goûté l'amour de Dieu' ?",
-    "options": ["Pierre", "Paul", "Jean", "Timothée"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Jean",
+      "Timothée"
+    ],
     "answerIndex": 1,
     "hint": "Il s'appelait Saül avant de devenir Paul."
   },
@@ -907,7 +1485,12 @@
     "month": 4,
     "day": 23,
     "question": "Combien de poissons Jésus utilisa-t-il pour nourrir la foule ?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "Ils étaient avec cinq pains."
   },
@@ -915,7 +1498,12 @@
     "month": 4,
     "day": 24,
     "question": "Quel prophète annonça la venue du Christ ?",
-    "options": ["Jérémie", "Daniel", "Isaïe", "Amos"],
+    "options": [
+      "Jérémie",
+      "Daniel",
+      "Isaïe",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Connu comme 'le prophète du salut'."
   },
@@ -923,7 +1511,12 @@
     "month": 4,
     "day": 25,
     "question": "Quel roi essaya de tuer l'enfant Jésus ?",
-    "options": ["Hérode", "Pilate", "Salomon", "David"],
+    "options": [
+      "Hérode",
+      "Pilate",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "Il ordonna le meurtre de tous les enfants mâles de Bethléem."
   },
@@ -931,7 +1524,12 @@
     "month": 4,
     "day": 26,
     "question": "Quelle était la profession de saint Luc ?",
-    "options": ["Pêcheur", "Médecin", "Enseignant", "Charpentier"],
+    "options": [
+      "Pêcheur",
+      "Médecin",
+      "Enseignant",
+      "Charpentier"
+    ],
     "answerIndex": 1,
     "hint": "L'un des quatre Évangiles et auteur du livre des Actes."
   },
@@ -939,7 +1537,12 @@
     "month": 4,
     "day": 27,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -947,7 +1550,12 @@
     "month": 4,
     "day": 28,
     "question": "Combien y a-t-il de grands prophètes dans l'Ancien Testament ?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaïe, Jérémie, Ézéchiel, Daniel."
   },
@@ -955,7 +1563,12 @@
     "month": 4,
     "day": 29,
     "question": "Qui tenta de marcher sur l'eau avec Jésus ?",
-    "options": ["Jean", "Pierre", "Jacques", "Thomas"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Jacques",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jésus lui dit : 'Homme de peu de foi'."
   },
@@ -963,7 +1576,12 @@
     "month": 4,
     "day": 30,
     "question": "Quel livre du Nouveau Testament ne mentionne pas explicitement le nom de Dieu ?",
-    "options": ["L'Épître de Jude", "L'Épître de Jacques", "L'Apocalypse", "L'Épître aux Philippiens"],
+    "options": [
+      "L'Épître de Jude",
+      "L'Épître de Jacques",
+      "L'Apocalypse",
+      "L'Épître aux Philippiens"
+    ],
     "answerIndex": 0,
     "hint": "Il parle de l'Église et des croyants."
   },
@@ -971,7 +1589,12 @@
     "month": 5,
     "day": 1,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Tout est accompli", "Père, pardonne-leur", "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "J'ai soif"],
+    "options": [
+      "Tout est accompli",
+      "Père, pardonne-leur",
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "J'ai soif"
+    ],
     "answerIndex": 0,
     "hint": "Les dernières paroles qu'il prononça avant de rendre l'esprit."
   },
@@ -979,7 +1602,12 @@
     "month": 5,
     "day": 2,
     "question": "Quel jour de la création Dieu créa-t-il le soleil, la lune et les étoiles ?",
-    "options": ["Le premier", "Le troisième", "Le quatrième", "Le sixième"],
+    "options": [
+      "Le premier",
+      "Le troisième",
+      "Le quatrième",
+      "Le sixième"
+    ],
     "answerIndex": 2,
     "hint": "Les luminaires dans le ciel."
   },
@@ -987,7 +1615,12 @@
     "month": 5,
     "day": 3,
     "question": "Quel roi ordonna la décapitation de Jean-Baptiste à cause d'une danse ?",
-    "options": ["Hérode", "Nabuchodonosor", "Achab", "Salomon"],
+    "options": [
+      "Hérode",
+      "Nabuchodonosor",
+      "Achab",
+      "Salomon"
+    ],
     "answerIndex": 0,
     "hint": "Roi de Galilée, qui fit décapiter Jean-Baptiste."
   },
@@ -995,7 +1628,12 @@
     "month": 5,
     "day": 4,
     "question": "Quel type d'arbre Zachée grimpa-t-il pour voir Jésus ?",
-    "options": ["Un olivier", "Un sycomore", "Un figuier", "Un mûrier"],
+    "options": [
+      "Un olivier",
+      "Un sycomore",
+      "Un figuier",
+      "Un mûrier"
+    ],
     "answerIndex": 1,
     "hint": "Il était petit et courut devant Jésus."
   },
@@ -1003,7 +1641,12 @@
     "month": 5,
     "day": 5,
     "question": "Qui fut jeté dans la fournaise ardente ?",
-    "options": ["Daniel", "Jérémie", "Élie", "Ananias, Misaël et Azarias"],
+    "options": [
+      "Daniel",
+      "Jérémie",
+      "Élie",
+      "Ananias, Misaël et Azarias"
+    ],
     "answerIndex": 3,
     "hint": "Pas un cheveu de leur tête ne fut brûlé."
   },
@@ -1011,7 +1654,12 @@
     "month": 5,
     "day": 6,
     "question": "Combien de livres compte le Nouveau Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "Le Nouveau Testament commence par l'Évangile de Matthieu."
   },
@@ -1019,7 +1667,12 @@
     "month": 5,
     "day": 7,
     "question": "Qui envoya une colombe après le déluge ?",
-    "options": ["Abraham", "Moïse", "Noé", "Adam"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Noé",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "Il envoya un oiseau pour voir si les eaux s'étaient retirées."
   },
@@ -1027,7 +1680,12 @@
     "month": 5,
     "day": 8,
     "question": "Quel roi autorisa la construction du Temple ?",
-    "options": ["David", "Saül", "Salomon", "Hérode"],
+    "options": [
+      "David",
+      "Saül",
+      "Salomon",
+      "Hérode"
+    ],
     "answerIndex": 2,
     "hint": "Le fils de David."
   },
@@ -1035,7 +1693,12 @@
     "month": 5,
     "day": 9,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "L'araméen", "Le latin"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "L'araméen",
+      "Le latin"
+    ],
     "answerIndex": 0,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -1043,7 +1706,12 @@
     "month": 5,
     "day": 10,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -1051,7 +1719,12 @@
     "month": 5,
     "day": 11,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -1059,7 +1732,12 @@
     "month": 5,
     "day": 12,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -1067,7 +1745,12 @@
     "month": 5,
     "day": 13,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -1075,7 +1758,12 @@
     "month": 5,
     "day": 14,
     "question": "Qui fut le premier être humain créé par Dieu ?",
-    "options": ["Noé", "Adam", "Abraham", "Moïse"],
+    "options": [
+      "Noé",
+      "Adam",
+      "Abraham",
+      "Moïse"
+    ],
     "answerIndex": 1,
     "hint": "Notre premier père dans le livre de la Genèse."
   },
@@ -1083,7 +1771,12 @@
     "month": 5,
     "day": 15,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -1091,7 +1784,12 @@
     "month": 5,
     "day": 16,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -1099,7 +1797,12 @@
     "month": 5,
     "day": 17,
     "question": "Quel prophète fut avalé par un grand poisson ?",
-    "options": ["Élie", "Isaïe", "Jonas", "Daniel"],
+    "options": [
+      "Élie",
+      "Isaïe",
+      "Jonas",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "Son histoire est bien connue dans l'Ancien Testament."
   },
@@ -1107,7 +1810,12 @@
     "month": 5,
     "day": 18,
     "question": "Quelle mer Moïse a-t-il divisée ?",
-    "options": ["La mer Morte", "La mer Rouge", "La mer de Galilée", "La mer Méditerranée"],
+    "options": [
+      "La mer Morte",
+      "La mer Rouge",
+      "La mer de Galilée",
+      "La mer Méditerranée"
+    ],
     "answerIndex": 1,
     "hint": "Ce miracle s'est produit lors de l'Exode des Israélites hors d'Égypte."
   },
@@ -1115,7 +1823,12 @@
     "month": 5,
     "day": 19,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -1123,7 +1836,12 @@
     "month": 5,
     "day": 20,
     "question": "Quel était le nom de l'arbre dont Adam et Ève ont mangé dans le jardin d'Éden ?",
-    "options": ["L'arbre de vie", "Le figuier", "L'arbre de la connaissance du bien et du mal", "L'olivier"],
+    "options": [
+      "L'arbre de vie",
+      "Le figuier",
+      "L'arbre de la connaissance du bien et du mal",
+      "L'olivier"
+    ],
     "answerIndex": 2,
     "hint": "Le fruit défendu."
   },
@@ -1131,7 +1849,12 @@
     "month": 5,
     "day": 21,
     "question": "Qui construisit l'arche avant le déluge ?",
-    "options": ["Abraham", "Joseph", "Moïse", "Noé"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moïse",
+      "Noé"
+    ],
     "answerIndex": 3,
     "hint": "Il sauva sa famille et deux de chaque animal."
   },
@@ -1139,7 +1862,12 @@
     "month": 5,
     "day": 22,
     "question": "Quel prophète fut jeté dans la fosse aux lions ?",
-    "options": ["Jérémie", "Ézéchiel", "Daniel", "Jonas"],
+    "options": [
+      "Jérémie",
+      "Ézéchiel",
+      "Daniel",
+      "Jonas"
+    ],
     "answerIndex": 2,
     "hint": "Il priait trois fois par jour."
   },
@@ -1147,7 +1875,12 @@
     "month": 5,
     "day": 23,
     "question": "Quel fut le premier miracle accompli par Jésus ?",
-    "options": ["La résurrection de Lazare", "La multiplication des pains", "La transformation de l'eau en vin", "La guérison de l'aveugle"],
+    "options": [
+      "La résurrection de Lazare",
+      "La multiplication des pains",
+      "La transformation de l'eau en vin",
+      "La guérison de l'aveugle"
+    ],
     "answerIndex": 2,
     "hint": "Cela s'est passé lors des noces de Cana en Galilée."
   },
@@ -1155,7 +1888,12 @@
     "month": 5,
     "day": 24,
     "question": "Quel berger est devenu roi d'Israël ?",
-    "options": ["Saül", "Joseph", "Salomon", "David"],
+    "options": [
+      "Saül",
+      "Joseph",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "Celui qui tua Goliath."
   },
@@ -1163,7 +1901,12 @@
     "month": 5,
     "day": 25,
     "question": "Combien de livres compte l'Ancien Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "La Bible comprend 46 livres dans l'Ancien Testament et 27 dans le Nouveau Testament."
   },
@@ -1171,7 +1914,12 @@
     "month": 5,
     "day": 26,
     "question": "Qui a vendu son droit d'aînesse pour un plat de lentilles ?",
-    "options": ["Jacob", "Joseph", "Ésaü", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Ésaü",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Le frère jumeau de Jacob."
   },
@@ -1179,7 +1927,12 @@
     "month": 5,
     "day": 27,
     "question": "Quel prophète monta au ciel dans un char de feu ?",
-    "options": ["Élisée", "Élie", "Amos", "Jérémie"],
+    "options": [
+      "Élisée",
+      "Élie",
+      "Amos",
+      "Jérémie"
+    ],
     "answerIndex": 1,
     "hint": "Son disciple était Élisée."
   },
@@ -1187,7 +1940,12 @@
     "month": 5,
     "day": 28,
     "question": "Quel était le nom de la femme stérile qui donna naissance au prophète Samuel ?",
-    "options": ["Sara", "Rebecca", "Anne", "Marie"],
+    "options": [
+      "Sara",
+      "Rebecca",
+      "Anne",
+      "Marie"
+    ],
     "answerIndex": 2,
     "hint": "Elle pria dans le temple et consacra son fils à Dieu."
   },
@@ -1195,7 +1953,12 @@
     "month": 5,
     "day": 29,
     "question": "Quelle fut la première parole de Dieu dans la Bible ?",
-    "options": ["Que la lumière soit", "Qu'Adam soit", "Qu'il y ait un firmament", "Que les eaux se rassemblent"],
+    "options": [
+      "Que la lumière soit",
+      "Qu'Adam soit",
+      "Qu'il y ait un firmament",
+      "Que les eaux se rassemblent"
+    ],
     "answerIndex": 0,
     "hint": "Le premier jour de la création."
   },
@@ -1203,7 +1966,12 @@
     "month": 5,
     "day": 30,
     "question": "Quel est le nom de la montagne où Moïse reçut les Dix Commandements ?",
-    "options": ["Mont des Oliviers", "Mont Sinaï", "Mont Carmel", "Mont Thabor"],
+    "options": [
+      "Mont des Oliviers",
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "La montagne des commandements."
   },
@@ -1211,7 +1979,12 @@
     "month": 5,
     "day": 31,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "Père, pardonne-leur", "Tout est accompli", "J'ai soif"],
+    "options": [
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "Père, pardonne-leur",
+      "Tout est accompli",
+      "J'ai soif"
+    ],
     "answerIndex": 2,
     "hint": "Avant de rendre l'esprit."
   },
@@ -1219,7 +1992,12 @@
     "month": 6,
     "day": 1,
     "question": "Quel disciple douta de la résurrection du Christ jusqu'à ce qu'il vît les plaies ?",
-    "options": ["Pierre", "Thomas", "Matthieu", "Judas"],
+    "options": [
+      "Pierre",
+      "Thomas",
+      "Matthieu",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Connu sous le nom de 'Thomas l'incrédule'."
   },
@@ -1227,7 +2005,12 @@
     "month": 6,
     "day": 2,
     "question": "Quel jour de la création Dieu créa-t-il l'humanité ?",
-    "options": ["Le quatrième", "Le cinquième", "Le sixième", "Le septième"],
+    "options": [
+      "Le quatrième",
+      "Le cinquième",
+      "Le sixième",
+      "Le septième"
+    ],
     "answerIndex": 2,
     "hint": "Avant le jour du repos."
   },
@@ -1235,7 +2018,12 @@
     "month": 6,
     "day": 3,
     "question": "Quel dirigeant ordonna le massacre des enfants de Bethléem ?",
-    "options": ["Hérode", "Ponce Pilate", "Caïphe", "César"],
+    "options": [
+      "Hérode",
+      "Ponce Pilate",
+      "Caïphe",
+      "César"
+    ],
     "answerIndex": 0,
     "hint": "Il craignait que le Christ ne le remplace comme roi."
   },
@@ -1243,7 +2031,12 @@
     "month": 6,
     "day": 4,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -1251,7 +2044,12 @@
     "month": 6,
     "day": 5,
     "question": "Qui fut le premier martyr du christianisme ?",
-    "options": ["Pierre", "Paul", "Étienne", "Jean-Baptiste"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Étienne",
+      "Jean-Baptiste"
+    ],
     "answerIndex": 2,
     "hint": "Il fut lapidé à mort."
   },
@@ -1259,7 +2057,12 @@
     "month": 6,
     "day": 6,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["Le grec", "L'araméen", "L'hébreu", "Le latin"],
+    "options": [
+      "Le grec",
+      "L'araméen",
+      "L'hébreu",
+      "Le latin"
+    ],
     "answerIndex": 2,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -1267,7 +2070,12 @@
     "month": 6,
     "day": 7,
     "question": "Quel était le métier de l'apôtre Pierre avant de suivre le Christ ?",
-    "options": ["Charpentier", "Pêcheur", "Soldat", "Fermier"],
+    "options": [
+      "Charpentier",
+      "Pêcheur",
+      "Soldat",
+      "Fermier"
+    ],
     "answerIndex": 1,
     "hint": "Le Christ lui promit d'en faire un pêcheur d'hommes."
   },
@@ -1275,7 +2083,12 @@
     "month": 6,
     "day": 8,
     "question": "Quel est le nom de la montagne où Élie tua les faux prophètes ?",
-    "options": ["Mont Sinaï", "Mont Carmel", "Mont des Oliviers", "Mont Thabor"],
+    "options": [
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont des Oliviers",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "Il y défia les prophètes de Baal."
   },
@@ -1283,7 +2096,12 @@
     "month": 6,
     "day": 9,
     "question": "Qui fut guéri de sa lèpre en se baignant dans le Jourdain ?",
-    "options": ["Abram", "Josué", "Naaman le Syrien", "Saül de Tarse"],
+    "options": [
+      "Abram",
+      "Josué",
+      "Naaman le Syrien",
+      "Saül de Tarse"
+    ],
     "answerIndex": 2,
     "hint": "Un commandant d'une grande armée."
   },
@@ -1291,7 +2109,12 @@
     "month": 6,
     "day": 10,
     "question": "Quel est le nom du village où Jésus ressuscita Lazare d'entre les morts ?",
-    "options": ["Cana", "Béthanie", "Bethléem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Béthanie",
+      "Bethléem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "C'est le village des sœurs de Lazare, Marie et Marthe."
   },
@@ -1299,7 +2122,12 @@
     "month": 6,
     "day": 11,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -1307,7 +2135,12 @@
     "month": 6,
     "day": 12,
     "question": "Que faisait Jésus quand il calma la tempête ?",
-    "options": ["Il priait", "Il dormait", "Il mangeait", "Il parlait avec les disciples"],
+    "options": [
+      "Il priait",
+      "Il dormait",
+      "Il mangeait",
+      "Il parlait avec les disciples"
+    ],
     "answerIndex": 1,
     "hint": "Les disciples se plaignirent de ce qu'il dormait."
   },
@@ -1315,7 +2148,12 @@
     "month": 6,
     "day": 13,
     "question": "Quel prophète fut commandé par un ange de manger un rouleau ?",
-    "options": ["Ézéchiel", "Isaïe", "Jérémie", "Osée"],
+    "options": [
+      "Ézéchiel",
+      "Isaïe",
+      "Jérémie",
+      "Osée"
+    ],
     "answerIndex": 0,
     "hint": "Le prophète de l'Ancien Testament qui eut la vision des roues."
   },
@@ -1323,7 +2161,12 @@
     "month": 6,
     "day": 14,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -1331,7 +2174,12 @@
     "month": 6,
     "day": 15,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -1339,7 +2187,12 @@
     "month": 6,
     "day": 16,
     "question": "Qui Dieu créa-t-il à partir de la côte d'Adam ?",
-    "options": ["Abel", "Ève", "Caïn", "Seth"],
+    "options": [
+      "Abel",
+      "Ève",
+      "Caïn",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "La première femme."
   },
@@ -1347,7 +2200,12 @@
     "month": 6,
     "day": 17,
     "question": "Que portait Jésus lors de sa crucifixion ?",
-    "options": ["La couronne d'épines", "Un bouclier", "Un sceptre", "La croix"],
+    "options": [
+      "La couronne d'épines",
+      "Un bouclier",
+      "Un sceptre",
+      "La croix"
+    ],
     "answerIndex": 3,
     "hint": "Il porta notre souffrance sur son dos."
   },
@@ -1355,7 +2213,12 @@
     "month": 6,
     "day": 18,
     "question": "Quelle est la langue originale dans laquelle le Nouveau Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "Le latin", "L'araméen"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "Le latin",
+      "L'araméen"
+    ],
     "answerIndex": 1,
     "hint": "La langue commune de l'Empire romain à cette époque."
   },
@@ -1363,7 +2226,12 @@
     "month": 6,
     "day": 19,
     "question": "Qui était décrit comme ayant une sagesse extrême dans la Bible ?",
-    "options": ["Abraham", "Moïse", "Salomon", "David"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Fils de David, et roi d'Israël."
   },
@@ -1371,7 +2239,12 @@
     "month": 6,
     "day": 20,
     "question": "Que firent le soleil et la lune quand Josué fils de Nun pria ?",
-    "options": ["Ils s'obscurcirent", "Ils s'arrêtèrent", "Leur couleur changea", "Leur lumière augmenta"],
+    "options": [
+      "Ils s'obscurcirent",
+      "Ils s'arrêtèrent",
+      "Leur couleur changea",
+      "Leur lumière augmenta"
+    ],
     "answerIndex": 1,
     "hint": "Pour prolonger le temps de la bataille."
   },
@@ -1379,7 +2252,12 @@
     "month": 6,
     "day": 21,
     "question": "Quel est le premier verset de la Bible ?",
-    "options": ["Au commencement, Dieu créa les cieux et la terre", "Que la lumière soit", "Au commencement était la Parole", "Dieu dit : tu n'es pas seul"],
+    "options": [
+      "Au commencement, Dieu créa les cieux et la terre",
+      "Que la lumière soit",
+      "Au commencement était la Parole",
+      "Dieu dit : tu n'es pas seul"
+    ],
     "answerIndex": 0,
     "hint": "Le verset d'ouverture du livre de la Genèse."
   },
@@ -1387,7 +2265,12 @@
     "month": 6,
     "day": 22,
     "question": "Qui a dit : 'Car j'ai goûté l'amour de Dieu' ?",
-    "options": ["Pierre", "Paul", "Jean", "Timothée"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Jean",
+      "Timothée"
+    ],
     "answerIndex": 1,
     "hint": "Il s'appelait Saül avant de devenir Paul."
   },
@@ -1395,7 +2278,12 @@
     "month": 6,
     "day": 23,
     "question": "Combien de poissons Jésus utilisa-t-il pour nourrir la foule ?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "Ils étaient avec cinq pains."
   },
@@ -1403,7 +2291,12 @@
     "month": 6,
     "day": 24,
     "question": "Quel prophète annonça la venue du Christ ?",
-    "options": ["Jérémie", "Daniel", "Isaïe", "Amos"],
+    "options": [
+      "Jérémie",
+      "Daniel",
+      "Isaïe",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Connu comme 'le prophète du salut'."
   },
@@ -1411,7 +2304,12 @@
     "month": 6,
     "day": 25,
     "question": "Quel roi essaya de tuer l'enfant Jésus ?",
-    "options": ["Hérode", "Pilate", "Salomon", "David"],
+    "options": [
+      "Hérode",
+      "Pilate",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "Il ordonna le meurtre de tous les enfants mâles de Bethléem."
   },
@@ -1419,7 +2317,12 @@
     "month": 6,
     "day": 26,
     "question": "Quelle était la profession de saint Luc ?",
-    "options": ["Pêcheur", "Médecin", "Enseignant", "Charpentier"],
+    "options": [
+      "Pêcheur",
+      "Médecin",
+      "Enseignant",
+      "Charpentier"
+    ],
     "answerIndex": 1,
     "hint": "L'un des quatre Évangiles et auteur du livre des Actes."
   },
@@ -1427,7 +2330,12 @@
     "month": 6,
     "day": 27,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -1435,7 +2343,12 @@
     "month": 6,
     "day": 28,
     "question": "Combien y a-t-il de grands prophètes dans l'Ancien Testament ?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaïe, Jérémie, Ézéchiel, Daniel."
   },
@@ -1443,7 +2356,12 @@
     "month": 6,
     "day": 29,
     "question": "Qui tenta de marcher sur l'eau avec Jésus ?",
-    "options": ["Jean", "Pierre", "Jacques", "Thomas"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Jacques",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jésus lui dit : 'Homme de peu de foi'."
   },
@@ -1451,7 +2369,12 @@
     "month": 6,
     "day": 30,
     "question": "Quel livre du Nouveau Testament ne mentionne pas explicitement le nom de Dieu ?",
-    "options": ["L'Épître de Jude", "L'Épître de Jacques", "L'Apocalypse", "L'Épître aux Philippiens"],
+    "options": [
+      "L'Épître de Jude",
+      "L'Épître de Jacques",
+      "L'Apocalypse",
+      "L'Épître aux Philippiens"
+    ],
     "answerIndex": 0,
     "hint": "Il parle de l'Église et des croyants."
   },
@@ -1459,7 +2382,12 @@
     "month": 7,
     "day": 1,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Tout est accompli", "Père, pardonne-leur", "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "J'ai soif"],
+    "options": [
+      "Tout est accompli",
+      "Père, pardonne-leur",
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "J'ai soif"
+    ],
     "answerIndex": 0,
     "hint": "Les dernières paroles qu'il prononça avant de rendre l'esprit."
   },
@@ -1467,7 +2395,12 @@
     "month": 7,
     "day": 2,
     "question": "Quel jour de la création Dieu créa-t-il le soleil, la lune et les étoiles ?",
-    "options": ["Le premier", "Le troisième", "Le quatrième", "Le sixième"],
+    "options": [
+      "Le premier",
+      "Le troisième",
+      "Le quatrième",
+      "Le sixième"
+    ],
     "answerIndex": 2,
     "hint": "Les luminaires dans le ciel."
   },
@@ -1475,7 +2408,12 @@
     "month": 7,
     "day": 3,
     "question": "Quel roi ordonna la décapitation de Jean-Baptiste à cause d'une danse ?",
-    "options": ["Hérode", "Nabuchodonosor", "Achab", "Salomon"],
+    "options": [
+      "Hérode",
+      "Nabuchodonosor",
+      "Achab",
+      "Salomon"
+    ],
     "answerIndex": 0,
     "hint": "Roi de Galilée, qui fit décapiter Jean-Baptiste."
   },
@@ -1483,7 +2421,12 @@
     "month": 7,
     "day": 4,
     "question": "Quel type d'arbre Zachée grimpa-t-il pour voir Jésus ?",
-    "options": ["Un olivier", "Un sycomore", "Un figuier", "Un mûrier"],
+    "options": [
+      "Un olivier",
+      "Un sycomore",
+      "Un figuier",
+      "Un mûrier"
+    ],
     "answerIndex": 1,
     "hint": "Il était petit et courut devant Jésus."
   },
@@ -1491,7 +2434,12 @@
     "month": 7,
     "day": 5,
     "question": "Qui fut jeté dans la fournaise ardente ?",
-    "options": ["Daniel", "Jérémie", "Élie", "Ananias, Misaël et Azarias"],
+    "options": [
+      "Daniel",
+      "Jérémie",
+      "Élie",
+      "Ananias, Misaël et Azarias"
+    ],
     "answerIndex": 3,
     "hint": "Pas un cheveu de leur tête ne fut brûlé."
   },
@@ -1499,7 +2447,12 @@
     "month": 7,
     "day": 6,
     "question": "Combien de livres compte le Nouveau Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "Le Nouveau Testament commence par l'Évangile de Matthieu."
   },
@@ -1507,7 +2460,12 @@
     "month": 7,
     "day": 7,
     "question": "Qui envoya une colombe après le déluge ?",
-    "options": ["Abraham", "Moïse", "Noé", "Adam"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Noé",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "Il envoya un oiseau pour voir si les eaux s'étaient retirées."
   },
@@ -1515,7 +2473,12 @@
     "month": 7,
     "day": 8,
     "question": "Quel roi autorisa la construction du Temple ?",
-    "options": ["David", "Saül", "Salomon", "Hérode"],
+    "options": [
+      "David",
+      "Saül",
+      "Salomon",
+      "Hérode"
+    ],
     "answerIndex": 2,
     "hint": "Le fils de David."
   },
@@ -1523,7 +2486,12 @@
     "month": 7,
     "day": 9,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "L'araméen", "Le latin"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "L'araméen",
+      "Le latin"
+    ],
     "answerIndex": 0,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -1531,7 +2499,12 @@
     "month": 7,
     "day": 10,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -1539,7 +2512,12 @@
     "month": 7,
     "day": 11,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -1547,7 +2525,12 @@
     "month": 7,
     "day": 12,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -1555,7 +2538,12 @@
     "month": 7,
     "day": 13,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -1563,7 +2551,12 @@
     "month": 7,
     "day": 14,
     "question": "Qui fut le premier être humain créé par Dieu ?",
-    "options": ["Noé", "Adam", "Abraham", "Moïse"],
+    "options": [
+      "Noé",
+      "Adam",
+      "Abraham",
+      "Moïse"
+    ],
     "answerIndex": 1,
     "hint": "Notre premier père dans le livre de la Genèse."
   },
@@ -1571,7 +2564,12 @@
     "month": 7,
     "day": 15,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -1579,7 +2577,12 @@
     "month": 7,
     "day": 16,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -1587,7 +2590,12 @@
     "month": 7,
     "day": 17,
     "question": "Quel prophète fut avalé par un grand poisson ?",
-    "options": ["Élie", "Isaïe", "Jonas", "Daniel"],
+    "options": [
+      "Élie",
+      "Isaïe",
+      "Jonas",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "Son histoire est bien connue dans l'Ancien Testament."
   },
@@ -1595,7 +2603,12 @@
     "month": 7,
     "day": 18,
     "question": "Quelle mer Moïse a-t-il divisée ?",
-    "options": ["La mer Morte", "La mer Rouge", "La mer de Galilée", "La mer Méditerranée"],
+    "options": [
+      "La mer Morte",
+      "La mer Rouge",
+      "La mer de Galilée",
+      "La mer Méditerranée"
+    ],
     "answerIndex": 1,
     "hint": "Ce miracle s'est produit lors de l'Exode des Israélites hors d'Égypte."
   },
@@ -1603,7 +2616,12 @@
     "month": 7,
     "day": 19,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -1611,7 +2629,12 @@
     "month": 7,
     "day": 20,
     "question": "Quel était le nom de l'arbre dont Adam et Ève ont mangé dans le jardin d'Éden ?",
-    "options": ["L'arbre de vie", "Le figuier", "L'arbre de la connaissance du bien et du mal", "L'olivier"],
+    "options": [
+      "L'arbre de vie",
+      "Le figuier",
+      "L'arbre de la connaissance du bien et du mal",
+      "L'olivier"
+    ],
     "answerIndex": 2,
     "hint": "Le fruit défendu."
   },
@@ -1619,7 +2642,12 @@
     "month": 7,
     "day": 21,
     "question": "Qui construisit l'arche avant le déluge ?",
-    "options": ["Abraham", "Joseph", "Moïse", "Noé"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moïse",
+      "Noé"
+    ],
     "answerIndex": 3,
     "hint": "Il sauva sa famille et deux de chaque animal."
   },
@@ -1627,7 +2655,12 @@
     "month": 7,
     "day": 22,
     "question": "Quel prophète fut jeté dans la fosse aux lions ?",
-    "options": ["Jérémie", "Ézéchiel", "Daniel", "Jonas"],
+    "options": [
+      "Jérémie",
+      "Ézéchiel",
+      "Daniel",
+      "Jonas"
+    ],
     "answerIndex": 2,
     "hint": "Il priait trois fois par jour."
   },
@@ -1635,7 +2668,12 @@
     "month": 7,
     "day": 23,
     "question": "Quel fut le premier miracle accompli par Jésus ?",
-    "options": ["La résurrection de Lazare", "La multiplication des pains", "La transformation de l'eau en vin", "La guérison de l'aveugle"],
+    "options": [
+      "La résurrection de Lazare",
+      "La multiplication des pains",
+      "La transformation de l'eau en vin",
+      "La guérison de l'aveugle"
+    ],
     "answerIndex": 2,
     "hint": "Cela s'est passé lors des noces de Cana en Galilée."
   },
@@ -1643,7 +2681,12 @@
     "month": 7,
     "day": 24,
     "question": "Quel berger est devenu roi d'Israël ?",
-    "options": ["Saül", "Joseph", "Salomon", "David"],
+    "options": [
+      "Saül",
+      "Joseph",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "Celui qui tua Goliath."
   },
@@ -1651,7 +2694,12 @@
     "month": 7,
     "day": 25,
     "question": "Combien de livres compte l'Ancien Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "La Bible comprend 46 livres dans l'Ancien Testament et 27 dans le Nouveau Testament."
   },
@@ -1659,7 +2707,12 @@
     "month": 7,
     "day": 26,
     "question": "Qui a vendu son droit d'aînesse pour un plat de lentilles ?",
-    "options": ["Jacob", "Joseph", "Ésaü", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Ésaü",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Le frère jumeau de Jacob."
   },
@@ -1667,7 +2720,12 @@
     "month": 7,
     "day": 27,
     "question": "Quel prophète monta au ciel dans un char de feu ?",
-    "options": ["Élisée", "Élie", "Amos", "Jérémie"],
+    "options": [
+      "Élisée",
+      "Élie",
+      "Amos",
+      "Jérémie"
+    ],
     "answerIndex": 1,
     "hint": "Son disciple était Élisée."
   },
@@ -1675,7 +2733,12 @@
     "month": 7,
     "day": 28,
     "question": "Quel était le nom de la femme stérile qui donna naissance au prophète Samuel ?",
-    "options": ["Sara", "Rebecca", "Anne", "Marie"],
+    "options": [
+      "Sara",
+      "Rebecca",
+      "Anne",
+      "Marie"
+    ],
     "answerIndex": 2,
     "hint": "Elle pria dans le temple et consacra son fils à Dieu."
   },
@@ -1683,7 +2746,12 @@
     "month": 7,
     "day": 29,
     "question": "Quelle fut la première parole de Dieu dans la Bible ?",
-    "options": ["Que la lumière soit", "Qu'Adam soit", "Qu'il y ait un firmament", "Que les eaux se rassemblent"],
+    "options": [
+      "Que la lumière soit",
+      "Qu'Adam soit",
+      "Qu'il y ait un firmament",
+      "Que les eaux se rassemblent"
+    ],
     "answerIndex": 0,
     "hint": "Le premier jour de la création."
   },
@@ -1691,7 +2759,12 @@
     "month": 7,
     "day": 30,
     "question": "Quel est le nom de la montagne où Moïse reçut les Dix Commandements ?",
-    "options": ["Mont des Oliviers", "Mont Sinaï", "Mont Carmel", "Mont Thabor"],
+    "options": [
+      "Mont des Oliviers",
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "La montagne des commandements."
   },
@@ -1699,7 +2772,12 @@
     "month": 7,
     "day": 31,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "Père, pardonne-leur", "Tout est accompli", "J'ai soif"],
+    "options": [
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "Père, pardonne-leur",
+      "Tout est accompli",
+      "J'ai soif"
+    ],
     "answerIndex": 2,
     "hint": "Avant de rendre l'esprit."
   },
@@ -1707,7 +2785,12 @@
     "month": 8,
     "day": 1,
     "question": "Quel disciple douta de la résurrection du Christ jusqu'à ce qu'il vît les plaies ?",
-    "options": ["Pierre", "Thomas", "Matthieu", "Judas"],
+    "options": [
+      "Pierre",
+      "Thomas",
+      "Matthieu",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Connu sous le nom de 'Thomas l'incrédule'."
   },
@@ -1715,7 +2798,12 @@
     "month": 8,
     "day": 2,
     "question": "Quel jour de la création Dieu créa-t-il l'humanité ?",
-    "options": ["Le quatrième", "Le cinquième", "Le sixième", "Le septième"],
+    "options": [
+      "Le quatrième",
+      "Le cinquième",
+      "Le sixième",
+      "Le septième"
+    ],
     "answerIndex": 2,
     "hint": "Avant le jour du repos."
   },
@@ -1723,7 +2811,12 @@
     "month": 8,
     "day": 3,
     "question": "Quel dirigeant ordonna le massacre des enfants de Bethléem ?",
-    "options": ["Hérode", "Ponce Pilate", "Caïphe", "César"],
+    "options": [
+      "Hérode",
+      "Ponce Pilate",
+      "Caïphe",
+      "César"
+    ],
     "answerIndex": 0,
     "hint": "Il craignait que le Christ ne le remplace comme roi."
   },
@@ -1731,7 +2824,12 @@
     "month": 8,
     "day": 4,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -1739,7 +2837,12 @@
     "month": 8,
     "day": 5,
     "question": "Qui fut le premier martyr du christianisme ?",
-    "options": ["Pierre", "Paul", "Étienne", "Jean-Baptiste"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Étienne",
+      "Jean-Baptiste"
+    ],
     "answerIndex": 2,
     "hint": "Il fut lapidé à mort."
   },
@@ -1747,7 +2850,12 @@
     "month": 8,
     "day": 6,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["Le grec", "L'araméen", "L'hébreu", "Le latin"],
+    "options": [
+      "Le grec",
+      "L'araméen",
+      "L'hébreu",
+      "Le latin"
+    ],
     "answerIndex": 2,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -1755,7 +2863,12 @@
     "month": 8,
     "day": 7,
     "question": "Quel était le métier de l'apôtre Pierre avant de suivre le Christ ?",
-    "options": ["Charpentier", "Pêcheur", "Soldat", "Fermier"],
+    "options": [
+      "Charpentier",
+      "Pêcheur",
+      "Soldat",
+      "Fermier"
+    ],
     "answerIndex": 1,
     "hint": "Le Christ lui promit d'en faire un pêcheur d'hommes."
   },
@@ -1763,7 +2876,12 @@
     "month": 8,
     "day": 8,
     "question": "Quel est le nom de la montagne où Élie tua les faux prophètes ?",
-    "options": ["Mont Sinaï", "Mont Carmel", "Mont des Oliviers", "Mont Thabor"],
+    "options": [
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont des Oliviers",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "Il y défia les prophètes de Baal."
   },
@@ -1771,7 +2889,12 @@
     "month": 8,
     "day": 9,
     "question": "Qui fut guéri de sa lèpre en se baignant dans le Jourdain ?",
-    "options": ["Abram", "Josué", "Naaman le Syrien", "Saül de Tarse"],
+    "options": [
+      "Abram",
+      "Josué",
+      "Naaman le Syrien",
+      "Saül de Tarse"
+    ],
     "answerIndex": 2,
     "hint": "Un commandant d'une grande armée."
   },
@@ -1779,7 +2902,12 @@
     "month": 8,
     "day": 10,
     "question": "Quel est le nom du village où Jésus ressuscita Lazare d'entre les morts ?",
-    "options": ["Cana", "Béthanie", "Bethléem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Béthanie",
+      "Bethléem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "C'est le village des sœurs de Lazare, Marie et Marthe."
   },
@@ -1787,7 +2915,12 @@
     "month": 8,
     "day": 11,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -1795,7 +2928,12 @@
     "month": 8,
     "day": 12,
     "question": "Que faisait Jésus quand il calma la tempête ?",
-    "options": ["Il priait", "Il dormait", "Il mangeait", "Il parlait avec les disciples"],
+    "options": [
+      "Il priait",
+      "Il dormait",
+      "Il mangeait",
+      "Il parlait avec les disciples"
+    ],
     "answerIndex": 1,
     "hint": "Les disciples se plaignirent de ce qu'il dormait."
   },
@@ -1803,7 +2941,12 @@
     "month": 8,
     "day": 13,
     "question": "Quel prophète fut commandé par un ange de manger un rouleau ?",
-    "options": ["Ézéchiel", "Isaïe", "Jérémie", "Osée"],
+    "options": [
+      "Ézéchiel",
+      "Isaïe",
+      "Jérémie",
+      "Osée"
+    ],
     "answerIndex": 0,
     "hint": "Le prophète de l'Ancien Testament qui eut la vision des roues."
   },
@@ -1811,7 +2954,12 @@
     "month": 8,
     "day": 14,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -1819,7 +2967,12 @@
     "month": 8,
     "day": 15,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -1827,7 +2980,12 @@
     "month": 8,
     "day": 16,
     "question": "Qui Dieu créa-t-il à partir de la côte d'Adam ?",
-    "options": ["Abel", "Ève", "Caïn", "Seth"],
+    "options": [
+      "Abel",
+      "Ève",
+      "Caïn",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "La première femme."
   },
@@ -1835,7 +2993,12 @@
     "month": 8,
     "day": 17,
     "question": "Que portait Jésus lors de sa crucifixion ?",
-    "options": ["La couronne d'épines", "Un bouclier", "Un sceptre", "La croix"],
+    "options": [
+      "La couronne d'épines",
+      "Un bouclier",
+      "Un sceptre",
+      "La croix"
+    ],
     "answerIndex": 3,
     "hint": "Il porta notre souffrance sur son dos."
   },
@@ -1843,7 +3006,12 @@
     "month": 8,
     "day": 18,
     "question": "Quelle est la langue originale dans laquelle le Nouveau Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "Le latin", "L'araméen"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "Le latin",
+      "L'araméen"
+    ],
     "answerIndex": 1,
     "hint": "La langue commune de l'Empire romain à cette époque."
   },
@@ -1851,7 +3019,12 @@
     "month": 8,
     "day": 19,
     "question": "Qui était décrit comme ayant une sagesse extrême dans la Bible ?",
-    "options": ["Abraham", "Moïse", "Salomon", "David"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Fils de David, et roi d'Israël."
   },
@@ -1859,7 +3032,12 @@
     "month": 8,
     "day": 20,
     "question": "Que firent le soleil et la lune quand Josué fils de Nun pria ?",
-    "options": ["Ils s'obscurcirent", "Ils s'arrêtèrent", "Leur couleur changea", "Leur lumière augmenta"],
+    "options": [
+      "Ils s'obscurcirent",
+      "Ils s'arrêtèrent",
+      "Leur couleur changea",
+      "Leur lumière augmenta"
+    ],
     "answerIndex": 1,
     "hint": "Pour prolonger le temps de la bataille."
   },
@@ -1867,7 +3045,12 @@
     "month": 8,
     "day": 21,
     "question": "Quel est le premier verset de la Bible ?",
-    "options": ["Au commencement, Dieu créa les cieux et la terre", "Que la lumière soit", "Au commencement était la Parole", "Dieu dit : tu n'es pas seul"],
+    "options": [
+      "Au commencement, Dieu créa les cieux et la terre",
+      "Que la lumière soit",
+      "Au commencement était la Parole",
+      "Dieu dit : tu n'es pas seul"
+    ],
     "answerIndex": 0,
     "hint": "Le verset d'ouverture du livre de la Genèse."
   },
@@ -1875,7 +3058,12 @@
     "month": 8,
     "day": 22,
     "question": "Qui a dit : 'Car j'ai goûté l'amour de Dieu' ?",
-    "options": ["Pierre", "Paul", "Jean", "Timothée"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Jean",
+      "Timothée"
+    ],
     "answerIndex": 1,
     "hint": "Il s'appelait Saül avant de devenir Paul."
   },
@@ -1883,7 +3071,12 @@
     "month": 8,
     "day": 23,
     "question": "Combien de poissons Jésus utilisa-t-il pour nourrir la foule ?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "Ils étaient avec cinq pains."
   },
@@ -1891,7 +3084,12 @@
     "month": 8,
     "day": 24,
     "question": "Quel prophète annonça la venue du Christ ?",
-    "options": ["Jérémie", "Daniel", "Isaïe", "Amos"],
+    "options": [
+      "Jérémie",
+      "Daniel",
+      "Isaïe",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Connu comme 'le prophète du salut'."
   },
@@ -1899,7 +3097,12 @@
     "month": 8,
     "day": 25,
     "question": "Quel roi essaya de tuer l'enfant Jésus ?",
-    "options": ["Hérode", "Pilate", "Salomon", "David"],
+    "options": [
+      "Hérode",
+      "Pilate",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "Il ordonna le meurtre de tous les enfants mâles de Bethléem."
   },
@@ -1907,7 +3110,12 @@
     "month": 8,
     "day": 26,
     "question": "Quelle était la profession de saint Luc ?",
-    "options": ["Pêcheur", "Médecin", "Enseignant", "Charpentier"],
+    "options": [
+      "Pêcheur",
+      "Médecin",
+      "Enseignant",
+      "Charpentier"
+    ],
     "answerIndex": 1,
     "hint": "L'un des quatre Évangiles et auteur du livre des Actes."
   },
@@ -1915,7 +3123,12 @@
     "month": 8,
     "day": 27,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -1923,7 +3136,12 @@
     "month": 8,
     "day": 28,
     "question": "Combien y a-t-il de grands prophètes dans l'Ancien Testament ?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaïe, Jérémie, Ézéchiel, Daniel."
   },
@@ -1931,7 +3149,12 @@
     "month": 8,
     "day": 29,
     "question": "Qui tenta de marcher sur l'eau avec Jésus ?",
-    "options": ["Jean", "Pierre", "Jacques", "Thomas"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Jacques",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jésus lui dit : 'Homme de peu de foi'."
   },
@@ -1939,7 +3162,12 @@
     "month": 8,
     "day": 30,
     "question": "Quel livre du Nouveau Testament ne mentionne pas explicitement le nom de Dieu ?",
-    "options": ["L'Épître de Jude", "L'Épître de Jacques", "L'Apocalypse", "L'Épître aux Philippiens"],
+    "options": [
+      "L'Épître de Jude",
+      "L'Épître de Jacques",
+      "L'Apocalypse",
+      "L'Épître aux Philippiens"
+    ],
     "answerIndex": 0,
     "hint": "Il parle de l'Église et des croyants."
   },
@@ -1947,7 +3175,12 @@
     "month": 8,
     "day": 31,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Tout est accompli", "Père, pardonne-leur", "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "J'ai soif"],
+    "options": [
+      "Tout est accompli",
+      "Père, pardonne-leur",
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "J'ai soif"
+    ],
     "answerIndex": 0,
     "hint": "Les dernières paroles qu'il prononça avant de rendre l'esprit."
   },
@@ -1955,7 +3188,12 @@
     "month": 9,
     "day": 1,
     "question": "Quel jour de la création Dieu créa-t-il le soleil, la lune et les étoiles ?",
-    "options": ["Le premier", "Le troisième", "Le quatrième", "Le sixième"],
+    "options": [
+      "Le premier",
+      "Le troisième",
+      "Le quatrième",
+      "Le sixième"
+    ],
     "answerIndex": 2,
     "hint": "Les luminaires dans le ciel."
   },
@@ -1963,7 +3201,12 @@
     "month": 9,
     "day": 2,
     "question": "Quel roi ordonna la décapitation de Jean-Baptiste à cause d'une danse ?",
-    "options": ["Hérode", "Nabuchodonosor", "Achab", "Salomon"],
+    "options": [
+      "Hérode",
+      "Nabuchodonosor",
+      "Achab",
+      "Salomon"
+    ],
     "answerIndex": 0,
     "hint": "Roi de Galilée, qui fit décapiter Jean-Baptiste."
   },
@@ -1971,7 +3214,12 @@
     "month": 9,
     "day": 3,
     "question": "Quel type d'arbre Zachée grimpa-t-il pour voir Jésus ?",
-    "options": ["Un olivier", "Un sycomore", "Un figuier", "Un mûrier"],
+    "options": [
+      "Un olivier",
+      "Un sycomore",
+      "Un figuier",
+      "Un mûrier"
+    ],
     "answerIndex": 1,
     "hint": "Il était petit et courut devant Jésus."
   },
@@ -1979,7 +3227,12 @@
     "month": 9,
     "day": 4,
     "question": "Qui fut jeté dans la fournaise ardente ?",
-    "options": ["Daniel", "Jérémie", "Élie", "Ananias, Misaël et Azarias"],
+    "options": [
+      "Daniel",
+      "Jérémie",
+      "Élie",
+      "Ananias, Misaël et Azarias"
+    ],
     "answerIndex": 3,
     "hint": "Pas un cheveu de leur tête ne fut brûlé."
   },
@@ -1987,7 +3240,12 @@
     "month": 9,
     "day": 5,
     "question": "Combien de livres compte le Nouveau Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "Le Nouveau Testament commence par l'Évangile de Matthieu."
   },
@@ -1995,7 +3253,12 @@
     "month": 9,
     "day": 6,
     "question": "Qui envoya une colombe après le déluge ?",
-    "options": ["Abraham", "Moïse", "Noé", "Adam"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Noé",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "Il envoya un oiseau pour voir si les eaux s'étaient retirées."
   },
@@ -2003,7 +3266,12 @@
     "month": 9,
     "day": 7,
     "question": "Quel roi autorisa la construction du Temple ?",
-    "options": ["David", "Saül", "Salomon", "Hérode"],
+    "options": [
+      "David",
+      "Saül",
+      "Salomon",
+      "Hérode"
+    ],
     "answerIndex": 2,
     "hint": "Le fils de David."
   },
@@ -2011,7 +3279,12 @@
     "month": 9,
     "day": 8,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "L'araméen", "Le latin"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "L'araméen",
+      "Le latin"
+    ],
     "answerIndex": 0,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -2019,7 +3292,12 @@
     "month": 9,
     "day": 9,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -2027,7 +3305,12 @@
     "month": 9,
     "day": 10,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -2035,7 +3318,12 @@
     "month": 9,
     "day": 11,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -2043,7 +3331,12 @@
     "month": 9,
     "day": 12,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -2051,7 +3344,12 @@
     "month": 9,
     "day": 13,
     "question": "Qui fut le premier être humain créé par Dieu ?",
-    "options": ["Noé", "Adam", "Abraham", "Moïse"],
+    "options": [
+      "Noé",
+      "Adam",
+      "Abraham",
+      "Moïse"
+    ],
     "answerIndex": 1,
     "hint": "Notre premier père dans le livre de la Genèse."
   },
@@ -2059,7 +3357,12 @@
     "month": 9,
     "day": 14,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -2067,7 +3370,12 @@
     "month": 9,
     "day": 15,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -2075,7 +3383,12 @@
     "month": 9,
     "day": 16,
     "question": "Quel prophète fut avalé par un grand poisson ?",
-    "options": ["Élie", "Isaïe", "Jonas", "Daniel"],
+    "options": [
+      "Élie",
+      "Isaïe",
+      "Jonas",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "Son histoire est bien connue dans l'Ancien Testament."
   },
@@ -2083,7 +3396,12 @@
     "month": 9,
     "day": 17,
     "question": "Quelle mer Moïse a-t-il divisée ?",
-    "options": ["La mer Morte", "La mer Rouge", "La mer de Galilée", "La mer Méditerranée"],
+    "options": [
+      "La mer Morte",
+      "La mer Rouge",
+      "La mer de Galilée",
+      "La mer Méditerranée"
+    ],
     "answerIndex": 1,
     "hint": "Ce miracle s'est produit lors de l'Exode des Israélites hors d'Égypte."
   },
@@ -2091,7 +3409,12 @@
     "month": 9,
     "day": 18,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -2099,7 +3422,12 @@
     "month": 9,
     "day": 19,
     "question": "Quel était le nom de l'arbre dont Adam et Ève ont mangé dans le jardin d'Éden ?",
-    "options": ["L'arbre de vie", "Le figuier", "L'arbre de la connaissance du bien et du mal", "L'olivier"],
+    "options": [
+      "L'arbre de vie",
+      "Le figuier",
+      "L'arbre de la connaissance du bien et du mal",
+      "L'olivier"
+    ],
     "answerIndex": 2,
     "hint": "Le fruit défendu."
   },
@@ -2107,7 +3435,12 @@
     "month": 9,
     "day": 20,
     "question": "Qui construisit l'arche avant le déluge ?",
-    "options": ["Abraham", "Joseph", "Moïse", "Noé"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moïse",
+      "Noé"
+    ],
     "answerIndex": 3,
     "hint": "Il sauva sa famille et deux de chaque animal."
   },
@@ -2115,7 +3448,12 @@
     "month": 9,
     "day": 21,
     "question": "Quel prophète fut jeté dans la fosse aux lions ?",
-    "options": ["Jérémie", "Ézéchiel", "Daniel", "Jonas"],
+    "options": [
+      "Jérémie",
+      "Ézéchiel",
+      "Daniel",
+      "Jonas"
+    ],
     "answerIndex": 2,
     "hint": "Il priait trois fois par jour."
   },
@@ -2123,7 +3461,12 @@
     "month": 9,
     "day": 22,
     "question": "Quel fut le premier miracle accompli par Jésus ?",
-    "options": ["La résurrection de Lazare", "La multiplication des pains", "La transformation de l'eau en vin", "La guérison de l'aveugle"],
+    "options": [
+      "La résurrection de Lazare",
+      "La multiplication des pains",
+      "La transformation de l'eau en vin",
+      "La guérison de l'aveugle"
+    ],
     "answerIndex": 2,
     "hint": "Cela s'est passé lors des noces de Cana en Galilée."
   },
@@ -2131,7 +3474,12 @@
     "month": 9,
     "day": 23,
     "question": "Quel berger est devenu roi d'Israël ?",
-    "options": ["Saül", "Joseph", "Salomon", "David"],
+    "options": [
+      "Saül",
+      "Joseph",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "Celui qui tua Goliath."
   },
@@ -2139,7 +3487,12 @@
     "month": 9,
     "day": 24,
     "question": "Combien de livres compte l'Ancien Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "La Bible comprend 46 livres dans l'Ancien Testament et 27 dans le Nouveau Testament."
   },
@@ -2147,7 +3500,12 @@
     "month": 9,
     "day": 25,
     "question": "Qui a vendu son droit d'aînesse pour un plat de lentilles ?",
-    "options": ["Jacob", "Joseph", "Ésaü", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Ésaü",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Le frère jumeau de Jacob."
   },
@@ -2155,7 +3513,12 @@
     "month": 9,
     "day": 26,
     "question": "Quel prophète monta au ciel dans un char de feu ?",
-    "options": ["Élisée", "Élie", "Amos", "Jérémie"],
+    "options": [
+      "Élisée",
+      "Élie",
+      "Amos",
+      "Jérémie"
+    ],
     "answerIndex": 1,
     "hint": "Son disciple était Élisée."
   },
@@ -2163,7 +3526,12 @@
     "month": 9,
     "day": 27,
     "question": "Quel était le nom de la femme stérile qui donna naissance au prophète Samuel ?",
-    "options": ["Sara", "Rebecca", "Anne", "Marie"],
+    "options": [
+      "Sara",
+      "Rebecca",
+      "Anne",
+      "Marie"
+    ],
     "answerIndex": 2,
     "hint": "Elle pria dans le temple et consacra son fils à Dieu."
   },
@@ -2171,7 +3539,12 @@
     "month": 9,
     "day": 28,
     "question": "Quelle fut la première parole de Dieu dans la Bible ?",
-    "options": ["Que la lumière soit", "Qu'Adam soit", "Qu'il y ait un firmament", "Que les eaux se rassemblent"],
+    "options": [
+      "Que la lumière soit",
+      "Qu'Adam soit",
+      "Qu'il y ait un firmament",
+      "Que les eaux se rassemblent"
+    ],
     "answerIndex": 0,
     "hint": "Le premier jour de la création."
   },
@@ -2179,7 +3552,12 @@
     "month": 9,
     "day": 29,
     "question": "Quel est le nom de la montagne où Moïse reçut les Dix Commandements ?",
-    "options": ["Mont des Oliviers", "Mont Sinaï", "Mont Carmel", "Mont Thabor"],
+    "options": [
+      "Mont des Oliviers",
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "La montagne des commandements."
   },
@@ -2187,7 +3565,12 @@
     "month": 9,
     "day": 30,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "Père, pardonne-leur", "Tout est accompli", "J'ai soif"],
+    "options": [
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "Père, pardonne-leur",
+      "Tout est accompli",
+      "J'ai soif"
+    ],
     "answerIndex": 2,
     "hint": "Avant de rendre l'esprit."
   },
@@ -2195,7 +3578,12 @@
     "month": 10,
     "day": 1,
     "question": "Quel disciple douta de la résurrection du Christ jusqu'à ce qu'il vît les plaies ?",
-    "options": ["Pierre", "Thomas", "Matthieu", "Judas"],
+    "options": [
+      "Pierre",
+      "Thomas",
+      "Matthieu",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Connu sous le nom de 'Thomas l'incrédule'."
   },
@@ -2203,7 +3591,12 @@
     "month": 10,
     "day": 2,
     "question": "Quel jour de la création Dieu créa-t-il l'humanité ?",
-    "options": ["Le quatrième", "Le cinquième", "Le sixième", "Le septième"],
+    "options": [
+      "Le quatrième",
+      "Le cinquième",
+      "Le sixième",
+      "Le septième"
+    ],
     "answerIndex": 2,
     "hint": "Avant le jour du repos."
   },
@@ -2211,7 +3604,12 @@
     "month": 10,
     "day": 3,
     "question": "Quel dirigeant ordonna le massacre des enfants de Bethléem ?",
-    "options": ["Hérode", "Ponce Pilate", "Caïphe", "César"],
+    "options": [
+      "Hérode",
+      "Ponce Pilate",
+      "Caïphe",
+      "César"
+    ],
     "answerIndex": 0,
     "hint": "Il craignait que le Christ ne le remplace comme roi."
   },
@@ -2219,7 +3617,12 @@
     "month": 10,
     "day": 4,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -2227,7 +3630,12 @@
     "month": 10,
     "day": 5,
     "question": "Qui fut le premier martyr du christianisme ?",
-    "options": ["Pierre", "Paul", "Étienne", "Jean-Baptiste"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Étienne",
+      "Jean-Baptiste"
+    ],
     "answerIndex": 2,
     "hint": "Il fut lapidé à mort."
   },
@@ -2235,7 +3643,12 @@
     "month": 10,
     "day": 6,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["Le grec", "L'araméen", "L'hébreu", "Le latin"],
+    "options": [
+      "Le grec",
+      "L'araméen",
+      "L'hébreu",
+      "Le latin"
+    ],
     "answerIndex": 2,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -2243,7 +3656,12 @@
     "month": 10,
     "day": 7,
     "question": "Quel était le métier de l'apôtre Pierre avant de suivre le Christ ?",
-    "options": ["Charpentier", "Pêcheur", "Soldat", "Fermier"],
+    "options": [
+      "Charpentier",
+      "Pêcheur",
+      "Soldat",
+      "Fermier"
+    ],
     "answerIndex": 1,
     "hint": "Le Christ lui promit d'en faire un pêcheur d'hommes."
   },
@@ -2251,7 +3669,12 @@
     "month": 10,
     "day": 8,
     "question": "Quel est le nom de la montagne où Élie tua les faux prophètes ?",
-    "options": ["Mont Sinaï", "Mont Carmel", "Mont des Oliviers", "Mont Thabor"],
+    "options": [
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont des Oliviers",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "Il y défia les prophètes de Baal."
   },
@@ -2259,7 +3682,12 @@
     "month": 10,
     "day": 9,
     "question": "Qui fut guéri de sa lèpre en se baignant dans le Jourdain ?",
-    "options": ["Abram", "Josué", "Naaman le Syrien", "Saül de Tarse"],
+    "options": [
+      "Abram",
+      "Josué",
+      "Naaman le Syrien",
+      "Saül de Tarse"
+    ],
     "answerIndex": 2,
     "hint": "Un commandant d'une grande armée."
   },
@@ -2267,7 +3695,12 @@
     "month": 10,
     "day": 10,
     "question": "Quel est le nom du village où Jésus ressuscita Lazare d'entre les morts ?",
-    "options": ["Cana", "Béthanie", "Bethléem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Béthanie",
+      "Bethléem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "C'est le village des sœurs de Lazare, Marie et Marthe."
   },
@@ -2275,7 +3708,12 @@
     "month": 10,
     "day": 11,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -2283,7 +3721,12 @@
     "month": 10,
     "day": 12,
     "question": "Que faisait Jésus quand il calma la tempête ?",
-    "options": ["Il priait", "Il dormait", "Il mangeait", "Il parlait avec les disciples"],
+    "options": [
+      "Il priait",
+      "Il dormait",
+      "Il mangeait",
+      "Il parlait avec les disciples"
+    ],
     "answerIndex": 1,
     "hint": "Les disciples se plaignirent de ce qu'il dormait."
   },
@@ -2291,7 +3734,12 @@
     "month": 10,
     "day": 13,
     "question": "Quel prophète fut commandé par un ange de manger un rouleau ?",
-    "options": ["Ézéchiel", "Isaïe", "Jérémie", "Osée"],
+    "options": [
+      "Ézéchiel",
+      "Isaïe",
+      "Jérémie",
+      "Osée"
+    ],
     "answerIndex": 0,
     "hint": "Le prophète de l'Ancien Testament qui eut la vision des roues."
   },
@@ -2299,7 +3747,12 @@
     "month": 10,
     "day": 14,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -2307,7 +3760,12 @@
     "month": 10,
     "day": 15,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -2315,7 +3773,12 @@
     "month": 10,
     "day": 16,
     "question": "Qui Dieu créa-t-il à partir de la côte d'Adam ?",
-    "options": ["Abel", "Ève", "Caïn", "Seth"],
+    "options": [
+      "Abel",
+      "Ève",
+      "Caïn",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "La première femme."
   },
@@ -2323,7 +3786,12 @@
     "month": 10,
     "day": 17,
     "question": "Que portait Jésus lors de sa crucifixion ?",
-    "options": ["La couronne d'épines", "Un bouclier", "Un sceptre", "La croix"],
+    "options": [
+      "La couronne d'épines",
+      "Un bouclier",
+      "Un sceptre",
+      "La croix"
+    ],
     "answerIndex": 3,
     "hint": "Il porta notre souffrance sur son dos."
   },
@@ -2331,7 +3799,12 @@
     "month": 10,
     "day": 18,
     "question": "Quelle est la langue originale dans laquelle le Nouveau Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "Le latin", "L'araméen"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "Le latin",
+      "L'araméen"
+    ],
     "answerIndex": 1,
     "hint": "La langue commune de l'Empire romain à cette époque."
   },
@@ -2339,7 +3812,12 @@
     "month": 10,
     "day": 19,
     "question": "Qui était décrit comme ayant une sagesse extrême dans la Bible ?",
-    "options": ["Abraham", "Moïse", "Salomon", "David"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Fils de David, et roi d'Israël."
   },
@@ -2347,7 +3825,12 @@
     "month": 10,
     "day": 20,
     "question": "Que firent le soleil et la lune quand Josué fils de Nun pria ?",
-    "options": ["Ils s'obscurcirent", "Ils s'arrêtèrent", "Leur couleur changea", "Leur lumière augmenta"],
+    "options": [
+      "Ils s'obscurcirent",
+      "Ils s'arrêtèrent",
+      "Leur couleur changea",
+      "Leur lumière augmenta"
+    ],
     "answerIndex": 1,
     "hint": "Pour prolonger le temps de la bataille."
   },
@@ -2355,7 +3838,12 @@
     "month": 10,
     "day": 21,
     "question": "Quel est le premier verset de la Bible ?",
-    "options": ["Au commencement, Dieu créa les cieux et la terre", "Que la lumière soit", "Au commencement était la Parole", "Dieu dit : tu n'es pas seul"],
+    "options": [
+      "Au commencement, Dieu créa les cieux et la terre",
+      "Que la lumière soit",
+      "Au commencement était la Parole",
+      "Dieu dit : tu n'es pas seul"
+    ],
     "answerIndex": 0,
     "hint": "Le verset d'ouverture du livre de la Genèse."
   },
@@ -2363,7 +3851,12 @@
     "month": 10,
     "day": 22,
     "question": "Qui a dit : 'Car j'ai goûté l'amour de Dieu' ?",
-    "options": ["Pierre", "Paul", "Jean", "Timothée"],
+    "options": [
+      "Pierre",
+      "Paul",
+      "Jean",
+      "Timothée"
+    ],
     "answerIndex": 1,
     "hint": "Il s'appelait Saül avant de devenir Paul."
   },
@@ -2371,7 +3864,12 @@
     "month": 10,
     "day": 23,
     "question": "Combien de poissons Jésus utilisa-t-il pour nourrir la foule ?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "Ils étaient avec cinq pains."
   },
@@ -2379,7 +3877,12 @@
     "month": 10,
     "day": 24,
     "question": "Quel prophète annonça la venue du Christ ?",
-    "options": ["Jérémie", "Daniel", "Isaïe", "Amos"],
+    "options": [
+      "Jérémie",
+      "Daniel",
+      "Isaïe",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Connu comme 'le prophète du salut'."
   },
@@ -2387,7 +3890,12 @@
     "month": 10,
     "day": 25,
     "question": "Quel roi essaya de tuer l'enfant Jésus ?",
-    "options": ["Hérode", "Pilate", "Salomon", "David"],
+    "options": [
+      "Hérode",
+      "Pilate",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "Il ordonna le meurtre de tous les enfants mâles de Bethléem."
   },
@@ -2395,7 +3903,12 @@
     "month": 10,
     "day": 26,
     "question": "Quelle était la profession de saint Luc ?",
-    "options": ["Pêcheur", "Médecin", "Enseignant", "Charpentier"],
+    "options": [
+      "Pêcheur",
+      "Médecin",
+      "Enseignant",
+      "Charpentier"
+    ],
     "answerIndex": 1,
     "hint": "L'un des quatre Évangiles et auteur du livre des Actes."
   },
@@ -2403,7 +3916,12 @@
     "month": 10,
     "day": 27,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -2411,7 +3929,12 @@
     "month": 10,
     "day": 28,
     "question": "Combien y a-t-il de grands prophètes dans l'Ancien Testament ?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaïe, Jérémie, Ézéchiel, Daniel."
   },
@@ -2419,7 +3942,12 @@
     "month": 10,
     "day": 29,
     "question": "Qui tenta de marcher sur l'eau avec Jésus ?",
-    "options": ["Jean", "Pierre", "Jacques", "Thomas"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Jacques",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jésus lui dit : 'Homme de peu de foi'."
   },
@@ -2427,7 +3955,12 @@
     "month": 10,
     "day": 30,
     "question": "Quel livre du Nouveau Testament ne mentionne pas explicitement le nom de Dieu ?",
-    "options": ["L'Épître de Jude", "L'Épître de Jacques", "L'Apocalypse", "L'Épître aux Philippiens"],
+    "options": [
+      "L'Épître de Jude",
+      "L'Épître de Jacques",
+      "L'Apocalypse",
+      "L'Épître aux Philippiens"
+    ],
     "answerIndex": 0,
     "hint": "Il parle de l'Église et des croyants."
   },
@@ -2435,7 +3968,12 @@
     "month": 10,
     "day": 31,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Tout est accompli", "Père, pardonne-leur", "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "J'ai soif"],
+    "options": [
+      "Tout est accompli",
+      "Père, pardonne-leur",
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "J'ai soif"
+    ],
     "answerIndex": 0,
     "hint": "Les dernières paroles qu'il prononça avant de rendre l'esprit."
   },
@@ -2443,7 +3981,12 @@
     "month": 11,
     "day": 1,
     "question": "Quel jour de la création Dieu créa-t-il le soleil, la lune et les étoiles ?",
-    "options": ["Le premier", "Le troisième", "Le quatrième", "Le sixième"],
+    "options": [
+      "Le premier",
+      "Le troisième",
+      "Le quatrième",
+      "Le sixième"
+    ],
     "answerIndex": 2,
     "hint": "Les luminaires dans le ciel."
   },
@@ -2451,7 +3994,12 @@
     "month": 11,
     "day": 2,
     "question": "Quel roi ordonna la décapitation de Jean-Baptiste à cause d'une danse ?",
-    "options": ["Hérode", "Nabuchodonosor", "Achab", "Salomon"],
+    "options": [
+      "Hérode",
+      "Nabuchodonosor",
+      "Achab",
+      "Salomon"
+    ],
     "answerIndex": 0,
     "hint": "Roi de Galilée, qui fit décapiter Jean-Baptiste."
   },
@@ -2459,7 +4007,12 @@
     "month": 11,
     "day": 3,
     "question": "Quel type d'arbre Zachée grimpa-t-il pour voir Jésus ?",
-    "options": ["Un olivier", "Un sycomore", "Un figuier", "Un mûrier"],
+    "options": [
+      "Un olivier",
+      "Un sycomore",
+      "Un figuier",
+      "Un mûrier"
+    ],
     "answerIndex": 1,
     "hint": "Il était petit et courut devant Jésus."
   },
@@ -2467,7 +4020,12 @@
     "month": 11,
     "day": 4,
     "question": "Qui fut jeté dans la fournaise ardente ?",
-    "options": ["Daniel", "Jérémie", "Élie", "Ananias, Misaël et Azarias"],
+    "options": [
+      "Daniel",
+      "Jérémie",
+      "Élie",
+      "Ananias, Misaël et Azarias"
+    ],
     "answerIndex": 3,
     "hint": "Pas un cheveu de leur tête ne fut brûlé."
   },
@@ -2475,7 +4033,12 @@
     "month": 11,
     "day": 5,
     "question": "Combien de livres compte le Nouveau Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "Le Nouveau Testament commence par l'Évangile de Matthieu."
   },
@@ -2483,7 +4046,12 @@
     "month": 11,
     "day": 6,
     "question": "Qui envoya une colombe après le déluge ?",
-    "options": ["Abraham", "Moïse", "Noé", "Adam"],
+    "options": [
+      "Abraham",
+      "Moïse",
+      "Noé",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "Il envoya un oiseau pour voir si les eaux s'étaient retirées."
   },
@@ -2491,7 +4059,12 @@
     "month": 11,
     "day": 7,
     "question": "Quel roi autorisa la construction du Temple ?",
-    "options": ["David", "Saül", "Salomon", "Hérode"],
+    "options": [
+      "David",
+      "Saül",
+      "Salomon",
+      "Hérode"
+    ],
     "answerIndex": 2,
     "hint": "Le fils de David."
   },
@@ -2499,7 +4072,12 @@
     "month": 11,
     "day": 8,
     "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "L'araméen", "Le latin"],
+    "options": [
+      "L'hébreu",
+      "Le grec",
+      "L'araméen",
+      "Le latin"
+    ],
     "answerIndex": 0,
     "hint": "L'ancienne langue des Juifs."
   },
@@ -2507,7 +4085,12 @@
     "month": 11,
     "day": 9,
     "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "options": [
+      "Mont des Oliviers",
+      "Golgotha",
+      "Mont Carmel",
+      "Mont Sinaï"
+    ],
     "answerIndex": 1,
     "hint": "Le lieu du crâne."
   },
@@ -2515,7 +4098,12 @@
     "month": 11,
     "day": 10,
     "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "options": [
+      "Abel",
+      "Caïn",
+      "Seth",
+      "Lémec"
+    ],
     "answerIndex": 0,
     "hint": "Il fut tué par son frère Caïn."
   },
@@ -2523,7 +4111,12 @@
     "month": 11,
     "day": 11,
     "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "options": [
+      "Le Nil",
+      "Le Jourdain",
+      "L'Euphrate",
+      "Le Tigre"
+    ],
     "answerIndex": 1,
     "hint": "Il fut baptisé par Jean-Baptiste."
   },
@@ -2531,7 +4124,12 @@
     "month": 11,
     "day": 12,
     "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
+    "options": [
+      "Les Psaumes",
+      "Les Proverbes",
+      "Le Cantique des Cantiques",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "Un livre poétique de l'Ancien Testament."
   },
@@ -2539,7 +4137,12 @@
     "month": 11,
     "day": 13,
     "question": "Qui fut le premier être humain créé par Dieu ?",
-    "options": ["Noé", "Adam", "Abraham", "Moïse"],
+    "options": [
+      "Noé",
+      "Adam",
+      "Abraham",
+      "Moïse"
+    ],
     "answerIndex": 1,
     "hint": "Notre premier père dans le livre de la Genèse."
   },
@@ -2547,7 +4150,12 @@
     "month": 11,
     "day": 14,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -2555,7 +4163,12 @@
     "month": 11,
     "day": 15,
     "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "Le même nombre de jours que Jésus jeûna."
   },
@@ -2563,7 +4176,12 @@
     "month": 11,
     "day": 16,
     "question": "Quel prophète fut avalé par un grand poisson ?",
-    "options": ["Élie", "Isaïe", "Jonas", "Daniel"],
+    "options": [
+      "Élie",
+      "Isaïe",
+      "Jonas",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "Son histoire est bien connue dans l'Ancien Testament."
   },
@@ -2571,7 +4189,12 @@
     "month": 11,
     "day": 17,
     "question": "Quelle mer Moïse a-t-il divisée ?",
-    "options": ["La mer Morte", "La mer Rouge", "La mer de Galilée", "La mer Méditerranée"],
+    "options": [
+      "La mer Morte",
+      "La mer Rouge",
+      "La mer de Galilée",
+      "La mer Méditerranée"
+    ],
     "answerIndex": 1,
     "hint": "Ce miracle s'est produit lors de l'Exode des Israélites hors d'Égypte."
   },
@@ -2579,7 +4202,12 @@
     "month": 11,
     "day": 18,
     "question": "Qui renia Jésus trois fois avant que le coq chante ?",
-    "options": ["Jean", "Pierre", "Judas", "Matthieu"],
+    "options": [
+      "Jean",
+      "Pierre",
+      "Judas",
+      "Matthieu"
+    ],
     "answerIndex": 1,
     "hint": "Le chef des disciples."
   },
@@ -2587,7 +4215,12 @@
     "month": 11,
     "day": 19,
     "question": "Quel était le nom de l'arbre dont Adam et Ève ont mangé dans le jardin d'Éden ?",
-    "options": ["L'arbre de vie", "Le figuier", "L'arbre de la connaissance du bien et du mal", "L'olivier"],
+    "options": [
+      "L'arbre de vie",
+      "Le figuier",
+      "L'arbre de la connaissance du bien et du mal",
+      "L'olivier"
+    ],
     "answerIndex": 2,
     "hint": "Le fruit défendu."
   },
@@ -2595,7 +4228,12 @@
     "month": 11,
     "day": 20,
     "question": "Qui construisit l'arche avant le déluge ?",
-    "options": ["Abraham", "Joseph", "Moïse", "Noé"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moïse",
+      "Noé"
+    ],
     "answerIndex": 3,
     "hint": "Il sauva sa famille et deux de chaque animal."
   },
@@ -2603,7 +4241,12 @@
     "month": 11,
     "day": 21,
     "question": "Quel prophète fut jeté dans la fosse aux lions ?",
-    "options": ["Jérémie", "Ézéchiel", "Daniel", "Jonas"],
+    "options": [
+      "Jérémie",
+      "Ézéchiel",
+      "Daniel",
+      "Jonas"
+    ],
     "answerIndex": 2,
     "hint": "Il priait trois fois par jour."
   },
@@ -2611,7 +4254,12 @@
     "month": 11,
     "day": 22,
     "question": "Quel fut le premier miracle accompli par Jésus ?",
-    "options": ["La résurrection de Lazare", "La multiplication des pains", "La transformation de l'eau en vin", "La guérison de l'aveugle"],
+    "options": [
+      "La résurrection de Lazare",
+      "La multiplication des pains",
+      "La transformation de l'eau en vin",
+      "La guérison de l'aveugle"
+    ],
     "answerIndex": 2,
     "hint": "Cela s'est passé lors des noces de Cana en Galilée."
   },
@@ -2619,7 +4267,12 @@
     "month": 11,
     "day": 23,
     "question": "Quel berger est devenu roi d'Israël ?",
-    "options": ["Saül", "Joseph", "Salomon", "David"],
+    "options": [
+      "Saül",
+      "Joseph",
+      "Salomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "Celui qui tua Goliath."
   },
@@ -2627,7 +4280,12 @@
     "month": 11,
     "day": 24,
     "question": "Combien de livres compte l'Ancien Testament ?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "La Bible comprend 46 livres dans l'Ancien Testament et 27 dans le Nouveau Testament."
   },
@@ -2635,7 +4293,12 @@
     "month": 11,
     "day": 25,
     "question": "Qui a vendu son droit d'aînesse pour un plat de lentilles ?",
-    "options": ["Jacob", "Joseph", "Ésaü", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Ésaü",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Le frère jumeau de Jacob."
   },
@@ -2643,7 +4306,12 @@
     "month": 11,
     "day": 26,
     "question": "Quel prophète monta au ciel dans un char de feu ?",
-    "options": ["Élisée", "Élie", "Amos", "Jérémie"],
+    "options": [
+      "Élisée",
+      "Élie",
+      "Amos",
+      "Jérémie"
+    ],
     "answerIndex": 1,
     "hint": "Son disciple était Élisée."
   },
@@ -2651,7 +4319,12 @@
     "month": 11,
     "day": 27,
     "question": "Quel était le nom de la femme stérile qui donna naissance au prophète Samuel ?",
-    "options": ["Sara", "Rebecca", "Anne", "Marie"],
+    "options": [
+      "Sara",
+      "Rebecca",
+      "Anne",
+      "Marie"
+    ],
     "answerIndex": 2,
     "hint": "Elle pria dans le temple et consacra son fils à Dieu."
   },
@@ -2659,7 +4332,12 @@
     "month": 11,
     "day": 28,
     "question": "Quelle fut la première parole de Dieu dans la Bible ?",
-    "options": ["Que la lumière soit", "Qu'Adam soit", "Qu'il y ait un firmament", "Que les eaux se rassemblent"],
+    "options": [
+      "Que la lumière soit",
+      "Qu'Adam soit",
+      "Qu'il y ait un firmament",
+      "Que les eaux se rassemblent"
+    ],
     "answerIndex": 0,
     "hint": "Le premier jour de la création."
   },
@@ -2667,7 +4345,12 @@
     "month": 11,
     "day": 29,
     "question": "Quel est le nom de la montagne où Moïse reçut les Dix Commandements ?",
-    "options": ["Mont des Oliviers", "Mont Sinaï", "Mont Carmel", "Mont Thabor"],
+    "options": [
+      "Mont des Oliviers",
+      "Mont Sinaï",
+      "Mont Carmel",
+      "Mont Thabor"
+    ],
     "answerIndex": 1,
     "hint": "La montagne des commandements."
   },
@@ -2675,264 +4358,416 @@
     "month": 11,
     "day": 30,
     "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "Père, pardonne-leur", "Tout est accompli", "J'ai soif"],
+    "options": [
+      "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+      "Père, pardonne-leur",
+      "Tout est accompli",
+      "J'ai soif"
+    ],
     "answerIndex": 2,
     "hint": "Avant de rendre l'esprit."
   },
   {
     "month": 12,
     "day": 1,
-    "question": "Quel disciple douta de la résurrection du Christ jusqu'à ce qu'il vît les plaies ?",
-    "options": ["Pierre", "Thomas", "Matthieu", "Judas"],
-    "answerIndex": 1,
-    "hint": "Connu sous le nom de 'Thomas l'incrédule'."
+    "question": "Que prophétise Ésaïe 7:14?",
+    "options": [
+      "Une vierge concevra un fils nommé Immanuel",
+      "Le temple sera détruit",
+      "David reviendra",
+      "Moïse quittera Égypte"
+    ],
+    "answerIndex": 0,
+    "hint": "Immanuel signifie Dieu avec nous."
   },
   {
     "month": 12,
     "day": 2,
-    "question": "Quel jour de la création Dieu créa-t-il l'humanité ?",
-    "options": ["Le quatrième", "Le cinquième", "Le sixième", "Le septième"],
-    "answerIndex": 2,
-    "hint": "Avant le jour du repos."
+    "question": "Où Michée annonce-t-il la naissance du dirigeant?",
+    "options": [
+      "Nazareth",
+      "Bethléem Éphrata",
+      "Jericho",
+      "Jerusalem"
+    ],
+    "answerIndex": 1,
+    "hint": "Michée 5:2."
   },
   {
     "month": 12,
     "day": 3,
-    "question": "Quel dirigeant ordonna le massacre des enfants de Bethléem ?",
-    "options": ["Hérode", "Ponce Pilate", "Caïphe", "César"],
+    "question": "Quel ange annonça la naissance à Marie?",
+    "options": [
+      "Gabriel",
+      "Michel",
+      "Raphaël",
+      "Uriel"
+    ],
     "answerIndex": 0,
-    "hint": "Il craignait que le Christ ne le remplace comme roi."
+    "hint": "Gabriel fut envoyé à Nazareth."
   },
   {
     "month": 12,
     "day": 4,
-    "question": "Quel livre de chants fut écrit par le sage Salomon ?",
-    "options": ["Les Psaumes", "Les Proverbes", "Le Cantique des Cantiques", "Job"],
-    "answerIndex": 2,
-    "hint": "Un livre poétique de l'Ancien Testament."
+    "question": "Dans quelle ville habitait Marie?",
+    "options": [
+      "Bethléem",
+      "Nazareth",
+      "Jericho",
+      "Capharnaüm"
+    ],
+    "answerIndex": 1,
+    "hint": "Luc 1:26."
   },
   {
     "month": 12,
     "day": 5,
-    "question": "Qui fut le premier martyr du christianisme ?",
-    "options": ["Pierre", "Paul", "Étienne", "Jean-Baptiste"],
-    "answerIndex": 2,
-    "hint": "Il fut lapidé à mort."
+    "question": "Quelle fut la réponse de Marie?",
+    "options": [
+      "Elle refusa",
+      "Je suis la servante du Seigneur",
+      "Elle demanda un royaume",
+      "Elle partit"
+    ],
+    "answerIndex": 1,
+    "hint": "Luc 1:38."
   },
   {
     "month": 12,
     "day": 6,
-    "question": "Quelle est la langue originale dans laquelle l'Ancien Testament a été écrit ?",
-    "options": ["Le grec", "L'araméen", "L'hébreu", "Le latin"],
-    "answerIndex": 2,
-    "hint": "L'ancienne langue des Juifs."
+    "question": "Qui était la parente dÉlisabeth qui donna naissance à Jean dans sa vieillesse?",
+    "options": [
+      "Élisabeth",
+      "Anne",
+      "Marthe",
+      "Marie Madeleine"
+    ],
+    "answerIndex": 0,
+    "hint": "Élisabeth était la parente de Marie."
   },
   {
     "month": 12,
     "day": 7,
-    "question": "Quel était le métier de l'apôtre Pierre avant de suivre le Christ ?",
-    "options": ["Charpentier", "Pêcheur", "Soldat", "Fermier"],
-    "answerIndex": 1,
-    "hint": "Le Christ lui promit d'en faire un pêcheur d'hommes."
+    "question": "Qui était le père de Jean-Baptiste?",
+    "options": [
+      "Zacharie",
+      "Joseph",
+      "Siméon",
+      "Jacques"
+    ],
+    "answerIndex": 0,
+    "hint": "Zacharie était prêtre."
   },
   {
     "month": 12,
     "day": 8,
-    "question": "Quel est le nom de la montagne où Élie tua les faux prophètes ?",
-    "options": ["Mont Sinaï", "Mont Carmel", "Mont des Oliviers", "Mont Thabor"],
-    "answerIndex": 1,
-    "hint": "Il y défia les prophètes de Baal."
+    "question": "Pourquoi Zacharie fut-il rendu muet?",
+    "options": [
+      "Il douta du message",
+      "Il dormait",
+      "Il voyageait",
+      "Il jeûnait"
+    ],
+    "answerIndex": 0,
+    "hint": "Gabriel annonça quil resterait muet jusquà naccomplissement."
   },
   {
     "month": 12,
     "day": 9,
-    "question": "Qui fut guéri de sa lèpre en se baignant dans le Jourdain ?",
-    "options": ["Abram", "Josué", "Naaman le Syrien", "Saül de Tarse"],
-    "answerIndex": 2,
-    "hint": "Un commandant d'une grande armée."
+    "question": "Comment nomme-t-on le cantique de Marie?",
+    "options": [
+      "Magnificat",
+      "Benedictus",
+      "Gloria",
+      "Te Deum"
+    ],
+    "answerIndex": 0,
+    "hint": "Il commence par Mon âme exalte le Seigneur."
   },
   {
     "month": 12,
     "day": 10,
-    "question": "Quel est le nom du village où Jésus ressuscita Lazare d'entre les morts ?",
-    "options": ["Cana", "Béthanie", "Bethléem", "Nazareth"],
-    "answerIndex": 1,
-    "hint": "C'est le village des sœurs de Lazare, Marie et Marthe."
+    "question": "Quand Jean reçut-il son nom?",
+    "options": [
+      "À la circoncision le huitième jour",
+      "À la naissance",
+      "Au baptême",
+      "À trente ans"
+    ],
+    "answerIndex": 0,
+    "hint": "Luc 1:59."
   },
   {
     "month": 12,
     "day": 11,
-    "question": "Qui fut la première personne tuée ?",
-    "options": ["Abel", "Caïn", "Seth", "Lémec"],
+    "question": "Pourquoi Auguste ordonna-t-il le recensement?",
+    "options": [
+      "Pour recenser le monde romain",
+      "Pour réunir les bergers",
+      "Pour reconstruire le temple",
+      "Pour compter les mages"
+    ],
     "answerIndex": 0,
-    "hint": "Il fut tué par son frère Caïn."
+    "hint": "Luc 2:1."
   },
   {
     "month": 12,
     "day": 12,
-    "question": "Que faisait Jésus quand il calma la tempête ?",
-    "options": ["Il priait", "Il dormait", "Il mangeait", "Il parlait avec les disciples"],
+    "question": "Pourquoi Joseph et Marie allèrent-ils à Bethléem?",
+    "options": [
+      "Pour une fête",
+      "Pour le recensement",
+      "Pour voir les bergers",
+      "Pour faire du commerce"
+    ],
     "answerIndex": 1,
-    "hint": "Les disciples se plaignirent de ce qu'il dormait."
+    "hint": "Joseph se rendit à Bethléem de Judée."
   },
   {
     "month": 12,
     "day": 13,
-    "question": "Quel prophète fut commandé par un ange de manger un rouleau ?",
-    "options": ["Ézéchiel", "Isaïe", "Jérémie", "Osée"],
+    "question": "Où Jésus fut-il placé après sa naissance?",
+    "options": [
+      "Dans une crèche",
+      "Dans un palais",
+      "Dans le temple",
+      "Dans un hôtel"
+    ],
     "answerIndex": 0,
-    "hint": "Le prophète de l'Ancien Testament qui eut la vision des roues."
+    "hint": "Luc 2:7."
   },
   {
     "month": 12,
     "day": 14,
-    "question": "Combien de jours et de nuits Moïse jeûna-t-il sur le mont Sinaï ?",
-    "options": ["20", "30", "40", "50"],
-    "answerIndex": 2,
-    "hint": "Le même nombre de jours que Jésus jeûna."
+    "question": "Qui annonça la naissance aux bergers?",
+    "options": [
+      "Un ange du Seigneur",
+      "Un centurion",
+      "Un prêtre",
+      "Hérode"
+    ],
+    "answerIndex": 0,
+    "hint": "Luc 2:9."
   },
   {
     "month": 12,
     "day": 15,
-    "question": "Quel est le nom de la montagne où Jésus fut crucifié ?",
-    "options": ["Mont des Oliviers", "Golgotha", "Mont Carmel", "Mont Sinaï"],
+    "question": "Quel signe identifia Jésus aux bergers?",
+    "options": [
+      "Un enfant au temple",
+      "Un bébé emmailloté dans une crèche",
+      "Un bébé au palais",
+      "Une étoile sur un trône"
+    ],
     "answerIndex": 1,
-    "hint": "Le lieu du crâne."
+    "hint": "Luc 2:12."
   },
   {
     "month": 12,
     "day": 16,
-    "question": "Qui Dieu créa-t-il à partir de la côte d'Adam ?",
-    "options": ["Abel", "Ève", "Caïn", "Seth"],
-    "answerIndex": 1,
-    "hint": "La première femme."
+    "question": "Qui proclama gloire à Dieu et paix sur terre?",
+    "options": [
+      "Siméon",
+      "Anne",
+      "La multitude céleste",
+      "Les mages"
+    ],
+    "answerIndex": 2,
+    "hint": "Les anges louèrent Dieu."
   },
   {
     "month": 12,
     "day": 17,
-    "question": "Que portait Jésus lors de sa crucifixion ?",
-    "options": ["La couronne d'épines", "Un bouclier", "Un sceptre", "La croix"],
-    "answerIndex": 3,
-    "hint": "Il porta notre souffrance sur son dos."
+    "question": "Que firent les bergers après avoir vu Jésus?",
+    "options": [
+      "Ils glorifièrent Dieu",
+      "Ils allèrent chez Hérode",
+      "Ils revinrent à Rome",
+      "Ils gardèrent le silence"
+    ],
+    "answerIndex": 0,
+    "hint": "Luc 2:20."
   },
   {
     "month": 12,
     "day": 18,
-    "question": "Quelle est la langue originale dans laquelle le Nouveau Testament a été écrit ?",
-    "options": ["L'hébreu", "Le grec", "Le latin", "L'araméen"],
-    "answerIndex": 1,
-    "hint": "La langue commune de l'Empire romain à cette époque."
+    "question": "Que fit Marie des événements?",
+    "options": [
+      "Elle les garda et les méditait",
+      "Elle les oublia",
+      "Elle les détruisit",
+      "Elle les ignora"
+    ],
+    "answerIndex": 0,
+    "hint": "Luc 2:19."
   },
   {
     "month": 12,
     "day": 19,
-    "question": "Qui était décrit comme ayant une sagesse extrême dans la Bible ?",
-    "options": ["Abraham", "Moïse", "Salomon", "David"],
-    "answerIndex": 2,
-    "hint": "Fils de David, et roi d'Israël."
+    "question": "Qui prit Jésus dans ses bras au temple?",
+    "options": [
+      "Siméon",
+      "Zacharie",
+      "Jean",
+      "Joseph dArimathée"
+    ],
+    "answerIndex": 0,
+    "hint": "Siméon était juste et pieux."
   },
   {
     "month": 12,
     "day": 20,
-    "question": "Que firent le soleil et la lune quand Josué fils de Nun pria ?",
-    "options": ["Ils s'obscurcirent", "Ils s'arrêtèrent", "Leur couleur changea", "Leur lumière augmenta"],
-    "answerIndex": 1,
-    "hint": "Pour prolonger le temps de la bataille."
+    "question": "Qui était la prophétesse au temple?",
+    "options": [
+      "Anne",
+      "Débora",
+      "Marthe",
+      "Esther"
+    ],
+    "answerIndex": 0,
+    "hint": "Anne était fille de Phanuel."
   },
   {
     "month": 12,
     "day": 21,
-    "question": "Quel est le premier verset de la Bible ?",
-    "options": ["Au commencement, Dieu créa les cieux et la terre", "Que la lumière soit", "Au commencement était la Parole", "Dieu dit : tu n'es pas seul"],
-    "answerIndex": 0,
-    "hint": "Le verset d'ouverture du livre de la Genèse."
+    "question": "Que disait Siméon que Jésus serait pour les nations?",
+    "options": [
+      "Un roi politique",
+      "Une lumière pour révéler les nations",
+      "Un bâtisseur du temple",
+      "Un gouverneur romain"
+    ],
+    "answerIndex": 1,
+    "hint": "Luc 2:32."
   },
   {
     "month": 12,
     "day": 22,
-    "question": "Qui a dit : 'Car j'ai goûté l'amour de Dieu' ?",
-    "options": ["Pierre", "Paul", "Jean", "Timothée"],
+    "question": "Qui suivit létoile jusquà lenfant Jésus?",
+    "options": [
+      "Les bergers",
+      "Les mages",
+      "Les prêtres",
+      "Les pharisiens"
+    ],
     "answerIndex": 1,
-    "hint": "Il s'appelait Saül avant de devenir Paul."
+    "hint": "Matthieu 2."
   },
   {
     "month": 12,
     "day": 23,
-    "question": "Combien de poissons Jésus utilisa-t-il pour nourrir la foule ?",
-    "options": ["1", "2", "3", "5"],
-    "answerIndex": 1,
-    "hint": "Ils étaient avec cinq pains."
+    "question": "Quels cadeaux les mages offrirent-ils?",
+    "options": [
+      "Or, encens et myrrhe",
+      "Argent et blé",
+      "Huile et vin",
+      "Pourpre et lin"
+    ],
+    "answerIndex": 0,
+    "hint": "Matthieu 2:11."
   },
   {
     "month": 12,
     "day": 24,
-    "question": "Quel prophète annonça la venue du Christ ?",
-    "options": ["Jérémie", "Daniel", "Isaïe", "Amos"],
-    "answerIndex": 2,
-    "hint": "Connu comme 'le prophète du salut'."
+    "question": "Qui avertit Joseph de fuir en Égypte?",
+    "options": [
+      "Un ange en rêve",
+      "Marie",
+      "Hérode",
+      "Le grand prêtre"
+    ],
+    "answerIndex": 0,
+    "hint": "Matthieu 2:13."
   },
   {
     "month": 12,
     "day": 25,
-    "question": "Quel roi essaya de tuer l'enfant Jésus ?",
-    "options": ["Hérode", "Pilate", "Salomon", "David"],
+    "question": "Qui ordonna le meurtre des enfants de Bethléem?",
+    "options": [
+      "Hérode le Grand",
+      "Auguste",
+      "Pilate",
+      "Caïphe"
+    ],
     "answerIndex": 0,
-    "hint": "Il ordonna le meurtre de tous les enfants mâles de Bethléem."
+    "hint": "Matthieu 2:16."
   },
   {
     "month": 12,
     "day": 26,
-    "question": "Quelle était la profession de saint Luc ?",
-    "options": ["Pêcheur", "Médecin", "Enseignant", "Charpentier"],
-    "answerIndex": 1,
-    "hint": "L'un des quatre Évangiles et auteur du livre des Actes."
+    "question": "Où la famille sétablit-elle après lÉgypte?",
+    "options": [
+      "Nazareth",
+      "Bethléem",
+      "Jerusalem",
+      "Capharnaüm"
+    ],
+    "answerIndex": 0,
+    "hint": "Matthieu 2:23."
   },
   {
     "month": 12,
     "day": 27,
-    "question": "Quel est le nom du fleuve dans lequel Jésus fut baptisé ?",
-    "options": ["Le Nil", "Le Jourdain", "L'Euphrate", "Le Tigre"],
+    "question": "Quel nom fut donné à lenfant le huitième jour?",
+    "options": [
+      "Jean",
+      "Jésus",
+      "Immanuel",
+      "David"
+    ],
     "answerIndex": 1,
-    "hint": "Il fut baptisé par Jean-Baptiste."
+    "hint": "Luc 2:21."
   },
   {
     "month": 12,
     "day": 28,
-    "question": "Combien y a-t-il de grands prophètes dans l'Ancien Testament ?",
-    "options": ["2", "4", "6", "8"],
-    "answerIndex": 1,
-    "hint": "Isaïe, Jérémie, Ézéchiel, Daniel."
+    "question": "Quel Évangile relate la visite des mages?",
+    "options": [
+      "Matthieu",
+      "Marc",
+      "Luc",
+      "Jean"
+    ],
+    "answerIndex": 0,
+    "hint": "Matthieu 2."
   },
   {
     "month": 12,
     "day": 29,
-    "question": "Qui tenta de marcher sur l'eau avec Jésus ?",
-    "options": ["Jean", "Pierre", "Jacques", "Thomas"],
-    "answerIndex": 1,
-    "hint": "Jésus lui dit : 'Homme de peu de foi'."
+    "question": "Quel âge avait Jésus lors de lincident au temple?",
+    "options": [
+      "Douze ans",
+      "Sept ans",
+      "Trois ans",
+      "Trente ans"
+    ],
+    "answerIndex": 0,
+    "hint": "Luc 2:42."
   },
   {
     "month": 12,
     "day": 30,
-    "question": "Quel livre du Nouveau Testament ne mentionne pas explicitement le nom de Dieu ?",
-    "options": ["L'Épître de Jude", "L'Épître de Jacques", "L'Apocalypse", "L'Épître aux Philippiens"],
+    "question": "Que faisait Jésus au temple à douze ans?",
+    "options": [
+      "Il interrogeait les docteurs",
+      "Il vendait du grain",
+      "Il rencontrait Hérode",
+      "Il dirigeait des soldats"
+    ],
     "answerIndex": 0,
-    "hint": "Il parle de l'Église et des croyants."
+    "hint": "Luc 2:46."
   },
   {
     "month": 12,
     "day": 31,
-    "question": "Quelles furent les dernières paroles de Jésus sur la croix ?",
-    "options": ["Tout est accompli", "Père, pardonne-leur", "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?", "J'ai soif"],
+    "question": "Comment Luc résume-t-il la croissance de Jésus?",
+    "options": [
+      "En sagesse et en grâce",
+      "Comme citoyen romain",
+      "Comme chef militaire",
+      "Comme bâtisseur du temple"
+    ],
     "answerIndex": 0,
-    "hint": "Les dernières paroles qu'il prononça avant de rendre l'esprit."
-  },
-  {
-    "month": 2,
-    "day": 29,
-    "question": "Quel roi essaya de tuer l'enfant Jésus ?",
-    "options": ["Hérode", "Pilate", "Salomon", "David"],
-    "answerIndex": 0,
-    "hint": "Il ordonna le meurtre de tous les enfants mâles de Bethléem."
+    "hint": "Luc 2:52."
   }
 ]

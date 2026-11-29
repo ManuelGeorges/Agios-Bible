@@ -7,7 +7,7 @@ export const metadata = {
     title: 'Competitions | Agios Bible',
     description: 'Challenge your Bible knowledge with quizzes and scripture-based competitions.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/competitions',
+    url: 'https://agios-bible.com/competitions',
     siteName: 'Agios Bible',
     locale: 'en_US',
   },

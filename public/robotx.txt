@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://agios-bible.vercel.app/
+Sitemap: https://agios-bible.com/

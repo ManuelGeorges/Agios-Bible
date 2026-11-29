@@ -11,7 +11,7 @@ export const metadata = {
     title: 'Bible | Agios Bible',
     description: 'Read the Bible with a clean interface featuring easy verse copying and bookmarking.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/bible',
+    url: 'https://agios-bible.com/bible',
     siteName: 'Agios Bible',
     locale: 'en_US',
   },

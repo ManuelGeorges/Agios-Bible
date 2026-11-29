@@ -6,7 +6,7 @@ export const metadata = {
     title: 'Updates | Agios Bible',
     description: 'Stay updated with the latest Agios Bible release notes and feature announcements.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/versions',
+    url: 'https://agios-bible.com/versions',
     siteName: 'Agios Bible',
     locale: 'en_US',
   },

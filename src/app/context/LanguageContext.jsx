@@ -31,7 +31,8 @@ const FOLDER_MAP = {
     ar: "arabic",
     en: "English",
     de: "german",
-    fr: "French"
+    fr: "French",
+    es: "Spanish"
 };
 
 const BUNDLED_TRANSLATIONS = {
@@ -45,7 +46,8 @@ const BIBLE_FILE_MAP = {
     ar: "ar_svd_no_tashkeel.json",
     en: "en_web.json",
     fr: "fr_segond.json",
-    de: "de_luther.json"
+    de: "de_luther.json",
+    es: "es_rvr1960.json"
 };
 
 const SHARED_FILES = [

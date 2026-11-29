@@ -4154,13 +4154,6 @@ const handleTashkeelChoice = useCallback((enabled) => {
             styles.verseContainer
           }
           data-reading-theme={readingTheme}
-          style={{
-            lineHeight:
-              '2',
-
-            padding:
-              '15px'
-          }}
           dir={
             pageDir
           }

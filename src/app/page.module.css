@@ -931,3 +931,163 @@
   .goalsMiniList { grid-template-columns: 1fr; }
   .verseActions { grid-template-columns: 1fr; }
 }
+
+/* ============================================================
+   NATIVITY SEASONAL BANNER
+   ============================================================ */
+
+.nativitySeasonBanner {
+  position: relative;
+  overflow: hidden;
+  margin: 16px 0;
+  padding: 22px 20px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #090e1f 0%, #1a102f 40%, #2a0815 100%);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45), 0 0 25px rgba(245, 158, 11, 0.12);
+  color: #fffdf5;
+  transition: all 0.3s var(--transition-bounce);
+}
+
+.nativitySeasonBanner::before {
+  content: '';
+  position: absolute;
+  top: -40px;
+  right: -30px;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.25) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.nativitySeasonBanner::after {
+  content: '🌟';
+  position: absolute;
+  bottom: 8px;
+  left: 14px;
+  font-size: 38px;
+  opacity: 0.2;
+  pointer-events: none;
+  filter: drop-shadow(0 0 10px #fbbf24);
+}
+
+.nativityBannerContent {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nativityBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #fef08a;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  width: fit-content;
+}
+
+.nativityBannerTitle {
+  font-size: 19px;
+  font-weight: 800;
+  color: #fffdf5;
+  line-height: 1.35;
+  margin: 0;
+  background: linear-gradient(180deg, #ffffff 0%, #fef08a 60%, #fbbf24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(245, 158, 11, 0.4));
+}
+
+.nativityBannerDesc {
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.nativityActionsRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.nativityActionBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #b91c1c 0%, #dc2626 40%, #d97706 80%, #f59e0b 100%);
+  color: #ffffff;
+  border: 1px solid rgba(254, 240, 138, 0.3);
+  padding: 10px 18px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(220, 38, 38, 0.35);
+  transition: all 0.25s ease;
+}
+
+.nativityActionBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.45);
+}
+
+.nativityThemeToggleBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  color: #fef08a;
+  padding: 10px 16px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+
+.nativityThemeToggleBtn:hover {
+  background: rgba(245, 158, 11, 0.2);
+  transform: translateY(-2px);
+}
+
+.spinGlow {
+  color: #fbbf24;
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 2px #fbbf24); }
+  50% { transform: scale(1.2); filter: drop-shadow(0 0 6px #fbbf24); }
+}
+
+.christmasBadgeRow {
+  gap: 20px;
+  padding: 12px 8px 16px;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.07), rgba(124, 58, 237, 0.05));
+  border: 1px solid rgba(245, 158, 11, 0.18);
+  border-radius: 22px;
+}
+
+.christmasBadgeWrapper {
+  width: 118px;
+  flex: 0 0 118px;
+}
+
+@media (max-width: 500px) {
+  .christmasBadgeRow { gap: 12px; }
+  .christmasBadgeWrapper { width: 104px; flex-basis: 104px; }
+}

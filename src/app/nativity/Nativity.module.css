@@ -1,0 +1,665 @@
+/* ============================================================
+   NATIVITY / ADVENT 31-DAY JOURNEY — STYLES
+   ============================================================ */
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px 16px 100px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Header & Countdown */
+.heroCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  padding: 30px 24px;
+  background: linear-gradient(135deg, #090e1f 0%, #17102e 50%, #260a15 100%);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 30px rgba(245, 158, 11, 0.1);
+  color: #fffdf5;
+  text-align: center;
+}
+
+.heroCard::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.3) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245, 158, 11, 0.18);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  color: #fef08a;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.heroTitle {
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin-bottom: 8px;
+  background: linear-gradient(180deg, #ffffff 0%, #fef08a 50%, #fbbf24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 10px rgba(245, 158, 11, 0.45));
+}
+
+.heroSubtitle {
+  font-size: 14px;
+  color: #cbd5e1;
+  max-width: 550px;
+  margin: 0 auto 24px auto;
+  line-height: 1.5;
+}
+
+/* Countdown Grid */
+.countdownContainer {
+  margin-top: 10px;
+}
+
+.countdownLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fbbf24;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.countdownGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.countdownBox {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: 16px;
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  backdrop-filter: blur(10px);
+}
+
+.countdownValue {
+  font-size: 24px;
+  font-weight: 900;
+  color: #fef08a;
+  font-family: inherit;
+  line-height: 1;
+}
+
+.countdownUnit {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+/* Progress Tracker Section */
+.trackerCard {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 22px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 10px 30px var(--color-shadow-medium);
+}
+
+.trackerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.trackerTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.trackerStats {
+  font-size: 14px;
+  font-weight: 700;
+  color: #f59e0b;
+}
+
+.progressBarTrack {
+  width: 100%;
+  height: 12px;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+[data-theme='dark'] .progressBarTrack,
+[data-theme='nativity'] .progressBarTrack {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.progressBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, #dc2626 0%, #f59e0b 50%, #10b981 100%);
+  border-radius: 20px;
+  transition: width 0.6s var(--transition-bounce);
+}
+
+.trackerFooter {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+}
+
+/* 31-Day Grid */
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.daysGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 12px;
+}
+
+/* Day Tile */
+.dayTile {
+  position: relative;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.3s var(--transition-bounce);
+  user-select: none;
+}
+
+.dayTile:hover {
+  transform: translateY(-4px);
+  border-color: rgba(245, 158, 11, 0.5);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* States */
+.dayCompleted {
+  border-color: rgba(16, 185, 129, 0.5) !important;
+  background: rgba(16, 185, 129, 0.08) !important;
+}
+
+.dayToday {
+  border-color: #fbbf24 !important;
+  background: linear-gradient(145deg, rgba(245, 158, 11, 0.18), rgba(220, 38, 38, 0.12)) !important;
+  box-shadow: 0 0 25px rgba(251, 191, 36, 0.35) !important;
+  animation: todayGlow 2.5s infinite ease-in-out;
+}
+
+@keyframes todayGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(251, 191, 36, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 28px rgba(251, 191, 36, 0.65), 0 0 10px rgba(239, 68, 68, 0.4);
+  }
+}
+
+.dayLocked {
+  opacity: 0.65;
+  cursor: not-allowed;
+  filter: grayscale(0.2);
+}
+
+.dayNumber {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.dayDate {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+}
+
+.dayThemeBadge {
+  font-size: 10px;
+  font-weight: 700;
+  background: rgba(245, 158, 11, 0.12);
+  color: #f59e0b;
+  padding: 3px 8px;
+  border-radius: 12px;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dayStatusIcon {
+  margin-top: 4px;
+}
+
+/* Modal Overlay */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: fadeIn 0.25s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modalContent {
+  width: 100%;
+  max-width: 600px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--color-card-solid);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 28px;
+  padding: 26px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.6);
+  position: relative;
+  animation: slideUp 0.3s var(--transition-bounce);
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.modalCloseBtn {
+  background: rgba(0, 0, 0, 0.06);
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.modalCloseBtn:hover {
+  background: rgba(0, 0, 0, 0.12);
+  color: var(--color-text-primary);
+}
+
+[data-theme='dark'] .modalCloseBtn,
+[data-theme='nativity'] .modalCloseBtn {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.modalDayMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #f59e0b;
+}
+
+.modalTitle {
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--color-text-primary);
+  margin-top: 4px;
+  line-height: 1.35;
+}
+
+/* Key Verse Box */
+.verseBox {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.12) 0%, rgba(220, 38, 38, 0.08) 100%);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: 18px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.verseLabel {
+  font-size: 12px;
+  font-weight: 800;
+  color: #f59e0b;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.verseText {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.7;
+  color: var(--color-text-primary);
+  font-family: var(--bible-font-family);
+}
+
+/* Devotional Section */
+.devotionalBox {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sourceTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(99, 102, 241, 0.1);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  color: #818cf8;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  width: fit-content;
+}
+
+[data-theme='nativity'] .sourceTag {
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.3);
+  color: #fbbf24;
+}
+
+.sectionSubtitle {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.devotionalText {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+}
+
+/* Prayer Box */
+.prayerBox {
+  background: rgba(99, 102, 241, 0.08);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.prayerText {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-text-primary);
+  font-style: italic;
+}
+
+/* Modal Actions */
+.modalActions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.completeBtn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  font-size: 15px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  border: none;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
+  transition: all 0.25s;
+}
+
+.completeBtn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.completedSuccessBtn {
+  background: #10b981 !important;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3) !important;
+}
+
+.secondaryRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.secondaryBtn {
+  padding: 12px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+[data-theme='dark'] .secondaryBtn,
+[data-theme='nativity'] .secondaryBtn {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.secondaryBtn:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.chosenStarCard {
+  min-height: 118px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  border-radius: 26px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 213, 109, 0.55);
+  background: radial-gradient(circle at 18% 50%, rgba(255, 218, 125, 0.30), transparent 24%), linear-gradient(135deg, #10091f 0%, #1b1039 48%, #3b1a16 100%);
+  box-shadow: 0 20px 45px rgba(5, 6, 20, 0.38), inset 0 1px rgba(255,255,255,.12), 0 0 34px rgba(255, 189, 73, 0.14);
+  color: #fff;
+}
+
+.chosenStarIcon {
+  width: 72px;
+  height: 72px;
+  flex: 0 0 72px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 48px;
+  color: #fff3ad;
+  background: radial-gradient(circle, #fff7c2 0%, #ffd166 26%, #b56bff 58%, #1a102e 72%, transparent 73%);
+  filter: drop-shadow(0 0 14px rgba(255, 213, 109, 0.72));
+}
+
+.chosenStarCopy { position: relative; z-index: 1; }
+.chosenStarEyebrow { color: #f6cf72; font-size: 11px; font-weight: 900; letter-spacing: 0.12em; text-transform: uppercase; }
+.chosenStarCopy h2 { margin: 4px 0 3px; font-size: 24px; color: #fff7c2; }
+.chosenStarCopy p { margin: 0; color: #d9d0ea; font-size: 13px; }
+
+/* Challenge Badges Grid */
+.challengeBadgesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(150px, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+
+.challengeBadgeTile {
+  min-width: 0;
+  min-height: 220px;
+  padding: 16px 12px;
+  border-radius: 18px;
+  border: 1px solid rgba(245, 158, 11, 0.22);
+  background: var(--color-card-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  text-align: center;
+  box-shadow: 0 8px 20px var(--color-shadow-light);
+}
+
+.challengeBadgeComplete {
+  border-color: rgba(251, 191, 36, 0.72);
+  background: linear-gradient(145deg, rgba(251, 191, 36, 0.16), var(--color-card-bg));
+}
+
+.challengeBadgeIcon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #fff0a8, #d99a29 56%, #7048b8);
+  color: #fff;
+  font-size: 23px;
+  box-shadow: 0 0 14px rgba(245, 158, 11, 0.28);
+}
+
+.challengeBadgeContent { display: flex; flex-direction: column; align-items: center; width: 100%; min-width: 0; }
+.challengeBadgeContent strong { font-size: 13px; color: var(--color-text-primary); line-height: 1.35; }
+.challengeBadgeContent p { min-height: 52px; margin: 7px 0 5px; color: var(--color-text-secondary); font-size: 11px; line-height: 1.5; }
+.challengeBadgeContent span { width: 100%; font-size: 10px; color: #f59e0b; font-weight: 800; }
+.challengeBadgeContent button {
+  width: 100%; margin-top: 8px; min-height: 34px;
+  border: 1px solid rgba(245, 158, 11, 0.38); border-radius: 12px;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(220, 38, 38, 0.08));
+  color: var(--color-text-primary); font-size: 10px; font-weight: 900; cursor: pointer;
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+.challengeBadgeContent button:hover { transform: translateY(-2px); border-color: #f59e0b; }
+
+@media (max-width: 500px) {
+  .heroTitle {
+    font-size: 21px;
+  }
+  .countdownValue {
+    font-size: 20px;
+  }
+  .daysGrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .dayTile {
+    padding: 12px 8px;
+  }
+  .dayNumber {
+    font-size: 20px;
+  }
+  .challengeBadgesGrid { grid-template-columns: repeat(3, minmax(72px, 1fr)); }
+  .challengeBadgeTile { min-height: 84px; }
+  .challengeBadgeIcon { width: 34px; height: 34px; font-size: 21px; }
+  .chosenStarCard { gap: 12px; }
+  .chosenStarIcon { width: 58px; height: 58px; flex-basis: 58px; font-size: 38px; }
+  .chosenStarCopy h2 { font-size: 18px; }
+  .trackerHeader { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .trackerFooter { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .countdownGrid { grid-template-columns: repeat(2, 1fr); }
+  .modalOverlay { padding: 8px; align-items: flex-end; }
+  .modalContent { max-height: 92vh; border-radius: 24px 24px 16px 16px; padding: 20px 16px; }
+  .secondaryRow { grid-template-columns: 1fr; }
+  .verseLabel { align-items: flex-start; flex-wrap: wrap; }
+  .verseText { font-size: 15px; }
+}
+
+@media (max-width: 360px) {
+  .heroCard { padding: 24px 14px; }
+  .heroTitle { font-size: 19px; }
+  .heroSubtitle { font-size: 13px; }
+  .daysGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .challengeBadgesGrid { grid-template-columns: repeat(2, minmax(72px, 1fr)); }
+  .chosenStarCard { align-items: flex-start; }
+  .chosenStarIcon { width: 50px; height: 50px; flex-basis: 50px; font-size: 33px; }
+  .chosenStarCopy h2 { font-size: 16px; }
+}

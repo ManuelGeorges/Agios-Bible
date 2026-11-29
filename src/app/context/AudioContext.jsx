@@ -578,7 +578,7 @@ export function AudioProvider({ children }) {
         if (typeof window !== 'undefined' && 'mediaSession' in navigator && audioUrl) {
             const book = bookNames[currentLocation.bookIdx];
             const chapter = currentLocation.chapIdx + 1;
-            const iconUrl = "https://agios-bible.vercel.app/images/agios.png";
+            const iconUrl = "https://agios-bible.com/images/agios.png";
 
             if ('MediaMetadata' in window) {
                 navigator.mediaSession.metadata = new MediaMetadata({

@@ -21,6 +21,7 @@ import { StorageService, KEYS } from '../../lib/storage';
 import { languageManager } from '../../services/languageManager';
 import { renderArabicText } from '../../lib/renderArabicText';
 import { useBibleReadingSettings } from '../../lib/useBibleReadingSettings';
+import { incrementChristmasChallengeAI } from '../../lib/christmasChallenge';
 
 const API_BASE_URL = 'https://www.agiosbible.com';
 
@@ -550,6 +551,7 @@ function SearchContent() {
       }
 
       setSemanticResults(enriched);
+      if (user) await incrementChristmasChallengeAI(user, getCairoDate());
       return enriched;
     };
 

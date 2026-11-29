@@ -6,7 +6,7 @@ export const metadata = {
     title: 'Contact | Agios Bible',
     description: 'Get in touch with Agios Bible for support, feedback, or partnership inquiries.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/contact',
+    url: 'https://agios-bible.com/contact',
     siteName: 'Agios Bible',
     locale: 'en_US',
   },

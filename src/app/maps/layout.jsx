@@ -7,7 +7,7 @@ export const metadata = {
     title: 'Maps | Agios Bible',
     description: 'Explore biblical locations with modern interactive maps.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/maps',
+    url: 'https://agios-bible.com/maps',
     siteName: 'Agios Bible',
     locale: 'en_US',
   },

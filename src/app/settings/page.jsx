@@ -596,6 +596,23 @@ const Settings = () => {
 
           <div
             className={`${styles.themeOption} ${
+              theme === 'nativity' ? styles.active : ''
+            }`}
+            onClick={() => setTheme('nativity')}
+          >
+            <div
+              className={`${styles.themeCircle} ${styles.nativity}`}
+            >
+              <Sparkles size={24} />
+            </div>
+
+            <span className={styles.themeLabel}>
+              {strings.settings?.appearance?.nativity || 'الميلاد المجيد 🌟'}
+            </span>
+          </div>
+
+          <div
+            className={`${styles.themeOption} ${
               theme === 'system' ? styles.active : ''
             }`}
             onClick={() => setTheme('system')}

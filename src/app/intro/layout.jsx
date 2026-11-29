@@ -7,7 +7,7 @@ export const metadata = {
     title: 'Welcome | Agios Bible',
     description: 'Sign in or create a new account to unlock full app features and updates.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/intro',
+    url: 'https://agios-bible.com/intro',
     siteName: 'Agios Bible',
     locale: 'en_US',
   },

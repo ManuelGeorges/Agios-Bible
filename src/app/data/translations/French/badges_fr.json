@@ -101,7 +101,13 @@
         { "id": "night_owl", "name": "Vigilant avec la Parole", "requirement": "Participer à un concours ou un quiz spirituel tard le soir après minuit", "rarity": "Peu commun" },
         { "id": "agios_pioneer", "name": "Fondateur", "requirement": "Badge d'appréciation pour être l'un des 20 premiers utilisateurs à avoir fait confiance à l'application Agios", "rarity": "Mythique" },
         { "id": "agios_legend", "name": "Légende Vivante", "requirement": "Un badge spécial pour les 100 premiers utilisateurs qui ont rejoint la famille Agios", "rarity": "Épique" },
-        { "id": "agios_og", "name": "Original", "requirement": "Une empreinte historique pour avoir été parmi les 1000 premiers utilisateurs ayant téléchargé l'application", "rarity": "Rare" }
+        { "id": "agios_og", "name": "Original", "requirement": "Une empreinte historique pour avoir été parmi les 1000 premiers utilisateurs ayant téléchargé l'application", "rarity": "Rare" },
+        { "id": "referral_1", "name": "Première Invitation", "requirement": "Inviter votre premier ami à télécharger Agios Bible", "rarity": "Commun" },
+        { "id": "referral_5", "name": "Diffuseur de la Parole", "requirement": "Inviter 5 amis à Agios Bible", "rarity": "Peu commun" },
+        { "id": "referral_10", "name": "Voix dAgios", "requirement": "Inviter 10 amis à Agios Bible", "rarity": "Peu commun" },
+        { "id": "referral_20", "name": "Ambassadeur de lÉvangile", "requirement": "Inviter 20 amis à Agios Bible", "rarity": "Rare" },
+        { "id": "referral_50", "name": "Chef de Communauté", "requirement": "Inviter 50 amis à Agios Bible", "rarity": "Épique" },
+        { "id": "referral_100", "name": "Légende des Invitations", "requirement": "Inviter 100 amis à Agios Bible", "rarity": "Mythique" }
       ]
     },
     {
@@ -118,6 +124,19 @@
         { "id": "ghost_user", "name": "Utilisateur Fantôme", "requirement": "Ouvrir l'application et commencer à lire exactement à 3h00 du matin", "rarity": "Secret" },
         { "id": "explorer_infinite", "name": "Explorateur Infini", "requirement": "Essayer de voir le monde entier en faisant un Zoom Arrière maximum sur la carte", "rarity": "Secret" },
         { "id": "data_obsessive", "name": "Obsédé par les Données", "requirement": "Ouvrir les paramètres et vérifier les détails de l'application plus de 10 fois par jour", "rarity": "Secret" }
+      ]
+    },
+    {
+      "family_name": "Défi de Noël 2026",
+      "badges": [
+        { "id": "christmas26_login28", "name": "Étoile de la Persévérance", "requirement": "Se connecter 28 jours au moins sur 31 pendant le défi", "rarity": "Peu commun" },
+        { "id": "christmas26_quiz28", "name": "Étoile de la Sagesse", "requirement": "Répondre correctement au quiz quotidien 28 fois au moins sur 31", "rarity": "Rare" },
+        { "id": "christmas26_referral20", "name": "Étoile de lInvitation", "requirement": "Inviter 20 utilisateurs enregistrés avec succès via votre lien", "rarity": "Épique" },
+        { "id": "christmas26_message28", "name": "Étoile du Message", "requirement": "Lire le message du jour 28 fois au moins sur 31", "rarity": "Peu commun" },
+        { "id": "christmas26_ai50", "name": "Étoile de lIntelligence", "requirement": "Utiliser Agios AI 50 fois avec succès pendant le défi", "rarity": "Rare" },
+        { "id": "christmas26_annotations50", "name": "Étoile de la Méditation", "requirement": "Surligner 50 versets différents et écrire une méditation pour chacun", "rarity": "Épique" },
+        { "id": "christmas26_plan15", "name": "Étoile du Plan", "requirement": "Achever un plan détude dau moins 15 jours à 100 %", "rarity": "Rare" },
+        { "id": "christmas26_chosen_star", "name": "The Chosen Star", "requirement": "Accomplir les sept exigences du défi de Noël", "rarity": "Mythique" }
       ]
     }
   ]

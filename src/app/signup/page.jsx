@@ -18,6 +18,7 @@ import { syncLocalDataToFirebase } from '../../lib/SyncService';
 import styles from './signup.module.css';
 import { Apple } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { bindPendingReferral, ensureReferralCode } from '../../lib/referrals';
 
 export default function SignUpPage() {
   const { strings, dir } = useLanguage();
@@ -67,6 +68,8 @@ export default function SignUpPage() {
       }
     } catch (err) { console.error("Firestore Sync Error:", err); }
     await syncLocalDataToFirebase(user);
+    await ensureReferralCode(user);
+    await bindPendingReferral(user);
   };
 
   const syncAuthAndRedirect = async (nativeResult) => {

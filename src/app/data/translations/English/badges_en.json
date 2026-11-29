@@ -101,7 +101,13 @@
         { "id": "night_owl", "name": "Vigilant with the Word", "requirement": "Participate in a competition or spiritual quiz late at night after midnight", "rarity": "Uncommon" },
         { "id": "agios_pioneer", "name": "Founder", "requirement": "Appreciation badge for being one of the first 20 users who put their trust in Agios app", "rarity": "Mythic" },
         { "id": "agios_legend", "name": "Living Legend", "requirement": "A special badge for the first 100 users who joined the Agios family", "rarity": "Epic" },
-        { "id": "agios_og", "name": "Original", "requirement": "A historical fingerprint for being among the first 1000 users who downloaded the app", "rarity": "Rare" }
+        { "id": "agios_og", "name": "Original", "requirement": "A historical fingerprint for being among the first 1000 users who downloaded the app", "rarity": "Rare" },
+        { "id": "referral_1", "name": "First Invitation", "requirement": "Invite your first friend to download Agios Bible", "rarity": "Common" },
+        { "id": "referral_5", "name": "Word Spreader", "requirement": "Invite 5 friends to Agios Bible", "rarity": "Uncommon" },
+        { "id": "referral_10", "name": "Agios Voice", "requirement": "Invite 10 friends to Agios Bible", "rarity": "Uncommon" },
+        { "id": "referral_20", "name": "Gospel Ambassador", "requirement": "Invite 20 friends to Agios Bible", "rarity": "Rare" },
+        { "id": "referral_50", "name": "Community Leader", "requirement": "Invite 50 friends to Agios Bible", "rarity": "Epic" },
+        { "id": "referral_100", "name": "Invitation Legend", "requirement": "Invite 100 friends to Agios Bible", "rarity": "Mythic" }
       ]
     },
     {
@@ -118,6 +124,19 @@
         { "id": "ghost_user", "name": "Ghost User", "requirement": "Open the app and start reading exactly at 3:00 AM", "rarity": "Secret" },
         { "id": "explorer_infinite", "name": "Infinite Explorer", "requirement": "Try to see the whole world by doing maximum Zoom Out on the map", "rarity": "Secret" },
         { "id": "data_obsessive", "name": "Data Obsessive", "requirement": "Open settings and check app details more than 10 times in one day", "rarity": "Secret" }
+      ]
+    },
+    {
+      "family_name": "Christmas Challenge 2026",
+      "badges": [
+        { "id": "christmas26_login28", "name": "Star of Consistency", "requirement": "Stay logged in and active for at least 28 of the 31 Christmas Challenge days", "rarity": "Uncommon" },
+        { "id": "christmas26_quiz28", "name": "Star of Wisdom", "requirement": "Answer the daily quiz correctly on at least 28 of 31 days", "rarity": "Rare" },
+        { "id": "christmas26_referral20", "name": "Star of Invitation", "requirement": "Invite 20 successfully registered users through your referral link", "rarity": "Epic" },
+        { "id": "christmas26_message28", "name": "Star of the Message", "requirement": "Read the Daily Message on at least 28 of 31 days", "rarity": "Uncommon" },
+        { "id": "christmas26_ai50", "name": "Star of Intelligence", "requirement": "Use Agios AI successfully 50 times during the challenge", "rarity": "Rare" },
+        { "id": "christmas26_annotations50", "name": "Star of Reflection", "requirement": "Highlight 50 different verses and write a personal reflection for each one", "rarity": "Epic" },
+        { "id": "christmas26_plan15", "name": "Star of the Plan", "requirement": "Complete a study plan of at least 15 days with 100% progress", "rarity": "Rare" },
+        { "id": "christmas26_chosen_star", "name": "The Chosen Star", "requirement": "Complete all seven requirements of the Christmas Challenge", "rarity": "Mythic" }
       ]
     }
   ]

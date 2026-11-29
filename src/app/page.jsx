@@ -41,7 +41,7 @@ import { getPlanProgress } from '../lib/studyPlanProgress';
 import { syncLocalDataToFirebase } from '../lib/SyncService';
 import { openExternalLink, fetchWithTimeout } from '../lib/utils';
 import { languageManager } from '../services/languageManager';
-
+import { markChristmasChallengeDay } from '../lib/christmasChallenge';
 import badgesAr from './data/translations/arabic/badges_ar.json';
 import badgesEn from './data/translations/English/badges_en.json';
 import badgesFr from './data/translations/French/badges_fr.json';
@@ -210,6 +210,7 @@ const fetchDailyContent = useCallback(async () => {
         const cached = dailyContentCache.get(cacheKey);
 
         setDailyVerse(cached.verse);
+        if (user && cached.verse) markChristmasChallengeDay(user, 'message', getCairoDate());
         setDailyQuestion(cached.question);
         setIsDailyLoading(false);
 
@@ -743,6 +744,7 @@ useEffect(() => {
 
             if (isCorrect) {
                 toast.success(strings.home.toasts.correct_answer);
+                await markChristmasChallengeDay(user, 'quiz', dateKey);
                 await updateDoc(userRef, {
                     ...updatePayload,
                     totalPoints: increment(20),
@@ -1217,27 +1219,7 @@ useEffect(() => {
                     </div>
                 </section>
             )}
-
-            {lastRead && !readingHistory.length && (
-                <button
-                    onClick={() => {
-                        router.push(`/bible?book=${encodeURIComponent(lastRead.bookName)}&chapter=${lastRead.chapterIndex + 1}`)
-                    }}
-                    className={styles.lastReadBar}
-                >
-                    <div className={styles.lastReadContent}>
-                        <ChevronLeft size={18} />
-                        <div className={styles.lastReadText}>
-                            <small>{strings.common.continue_reading}</small>
-                            <strong>{lastRead.bookName} - {strings.common.chapter} {formatNumber(lastRead.chapterIndex + 1)}</strong>
-                        </div>
-                    </div>
-                    <div className={styles.lastReadIcon}><BookOpenText size={20} /></div>
-                </button>
-            )}
-
-            <section className={styles.dailyHighlight} id="daily-verse">
-                <div className={styles.verseGlass}>
+ <div className={styles.verseGlass}>
                     <div className={styles.glassHeader}><Sparkles size={18} color="#ffd700" /><span>{strings.home.daily_verse}</span></div>
                     {isDailyLoading ? <div className={styles.skeletonText} /> : dailyVerse ? (
                         <>
@@ -1319,8 +1301,6 @@ useEffect(() => {
                         </div>
                     ) : null}
                 </div>
-            </section>
-
             <section className={styles.aiFeaturesSection}>
                 <h2 className={styles.sectionTitle}>{strings.home.ai_features_title}</h2>
                 <div className={styles.aiFeaturesGrid}>

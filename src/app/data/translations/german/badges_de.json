@@ -101,7 +101,13 @@
         { "id": "night_owl", "name": "Nachtwache beim Wort", "requirement": "Spät in der Nacht an einem Wettbewerb oder Quiz teilnehmen", "rarity": "Ungewöhnlich" },
         { "id": "agios_pioneer", "name": "Gründer", "requirement": "Abzeichen für die ersten 20 Benutzer von Agios", "rarity": "Mythisch" },
         { "id": "agios_legend", "name": "Lebende Legende", "requirement": "Spezial-Abzeichen für die ersten 100 Benutzer", "rarity": "Episch" },
-        { "id": "agios_og", "name": "Das Original", "requirement": "Historischer Fingerabdruck für die ersten 1000 Benutzer", "rarity": "Selten" }
+        { "id": "agios_og", "name": "Das Original", "requirement": "Historischer Fingerabdruck für die ersten 1000 Benutzer", "rarity": "Selten" },
+        { "id": "referral_1", "name": "Erste Einladung", "requirement": "Lade deinen ersten Freund zu Agios Bible ein", "rarity": "Gewöhnlich" },
+        { "id": "referral_5", "name": "Wortverbreiter", "requirement": "Lade 5 Freunde zu Agios Bible ein", "rarity": "Ungewöhnlich" },
+        { "id": "referral_10", "name": "Agios-Stimme", "requirement": "Lade 10 Freunde zu Agios Bible ein", "rarity": "Ungewöhnlich" },
+        { "id": "referral_20", "name": "Botschafter des Evangeliums", "requirement": "Lade 20 Freunde zu Agios Bible ein", "rarity": "Selten" },
+        { "id": "referral_50", "name": "Gemeinschaftsleiter", "requirement": "Lade 50 Freunde zu Agios Bible ein", "rarity": "Episch" },
+        { "id": "referral_100", "name": "Einladungslegende", "requirement": "Lade 100 Freunde zu Agios Bible ein", "rarity": "Mythisch" }
       ]
     },
     {
@@ -118,6 +124,19 @@
         { "id": "ghost_user", "name": "Geister-Nutzer", "requirement": "App genau um 3:00 Uhr morgens öffnen", "rarity": "Geheim" },
         { "id": "explorer_infinite", "name": "Unendlicher Entdecker", "requirement": "Die ganze Welt durch maximalen Zoom-Out sehen", "rarity": "Geheim" },
         { "id": "data_obsessive", "name": "Daten-Besessener", "requirement": "Einstellungen mehr als 10 Mal am Tag prüfen", "rarity": "Geheim" }
+      ]
+    },
+    {
+      "family_name": "Weihnachts-Challenge 2026",
+      "badges": [
+        { "id": "christmas26_login28", "name": "Stern der Beharrlichkeit", "requirement": "An mindestens 28 von 31 Tagen der Challenge angemeldet sein", "rarity": "Ungewöhnlich" },
+        { "id": "christmas26_quiz28", "name": "Stern der Weisheit", "requirement": "Das tägliche Quiz an mindestens 28 von 31 Tagen richtig beantworten", "rarity": "Selten" },
+        { "id": "christmas26_referral20", "name": "Stern der Einladung", "requirement": "20 erfolgreich registrierte Nutzer über deinen Einladungslink gewinnen", "rarity": "Episch" },
+        { "id": "christmas26_message28", "name": "Stern der Botschaft", "requirement": "Die tägliche Botschaft an mindestens 28 von 31 Tagen lesen", "rarity": "Ungewöhnlich" },
+        { "id": "christmas26_ai50", "name": "Stern der Intelligenz", "requirement": "Agios AI während der Challenge 50-mal erfolgreich nutzen", "rarity": "Selten" },
+        { "id": "christmas26_annotations50", "name": "Stern der Betrachtung", "requirement": "50 verschiedene Verse markieren und für jeden eine persönliche Betrachtung schreiben", "rarity": "Episch" },
+        { "id": "christmas26_plan15", "name": "Stern des Plans", "requirement": "Einen Studienplan von mindestens 15 Tagen zu 100 Prozent abschließen", "rarity": "Selten" },
+        { "id": "christmas26_chosen_star", "name": "The Chosen Star", "requirement": "Alle sieben Anforderungen der Weihnachts-Challenge erfüllen", "rarity": "Mythisch" }
       ]
     }
   ]

@@ -6,7 +6,7 @@ export const metadata = {
     title: 'About | Agios Bible',
     description: 'Learn more about Agios Bible, the team, and the mission behind the app.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/about',
+    url: 'https://agios-bible.com/about',
     siteName: 'Agios Bible',
     locale: 'en_US',
   },

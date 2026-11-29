@@ -2,7 +2,7 @@
 import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { auth, db } from '../lib/firebase';
-import { doc, getDoc, setDoc, updateDoc, arrayUnion, collection, getCountFromServer, deleteField } from 'firebase/firestore';
+import { doc, getDoc, setDoc, updateDoc, arrayUnion, collection, getCountFromServer, deleteField, onSnapshot } from 'firebase/firestore';
 import { onAuthStateChanged } from 'firebase/auth';
 import { useBadge } from '../app/context/BadgeContext';
 import { getCairoDate, getCairoDateInfo, getCairoIsoString } from '../lib/dateUtils';
@@ -11,6 +11,7 @@ import { Capacitor } from '@capacitor/core';
 import studyPlansData from '../app/studyPlans/studyPlansData.json';
 import allBookNames from '../app/data/bookNames.json';
 import { getPlanProgress } from '../lib/studyPlanProgress';
+import { getCompletedSeasonBadgeIds } from '../lib/christmasChallenge';
 
 const staticPlans = studyPlansData.plans;
 
@@ -54,6 +55,17 @@ export default function StatsWatcher() {
     if (finishedCount >= 5) badges.push('plan_finish_5');
     if (finishedCount >= 10) badges.push('plan_finish_10');
     if (finishedCount >= 20) badges.push('plan_finish_20');
+    return badges;
+  };
+
+  const checkReferralBadges = (invitedCount) => {
+    const badges = [];
+    if (invitedCount >= 100) badges.push('referral_100');
+    if (invitedCount >= 50) badges.push('referral_50');
+    if (invitedCount >= 20) badges.push('referral_20');
+    if (invitedCount >= 10) badges.push('referral_10');
+    if (invitedCount >= 5) badges.push('referral_5');
+    if (invitedCount >= 1) badges.push('referral_1');
     return badges;
   };
 
@@ -162,8 +174,9 @@ export default function StatsWatcher() {
 
         const planStreakBadges = checkPlanStreakBadges(totalPlanDays);
         const planAchievementBadges = checkPlanAchievementBadges(finishedCount, startedCount);
-
-        for (const id of [...planStreakBadges, ...planAchievementBadges]) {
+        // أوسمة الدعوات بناءً على العداد الفعلي
+        const referralBadges = checkReferralBadges(data.invitedCount || 0);
+        for (const id of referralBadges) {
           if (!currentBadges.includes(id)) {
             await unlockBadge(id, data);
           }
@@ -175,19 +188,93 @@ export default function StatsWatcher() {
         if (hours < 7) await unlockBadge('early_bird', data);
         if (hours >= 0 && hours < 3) await unlockBadge('night_owl', data);
         if (hours === 3 && minutes === 0) await unlockBadge('ghost_user', data);
+
+        // Christmas Challenge Badge Logic
+        // AI: نأخذ القيمة المُخزَّنة في Firestore (من increment) كمصدر رئيسي،
+        // ونحسب أيضاً من pointsHistory احتياطياً ونحتفظ بالأعلى
+        const aiUseCountFromHistory = (data.pointsHistory || []).filter(
+          item => item.activity === 'verseAnalysis' || item.activity === 'semanticSearch' || item.activity === 'aiStudyPlan'
+        ).length;
+        const aiUsesFromFirestore = data.christmas26?.aiUses || 0;
+        const finalAiUses = Math.max(aiUsesFromFirestore, aiUseCountFromHistory);
+
+        // خطط الدراسة المكتملة ≥ 15 يوماً
+        const planData = { ...(data.completedPlans || {}), ...(data.customPlans || {}) };
+        const hasCompleted15DayPlan = data.christmas26?.completedPlan15 === true || Object.values(planData).some(plan => {
+          const percentage = Number(plan.completionPercentage || plan.progress || 0);
+          const completedDaysCount = plan.completedDays
+            ? Object.keys(plan.completedDays).filter(key => plan.completedDays[key]).length
+            : 0;
+          const duration = Math.max(completedDaysCount, plan.duration || plan.totalDays || plan.days?.length || 0);
+          return duration >= 15 && (percentage >= 100 || plan.completed === true);
+        });
+
+        // بناء challengeData المدمج مع الإصلاحات
+        const challengeData = {
+          ...data,
+          // ندمج invitedCount مع registeredInvitedUsers حتى تعمل دالة getChristmasChallengeProgress بشكل صحيح
+          invitedCount: Math.max(
+            data.invitedCount || 0,
+            Object.keys(data.registeredInvitedUsers || {}).length
+          ),
+          christmas26: {
+            ...(data.christmas26 || {}),
+            aiUses: finalAiUses,
+            completedPlan15: hasCompleted15DayPlan
+          }
+        };
+
+        // نحفظ التحديثات في Firestore فقط إذا تغيّر شيء
+        const updatedChristmas26 = challengeData.christmas26;
+        const needsUpdate =
+          updatedChristmas26.aiUses !== aiUsesFromFirestore ||
+          updatedChristmas26.completedPlan15 !== data.christmas26?.completedPlan15;
+        if (needsUpdate) {
+          await updateDoc(userRef, { christmas26: updatedChristmas26 });
+        }
+
+        // أوسمة الموسم
+        const seasonBadgeIds = getCompletedSeasonBadgeIds(challengeData);
+        for (const id of seasonBadgeIds) {
+          if (!currentBadges.includes(id)) {
+            await unlockBadge(id, challengeData);
+          }
+        }
       }
     } catch (error) { console.error("StatsWatcher Sync Error:", error); }
   };
 
   useEffect(() => {
+    let unsubscribeProfile = () => {};
+
     const unsubscribe = onAuthStateChanged(auth, (user) => {
+      unsubscribeProfile();
+
       if (user && isInitialMount.current) {
         syncUserData(user);
         isInitialMount.current = false;
       }
+
+      if (user) {
+        unsubscribeProfile = onSnapshot(doc(db, 'users', user.uid), (snapshot) => {
+          if (!snapshot.exists()) return;
+          const data = snapshot.data();
+          const currentBadges = data.badges || [];
+          const referralBadges = checkReferralBadges(data.invitedCount || 0);
+
+          referralBadges.forEach((badgeId) => {
+            if (!currentBadges.includes(badgeId)) {
+              unlockBadge(badgeId, data);
+            }
+          });
+        });
+      }
     });
 
-    return () => unsubscribe();
+    return () => {
+      unsubscribeProfile();
+      unsubscribe();
+    };
   }, [triggerBadgeUnlock]);
 
   return null;

@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: "https://agios-bible.vercel.app/",
+  siteUrl: "https://agios-bible.com/",
   generateRobotsTxt: true,
   sitemapSize: 5000,
   changefreq: "daily",

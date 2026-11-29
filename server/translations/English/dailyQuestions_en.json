@@ -3,7 +3,12 @@
     "month": 1,
     "day": 1,
     "question": "How many Gospels are in the New Testament?",
-    "options": ["2", "4", "6", "12"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "12"
+    ],
     "answerIndex": 1,
     "hint": "The Gospels of Matthew, Mark, Luke, and John."
   },
@@ -11,7 +16,12 @@
     "month": 1,
     "day": 2,
     "question": "Who was the first human created by God?",
-    "options": ["Noah", "Adam", "Abraham", "Moses"],
+    "options": [
+      "Noah",
+      "Adam",
+      "Abraham",
+      "Moses"
+    ],
     "answerIndex": 1,
     "hint": "Our first father in the Book of Genesis."
   },
@@ -19,7 +29,12 @@
     "month": 1,
     "day": 3,
     "question": "Which prophet was swallowed by a great fish?",
-    "options": ["Elijah", "Isaiah", "Jonah", "Daniel"],
+    "options": [
+      "Elijah",
+      "Isaiah",
+      "Jonah",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "His story is well known in the Old Testament."
   },
@@ -27,7 +42,12 @@
     "month": 1,
     "day": 4,
     "question": "In which city was Jesus Christ born?",
-    "options": ["Nazareth", "Bethlehem", "Jerusalem", "Galilee"],
+    "options": [
+      "Nazareth",
+      "Bethlehem",
+      "Jerusalem",
+      "Galilee"
+    ],
     "answerIndex": 1,
     "hint": "The city foretold by the prophets."
   },
@@ -35,7 +55,12 @@
     "month": 1,
     "day": 5,
     "question": "What is the first of the Ten Commandments?",
-    "options": ["You shall not kill", "Honor your father and mother", "You shall have no other gods before me", "You shall not steal"],
+    "options": [
+      "You shall not kill",
+      "Honor your father and mother",
+      "You shall have no other gods before me",
+      "You shall not steal"
+    ],
     "answerIndex": 2,
     "hint": "A commandment concerning the worship of God alone."
   },
@@ -43,7 +68,12 @@
     "month": 1,
     "day": 6,
     "question": "Which disciple of Christ was a tax collector?",
-    "options": ["Peter", "Matthew", "John", "Judas"],
+    "options": [
+      "Peter",
+      "Matthew",
+      "John",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "The author of one of the four Gospels."
   },
@@ -51,7 +81,12 @@
     "month": 1,
     "day": 7,
     "question": "Which sea did Moses part?",
-    "options": ["The Dead Sea", "The Red Sea", "The Sea of Galilee", "The Mediterranean Sea"],
+    "options": [
+      "The Dead Sea",
+      "The Red Sea",
+      "The Sea of Galilee",
+      "The Mediterranean Sea"
+    ],
     "answerIndex": 1,
     "hint": "This miracle occurred during the Exodus of the Israelites from Egypt."
   },
@@ -59,7 +94,12 @@
     "month": 1,
     "day": 8,
     "question": "Who was the strongest man in the Bible, known for his long hair?",
-    "options": ["Saul", "David", "Samson", "Solomon"],
+    "options": [
+      "Saul",
+      "David",
+      "Samson",
+      "Solomon"
+    ],
     "answerIndex": 2,
     "hint": "His story with Delilah is famous."
   },
@@ -67,7 +107,12 @@
     "month": 1,
     "day": 9,
     "question": "How many days and nights did Christ remain in the tomb before rising?",
-    "options": ["One day", "Two days", "Three days", "Four days"],
+    "options": [
+      "One day",
+      "Two days",
+      "Three days",
+      "Four days"
+    ],
     "answerIndex": 2,
     "hint": "The Resurrection happened after three days."
   },
@@ -75,7 +120,12 @@
     "month": 1,
     "day": 10,
     "question": "Who was the first king of Israel?",
-    "options": ["David", "Saul", "Solomon", "Samuel"],
+    "options": [
+      "David",
+      "Saul",
+      "Solomon",
+      "Samuel"
+    ],
     "answerIndex": 1,
     "hint": "He was chosen by Samuel to be king."
   },
@@ -83,7 +133,12 @@
     "month": 1,
     "day": 11,
     "question": "What was the name of the tree that Adam and Eve ate from in the Garden of Eden?",
-    "options": ["The Tree of Life", "The Fig Tree", "The Tree of Knowledge of Good and Evil", "The Olive Tree"],
+    "options": [
+      "The Tree of Life",
+      "The Fig Tree",
+      "The Tree of Knowledge of Good and Evil",
+      "The Olive Tree"
+    ],
     "answerIndex": 2,
     "hint": "The forbidden fruit."
   },
@@ -91,7 +146,12 @@
     "month": 1,
     "day": 12,
     "question": "Who built the ark before the flood?",
-    "options": ["Abraham", "Joseph", "Moses", "Noah"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moses",
+      "Noah"
+    ],
     "answerIndex": 3,
     "hint": "He saved his family and two of every animal."
   },
@@ -99,7 +159,12 @@
     "month": 1,
     "day": 13,
     "question": "Which prophet was thrown into the lions' den?",
-    "options": ["Jeremiah", "Ezekiel", "Daniel", "Jonah"],
+    "options": [
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel",
+      "Jonah"
+    ],
     "answerIndex": 2,
     "hint": "He prayed three times a day."
   },
@@ -107,7 +172,12 @@
     "month": 1,
     "day": 14,
     "question": "What was the first miracle performed by Jesus?",
-    "options": ["Raising Lazarus", "Feeding the multitude", "Turning water into wine", "Healing the blind man"],
+    "options": [
+      "Raising Lazarus",
+      "Feeding the multitude",
+      "Turning water into wine",
+      "Healing the blind man"
+    ],
     "answerIndex": 2,
     "hint": "It took place at the wedding in Cana of Galilee."
   },
@@ -115,7 +185,12 @@
     "month": 1,
     "day": 15,
     "question": "Which shepherd became king of Israel?",
-    "options": ["Saul", "Joseph", "Solomon", "David"],
+    "options": [
+      "Saul",
+      "Joseph",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "The one who killed Goliath."
   },
@@ -123,7 +198,12 @@
     "month": 1,
     "day": 16,
     "question": "How many books are in the Old Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "The Bible consists of 46 books in the Old Testament and 27 in the New Testament."
   },
@@ -131,7 +211,12 @@
     "month": 1,
     "day": 17,
     "question": "Who sold his birthright for a meal of lentils?",
-    "options": ["Jacob", "Joseph", "Esau", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Esau",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Jacob's twin brother."
   },
@@ -139,7 +224,12 @@
     "month": 1,
     "day": 18,
     "question": "Which prophet ascended to heaven in a chariot of fire?",
-    "options": ["Elisha", "Elijah", "Amos", "Jeremiah"],
+    "options": [
+      "Elisha",
+      "Elijah",
+      "Amos",
+      "Jeremiah"
+    ],
     "answerIndex": 1,
     "hint": "His student was Elisha."
   },
@@ -147,7 +237,12 @@
     "month": 1,
     "day": 19,
     "question": "What was the name of the barren woman who gave birth to the prophet Samuel?",
-    "options": ["Sarah", "Rebekah", "Hannah", "Mary"],
+    "options": [
+      "Sarah",
+      "Rebekah",
+      "Hannah",
+      "Mary"
+    ],
     "answerIndex": 2,
     "hint": "She prayed in the temple and dedicated her son to God."
   },
@@ -155,7 +250,12 @@
     "month": 1,
     "day": 20,
     "question": "What was the first thing God said in the Bible?",
-    "options": ["Let there be light", "Let there be Adam", "Let there be a firmament", "Let the waters gather"],
+    "options": [
+      "Let there be light",
+      "Let there be Adam",
+      "Let there be a firmament",
+      "Let the waters gather"
+    ],
     "answerIndex": 0,
     "hint": "On the first day of creation."
   },
@@ -163,7 +263,12 @@
     "month": 1,
     "day": 21,
     "question": "What is the name of the mountain where Moses received the Ten Commandments?",
-    "options": ["Mount of Olives", "Mount Sinai", "Mount Carmel", "Mount Tabor"],
+    "options": [
+      "Mount of Olives",
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "The mountain of the commandments."
   },
@@ -171,7 +276,12 @@
     "month": 1,
     "day": 22,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["My God, my God, why have you forsaken me?", "Father, forgive them", "It is finished", "I thirst"],
+    "options": [
+      "My God, my God, why have you forsaken me?",
+      "Father, forgive them",
+      "It is finished",
+      "I thirst"
+    ],
     "answerIndex": 2,
     "hint": "Before He gave up His spirit."
   },
@@ -179,7 +289,12 @@
     "month": 1,
     "day": 23,
     "question": "Which king built the Temple in Jerusalem?",
-    "options": ["David", "Solomon", "Saul", "Herod"],
+    "options": [
+      "David",
+      "Solomon",
+      "Saul",
+      "Herod"
+    ],
     "answerIndex": 1,
     "hint": "The son of King David."
   },
@@ -187,7 +302,12 @@
     "month": 1,
     "day": 24,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -195,7 +315,12 @@
     "month": 1,
     "day": 25,
     "question": "How many apostles (disciples) did Jesus choose?",
-    "options": ["7", "10", "12", "15"],
+    "options": [
+      "7",
+      "10",
+      "12",
+      "15"
+    ],
     "answerIndex": 2,
     "hint": "The group of His closest apostles."
   },
@@ -203,7 +328,12 @@
     "month": 1,
     "day": 26,
     "question": "What is the name of the city whose walls fell with shouting and trumpets?",
-    "options": ["Jericho", "Jerusalem", "Sodom", "Gibeon"],
+    "options": [
+      "Jericho",
+      "Jerusalem",
+      "Sodom",
+      "Gibeon"
+    ],
     "answerIndex": 0,
     "hint": "Joshua led the Israelites to conquer it."
   },
@@ -211,7 +341,12 @@
     "month": 1,
     "day": 27,
     "question": "Which prophet was thrown into a pit with no water?",
-    "options": ["Elijah", "Jonah", "Joseph", "Jeremiah"],
+    "options": [
+      "Elijah",
+      "Jonah",
+      "Joseph",
+      "Jeremiah"
+    ],
     "answerIndex": 3,
     "hint": "Known as 'the weeping prophet.'"
   },
@@ -219,7 +354,12 @@
     "month": 1,
     "day": 28,
     "question": "What does the word 'Amen' mean?",
-    "options": ["Hello", "So be it", "Thank you", "Goodbye"],
+    "options": [
+      "Hello",
+      "So be it",
+      "Thank you",
+      "Goodbye"
+    ],
     "answerIndex": 1,
     "hint": "A word used at the end of prayer."
   },
@@ -227,7 +367,12 @@
     "month": 1,
     "day": 29,
     "question": "Which disciple doubted the resurrection of Christ until he saw the wounds?",
-    "options": ["Peter", "Thomas", "Matthew", "Judas"],
+    "options": [
+      "Peter",
+      "Thomas",
+      "Matthew",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Known as 'Doubting Thomas.'"
   },
@@ -235,7 +380,12 @@
     "month": 1,
     "day": 30,
     "question": "On which day of creation did God create mankind?",
-    "options": ["The fourth", "The fifth", "The sixth", "The seventh"],
+    "options": [
+      "The fourth",
+      "The fifth",
+      "The sixth",
+      "The seventh"
+    ],
     "answerIndex": 2,
     "hint": "Before the day of rest."
   },
@@ -243,7 +393,12 @@
     "month": 1,
     "day": 31,
     "question": "Which ruler ordered the massacre of the children of Bethlehem?",
-    "options": ["Herod", "Pontius Pilate", "Caiaphas", "Caesar"],
+    "options": [
+      "Herod",
+      "Pontius Pilate",
+      "Caiaphas",
+      "Caesar"
+    ],
     "answerIndex": 0,
     "hint": "He feared that Christ would replace him as king."
   },
@@ -251,7 +406,12 @@
     "month": 2,
     "day": 1,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -259,7 +419,12 @@
     "month": 2,
     "day": 2,
     "question": "Who was the first martyr in Christianity?",
-    "options": ["Peter", "Paul", "Stephen", "John the Baptist"],
+    "options": [
+      "Peter",
+      "Paul",
+      "Stephen",
+      "John the Baptist"
+    ],
     "answerIndex": 2,
     "hint": "He was stoned to death."
   },
@@ -267,7 +432,12 @@
     "month": 2,
     "day": 3,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Greek", "Aramaic", "Hebrew", "Latin"],
+    "options": [
+      "Greek",
+      "Aramaic",
+      "Hebrew",
+      "Latin"
+    ],
     "answerIndex": 2,
     "hint": "The ancient language of the Jews."
   },
@@ -275,7 +445,12 @@
     "month": 2,
     "day": 4,
     "question": "What was the Apostle Peter's occupation before following Christ?",
-    "options": ["Carpenter", "Fisherman", "Soldier", "Farmer"],
+    "options": [
+      "Carpenter",
+      "Fisherman",
+      "Soldier",
+      "Farmer"
+    ],
     "answerIndex": 1,
     "hint": "Christ promised to make him a fisher of men."
   },
@@ -283,7 +458,12 @@
     "month": 2,
     "day": 5,
     "question": "What is the name of the mountain where Elijah killed the false prophets?",
-    "options": ["Mount Sinai", "Mount Carmel", "Mount of Olives", "Mount Tabor"],
+    "options": [
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount of Olives",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "He challenged the prophets of Baal there."
   },
@@ -291,7 +471,12 @@
     "month": 2,
     "day": 6,
     "question": "Who was healed of leprosy by washing in the Jordan River?",
-    "options": ["Abram", "Joshua", "Naaman the Syrian", "Saul of Tarsus"],
+    "options": [
+      "Abram",
+      "Joshua",
+      "Naaman the Syrian",
+      "Saul of Tarsus"
+    ],
     "answerIndex": 2,
     "hint": "A commander of a great army."
   },
@@ -299,7 +484,12 @@
     "month": 2,
     "day": 7,
     "question": "What is the name of the village where Jesus raised Lazarus from the dead?",
-    "options": ["Cana", "Bethany", "Bethlehem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Bethany",
+      "Bethlehem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "It is the village of Lazarus's sisters, Mary and Martha."
   },
@@ -307,7 +497,12 @@
     "month": 2,
     "day": 8,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -315,7 +510,12 @@
     "month": 2,
     "day": 9,
     "question": "What was Jesus doing when He calmed the storm?",
-    "options": ["He was praying", "He was sleeping", "He was eating", "He was talking with the disciples"],
+    "options": [
+      "He was praying",
+      "He was sleeping",
+      "He was eating",
+      "He was talking with the disciples"
+    ],
     "answerIndex": 1,
     "hint": "The disciples complained about His sleeping."
   },
@@ -323,7 +523,12 @@
     "month": 2,
     "day": 10,
     "question": "Which prophet was commanded by an angel to eat a scroll?",
-    "options": ["Ezekiel", "Isaiah", "Jeremiah", "Hosea"],
+    "options": [
+      "Ezekiel",
+      "Isaiah",
+      "Jeremiah",
+      "Hosea"
+    ],
     "answerIndex": 0,
     "hint": "The Old Testament prophet who saw the vision of the wheels."
   },
@@ -331,7 +536,12 @@
     "month": 2,
     "day": 11,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -339,7 +549,12 @@
     "month": 2,
     "day": 12,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -347,7 +562,12 @@
     "month": 2,
     "day": 13,
     "question": "Who did God create from Adam's rib?",
-    "options": ["Abel", "Eve", "Cain", "Seth"],
+    "options": [
+      "Abel",
+      "Eve",
+      "Cain",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "The first woman."
   },
@@ -355,7 +575,12 @@
     "month": 2,
     "day": 14,
     "question": "What was Jesus carrying when He was crucified?",
-    "options": ["The crown of thorns", "A shield", "A scepter", "The cross"],
+    "options": [
+      "The crown of thorns",
+      "A shield",
+      "A scepter",
+      "The cross"
+    ],
     "answerIndex": 3,
     "hint": "He bore our suffering on His back."
   },
@@ -363,7 +588,12 @@
     "month": 2,
     "day": 15,
     "question": "What is the original language in which the New Testament was written?",
-    "options": ["Hebrew", "Greek", "Latin", "Aramaic"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Latin",
+      "Aramaic"
+    ],
     "answerIndex": 1,
     "hint": "The common language of the Roman Empire at that time."
   },
@@ -371,7 +601,12 @@
     "month": 2,
     "day": 16,
     "question": "Who was described as having extreme wisdom in the Bible?",
-    "options": ["Abraham", "Moses", "Solomon", "David"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Son of David, and king of Israel."
   },
@@ -379,7 +614,12 @@
     "month": 2,
     "day": 17,
     "question": "What happened to the sun and moon when Joshua son of Nun prayed?",
-    "options": ["They became dark", "They stood still", "Their color changed", "Their light increased"],
+    "options": [
+      "They became dark",
+      "They stood still",
+      "Their color changed",
+      "Their light increased"
+    ],
     "answerIndex": 1,
     "hint": "To extend the time of the battle."
   },
@@ -387,7 +627,12 @@
     "month": 2,
     "day": 18,
     "question": "What is the first verse in the Bible?",
-    "options": ["In the beginning God created the heavens and the earth", "Let there be light", "In the beginning was the Word", "God said: you are not alone"],
+    "options": [
+      "In the beginning God created the heavens and the earth",
+      "Let there be light",
+      "In the beginning was the Word",
+      "God said: you are not alone"
+    ],
     "answerIndex": 0,
     "hint": "The opening verse of the Book of Genesis."
   },
@@ -395,7 +640,12 @@
     "month": 2,
     "day": 19,
     "question": "Who said: 'For I have tasted the love of God'?",
-    "options": ["Peter", "Paul", "John", "Timothy"],
+    "options": [
+      "Peter",
+      "Paul",
+      "John",
+      "Timothy"
+    ],
     "answerIndex": 1,
     "hint": "His name was Saul before he became Paul."
   },
@@ -403,7 +653,12 @@
     "month": 2,
     "day": 20,
     "question": "How many fish did Jesus use to feed the multitude?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "They were with five loaves of bread."
   },
@@ -411,7 +666,12 @@
     "month": 2,
     "day": 21,
     "question": "Which prophet foretold the coming of Christ?",
-    "options": ["Jeremiah", "Daniel", "Isaiah", "Amos"],
+    "options": [
+      "Jeremiah",
+      "Daniel",
+      "Isaiah",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Known as 'the prophet of salvation.'"
   },
@@ -419,7 +679,12 @@
     "month": 2,
     "day": 22,
     "question": "Which king tried to kill the child Jesus?",
-    "options": ["Herod", "Pilate", "Solomon", "David"],
+    "options": [
+      "Herod",
+      "Pilate",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "He ordered the killing of all male children in Bethlehem."
   },
@@ -427,7 +692,12 @@
     "month": 2,
     "day": 23,
     "question": "What was Saint Luke's profession?",
-    "options": ["Fisherman", "Physician", "Teacher", "Carpenter"],
+    "options": [
+      "Fisherman",
+      "Physician",
+      "Teacher",
+      "Carpenter"
+    ],
     "answerIndex": 1,
     "hint": "One of the four Gospels and author of the Book of Acts."
   },
@@ -435,7 +705,12 @@
     "month": 2,
     "day": 24,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -443,7 +718,12 @@
     "month": 2,
     "day": 25,
     "question": "How many major prophets are there in the Old Testament?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaiah, Jeremiah, Ezekiel, Daniel."
   },
@@ -451,7 +731,12 @@
     "month": 2,
     "day": 26,
     "question": "Who attempted to walk on water with Jesus?",
-    "options": ["John", "Peter", "James", "Thomas"],
+    "options": [
+      "John",
+      "Peter",
+      "James",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jesus said to him: 'O you of little faith.'"
   },
@@ -459,7 +744,12 @@
     "month": 2,
     "day": 27,
     "question": "Which book of the New Testament does not explicitly mention the name of God?",
-    "options": ["The Epistle of Jude", "The Epistle of James", "The Book of Revelation", "The Epistle to the Philippians"],
+    "options": [
+      "The Epistle of Jude",
+      "The Epistle of James",
+      "The Book of Revelation",
+      "The Epistle to the Philippians"
+    ],
     "answerIndex": 0,
     "hint": "It speaks about the Church and believers."
   },
@@ -467,7 +757,12 @@
     "month": 2,
     "day": 28,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["It is finished", "Father, forgive them", "My God, my God, why have you forsaken me?", "I thirst"],
+    "options": [
+      "It is finished",
+      "Father, forgive them",
+      "My God, my God, why have you forsaken me?",
+      "I thirst"
+    ],
     "answerIndex": 0,
     "hint": "The last words He spoke before giving up His spirit."
   },
@@ -475,15 +770,38 @@
     "month": 2,
     "day": 29,
     "question": "On which day of creation did God create the sun, moon, and stars?",
-    "options": ["The first", "The third", "The fourth", "The sixth"],
+    "options": [
+      "The first",
+      "The third",
+      "The fourth",
+      "The sixth"
+    ],
     "answerIndex": 2,
     "hint": "The lights in the sky."
+  },
+  {
+    "month": 2,
+    "day": 29,
+    "question": "Which king tried to kill the child Jesus?",
+    "options": [
+      "Herod",
+      "Pilate",
+      "Solomon",
+      "David"
+    ],
+    "answerIndex": 0,
+    "hint": "He ordered the killing of all male children in Bethlehem."
   },
   {
     "month": 3,
     "day": 1,
     "question": "Which king ordered the beheading of John the Baptist because of a dance?",
-    "options": ["Herod", "Nebuchadnezzar", "Ahab", "Solomon"],
+    "options": [
+      "Herod",
+      "Nebuchadnezzar",
+      "Ahab",
+      "Solomon"
+    ],
     "answerIndex": 0,
     "hint": "King of Galilee, who beheaded John the Baptist."
   },
@@ -491,7 +809,12 @@
     "month": 3,
     "day": 2,
     "question": "What type of tree did Zacchaeus climb to see Jesus?",
-    "options": ["Olive tree", "Sycamore tree", "Fig tree", "Mulberry tree"],
+    "options": [
+      "Olive tree",
+      "Sycamore tree",
+      "Fig tree",
+      "Mulberry tree"
+    ],
     "answerIndex": 1,
     "hint": "He was short and ran ahead of Jesus."
   },
@@ -499,7 +822,12 @@
     "month": 3,
     "day": 3,
     "question": "Who was thrown into the fiery furnace?",
-    "options": ["Daniel", "Jeremiah", "Elijah", "Hananiah, Mishael, and Azariah"],
+    "options": [
+      "Daniel",
+      "Jeremiah",
+      "Elijah",
+      "Hananiah, Mishael, and Azariah"
+    ],
     "answerIndex": 3,
     "hint": "Not a hair on their heads was singed."
   },
@@ -507,7 +835,12 @@
     "month": 3,
     "day": 4,
     "question": "How many books are in the New Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "The New Testament begins with the Gospel of Matthew."
   },
@@ -515,7 +848,12 @@
     "month": 3,
     "day": 5,
     "question": "Who sent out a dove after the flood?",
-    "options": ["Abraham", "Moses", "Noah", "Adam"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Noah",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "He sent a bird to see if the waters had receded."
   },
@@ -523,7 +861,12 @@
     "month": 3,
     "day": 6,
     "question": "Which king authorized the building of the Temple?",
-    "options": ["David", "Saul", "Solomon", "Herod"],
+    "options": [
+      "David",
+      "Saul",
+      "Solomon",
+      "Herod"
+    ],
     "answerIndex": 2,
     "hint": "Son of David."
   },
@@ -531,7 +874,12 @@
     "month": 3,
     "day": 7,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Hebrew", "Greek", "Aramaic", "Latin"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Aramaic",
+      "Latin"
+    ],
     "answerIndex": 0,
     "hint": "The ancient language of the Jews."
   },
@@ -539,7 +887,12 @@
     "month": 3,
     "day": 8,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -547,7 +900,12 @@
     "month": 3,
     "day": 9,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -555,7 +913,12 @@
     "month": 3,
     "day": 10,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -563,7 +926,12 @@
     "month": 3,
     "day": 11,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -571,7 +939,12 @@
     "month": 3,
     "day": 12,
     "question": "Who was the first human created by God?",
-    "options": ["Noah", "Adam", "Abraham", "Moses"],
+    "options": [
+      "Noah",
+      "Adam",
+      "Abraham",
+      "Moses"
+    ],
     "answerIndex": 1,
     "hint": "Our first father in the Book of Genesis."
   },
@@ -579,7 +952,12 @@
     "month": 3,
     "day": 13,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -587,7 +965,12 @@
     "month": 3,
     "day": 14,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -595,7 +978,12 @@
     "month": 3,
     "day": 15,
     "question": "Which prophet was swallowed by a great fish?",
-    "options": ["Elijah", "Isaiah", "Jonah", "Daniel"],
+    "options": [
+      "Elijah",
+      "Isaiah",
+      "Jonah",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "His story is well known in the Old Testament."
   },
@@ -603,7 +991,12 @@
     "month": 3,
     "day": 16,
     "question": "Which sea did Moses part?",
-    "options": ["The Dead Sea", "The Red Sea", "The Sea of Galilee", "The Mediterranean Sea"],
+    "options": [
+      "The Dead Sea",
+      "The Red Sea",
+      "The Sea of Galilee",
+      "The Mediterranean Sea"
+    ],
     "answerIndex": 1,
     "hint": "This miracle occurred during the Exodus of the Israelites from Egypt."
   },
@@ -611,7 +1004,12 @@
     "month": 3,
     "day": 17,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -619,7 +1017,12 @@
     "month": 3,
     "day": 18,
     "question": "What was the name of the tree that Adam and Eve ate from in the Garden of Eden?",
-    "options": ["The Tree of Life", "The Fig Tree", "The Tree of Knowledge of Good and Evil", "The Olive Tree"],
+    "options": [
+      "The Tree of Life",
+      "The Fig Tree",
+      "The Tree of Knowledge of Good and Evil",
+      "The Olive Tree"
+    ],
     "answerIndex": 2,
     "hint": "The forbidden fruit."
   },
@@ -627,7 +1030,12 @@
     "month": 3,
     "day": 19,
     "question": "Who built the ark before the flood?",
-    "options": ["Abraham", "Joseph", "Moses", "Noah"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moses",
+      "Noah"
+    ],
     "answerIndex": 3,
     "hint": "He saved his family and two of every animal."
   },
@@ -635,7 +1043,12 @@
     "month": 3,
     "day": 20,
     "question": "Which prophet was thrown into the lions' den?",
-    "options": ["Jeremiah", "Ezekiel", "Daniel", "Jonah"],
+    "options": [
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel",
+      "Jonah"
+    ],
     "answerIndex": 2,
     "hint": "He prayed three times a day."
   },
@@ -643,7 +1056,12 @@
     "month": 3,
     "day": 21,
     "question": "What was the first miracle performed by Jesus?",
-    "options": ["Raising Lazarus", "Feeding the multitude", "Turning water into wine", "Healing the blind man"],
+    "options": [
+      "Raising Lazarus",
+      "Feeding the multitude",
+      "Turning water into wine",
+      "Healing the blind man"
+    ],
     "answerIndex": 2,
     "hint": "It took place at the wedding in Cana of Galilee."
   },
@@ -651,7 +1069,12 @@
     "month": 3,
     "day": 22,
     "question": "Which shepherd became king of Israel?",
-    "options": ["Saul", "Joseph", "Solomon", "David"],
+    "options": [
+      "Saul",
+      "Joseph",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "The one who killed Goliath."
   },
@@ -659,7 +1082,12 @@
     "month": 3,
     "day": 23,
     "question": "How many books are in the Old Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "The Bible consists of 46 books in the Old Testament and 27 in the New Testament."
   },
@@ -667,7 +1095,12 @@
     "month": 3,
     "day": 24,
     "question": "Who sold his birthright for a meal of lentils?",
-    "options": ["Jacob", "Joseph", "Esau", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Esau",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Jacob's twin brother."
   },
@@ -675,7 +1108,12 @@
     "month": 3,
     "day": 25,
     "question": "Which prophet ascended to heaven in a chariot of fire?",
-    "options": ["Elisha", "Elijah", "Amos", "Jeremiah"],
+    "options": [
+      "Elisha",
+      "Elijah",
+      "Amos",
+      "Jeremiah"
+    ],
     "answerIndex": 1,
     "hint": "His student was Elisha."
   },
@@ -683,7 +1121,12 @@
     "month": 3,
     "day": 26,
     "question": "What was the name of the barren woman who gave birth to the prophet Samuel?",
-    "options": ["Sarah", "Rebekah", "Hannah", "Mary"],
+    "options": [
+      "Sarah",
+      "Rebekah",
+      "Hannah",
+      "Mary"
+    ],
     "answerIndex": 2,
     "hint": "She prayed in the temple and dedicated her son to God."
   },
@@ -691,7 +1134,12 @@
     "month": 3,
     "day": 27,
     "question": "What was the first thing God said in the Bible?",
-    "options": ["Let there be light", "Let there be Adam", "Let there be a firmament", "Let the waters gather"],
+    "options": [
+      "Let there be light",
+      "Let there be Adam",
+      "Let there be a firmament",
+      "Let the waters gather"
+    ],
     "answerIndex": 0,
     "hint": "On the first day of creation."
   },
@@ -699,7 +1147,12 @@
     "month": 3,
     "day": 28,
     "question": "What is the name of the mountain where Moses received the Ten Commandments?",
-    "options": ["Mount of Olives", "Mount Sinai", "Mount Carmel", "Mount Tabor"],
+    "options": [
+      "Mount of Olives",
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "The mountain of the commandments."
   },
@@ -707,7 +1160,12 @@
     "month": 3,
     "day": 29,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["My God, my God, why have you forsaken me?", "Father, forgive them", "It is finished", "I thirst"],
+    "options": [
+      "My God, my God, why have you forsaken me?",
+      "Father, forgive them",
+      "It is finished",
+      "I thirst"
+    ],
     "answerIndex": 2,
     "hint": "Before He gave up His spirit."
   },
@@ -715,7 +1173,12 @@
     "month": 3,
     "day": 30,
     "question": "Which king built the Temple in Jerusalem?",
-    "options": ["David", "Solomon", "Saul", "Herod"],
+    "options": [
+      "David",
+      "Solomon",
+      "Saul",
+      "Herod"
+    ],
     "answerIndex": 1,
     "hint": "The son of King David."
   },
@@ -723,7 +1186,12 @@
     "month": 3,
     "day": 31,
     "question": "How many days and nights did Christ remain in the tomb before rising?",
-    "options": ["One day", "Two days", "Three days", "Four days"],
+    "options": [
+      "One day",
+      "Two days",
+      "Three days",
+      "Four days"
+    ],
     "answerIndex": 2,
     "hint": "The Resurrection happened after three days."
   },
@@ -731,7 +1199,12 @@
     "month": 4,
     "day": 1,
     "question": "Which disciple doubted the resurrection of Christ until he saw the wounds?",
-    "options": ["Peter", "Thomas", "Matthew", "Judas"],
+    "options": [
+      "Peter",
+      "Thomas",
+      "Matthew",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Known as 'Doubting Thomas.'"
   },
@@ -739,7 +1212,12 @@
     "month": 4,
     "day": 2,
     "question": "On which day of creation did God create mankind?",
-    "options": ["The fourth", "The fifth", "The sixth", "The seventh"],
+    "options": [
+      "The fourth",
+      "The fifth",
+      "The sixth",
+      "The seventh"
+    ],
     "answerIndex": 2,
     "hint": "Before the day of rest."
   },
@@ -747,7 +1225,12 @@
     "month": 4,
     "day": 3,
     "question": "Which ruler ordered the massacre of the children of Bethlehem?",
-    "options": ["Herod", "Pontius Pilate", "Caiaphas", "Caesar"],
+    "options": [
+      "Herod",
+      "Pontius Pilate",
+      "Caiaphas",
+      "Caesar"
+    ],
     "answerIndex": 0,
     "hint": "He feared that Christ would replace him as king."
   },
@@ -755,7 +1238,12 @@
     "month": 4,
     "day": 4,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -763,7 +1251,12 @@
     "month": 4,
     "day": 5,
     "question": "Who was the first martyr in Christianity?",
-    "options": ["Peter", "Paul", "Stephen", "John the Baptist"],
+    "options": [
+      "Peter",
+      "Paul",
+      "Stephen",
+      "John the Baptist"
+    ],
     "answerIndex": 2,
     "hint": "He was stoned to death."
   },
@@ -771,7 +1264,12 @@
     "month": 4,
     "day": 6,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Greek", "Aramaic", "Hebrew", "Latin"],
+    "options": [
+      "Greek",
+      "Aramaic",
+      "Hebrew",
+      "Latin"
+    ],
     "answerIndex": 2,
     "hint": "The ancient language of the Jews."
   },
@@ -779,7 +1277,12 @@
     "month": 4,
     "day": 7,
     "question": "What was the Apostle Peter's occupation before following Christ?",
-    "options": ["Carpenter", "Fisherman", "Soldier", "Farmer"],
+    "options": [
+      "Carpenter",
+      "Fisherman",
+      "Soldier",
+      "Farmer"
+    ],
     "answerIndex": 1,
     "hint": "Christ promised to make him a fisher of men."
   },
@@ -787,7 +1290,12 @@
     "month": 4,
     "day": 8,
     "question": "What is the name of the mountain where Elijah killed the false prophets?",
-    "options": ["Mount Sinai", "Mount Carmel", "Mount of Olives", "Mount Tabor"],
+    "options": [
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount of Olives",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "He challenged the prophets of Baal there."
   },
@@ -795,7 +1303,12 @@
     "month": 4,
     "day": 9,
     "question": "Who was healed of leprosy by washing in the Jordan River?",
-    "options": ["Abram", "Joshua", "Naaman the Syrian", "Saul of Tarsus"],
+    "options": [
+      "Abram",
+      "Joshua",
+      "Naaman the Syrian",
+      "Saul of Tarsus"
+    ],
     "answerIndex": 2,
     "hint": "A commander of a great army."
   },
@@ -803,7 +1316,12 @@
     "month": 4,
     "day": 10,
     "question": "What is the name of the village where Jesus raised Lazarus from the dead?",
-    "options": ["Cana", "Bethany", "Bethlehem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Bethany",
+      "Bethlehem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "It is the village of Lazarus's sisters, Mary and Martha."
   },
@@ -811,7 +1329,12 @@
     "month": 4,
     "day": 11,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -819,7 +1342,12 @@
     "month": 4,
     "day": 12,
     "question": "What was Jesus doing when He calmed the storm?",
-    "options": ["He was praying", "He was sleeping", "He was eating", "He was talking with the disciples"],
+    "options": [
+      "He was praying",
+      "He was sleeping",
+      "He was eating",
+      "He was talking with the disciples"
+    ],
     "answerIndex": 1,
     "hint": "The disciples complained about His sleeping."
   },
@@ -827,7 +1355,12 @@
     "month": 4,
     "day": 13,
     "question": "Which prophet was commanded by an angel to eat a scroll?",
-    "options": ["Ezekiel", "Isaiah", "Jeremiah", "Hosea"],
+    "options": [
+      "Ezekiel",
+      "Isaiah",
+      "Jeremiah",
+      "Hosea"
+    ],
     "answerIndex": 0,
     "hint": "The Old Testament prophet who saw the vision of the wheels."
   },
@@ -835,7 +1368,12 @@
     "month": 4,
     "day": 14,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -843,7 +1381,12 @@
     "month": 4,
     "day": 15,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -851,7 +1394,12 @@
     "month": 4,
     "day": 16,
     "question": "Who did God create from Adam's rib?",
-    "options": ["Abel", "Eve", "Cain", "Seth"],
+    "options": [
+      "Abel",
+      "Eve",
+      "Cain",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "The first woman."
   },
@@ -859,7 +1407,12 @@
     "month": 4,
     "day": 17,
     "question": "What was Jesus carrying when He was crucified?",
-    "options": ["The crown of thorns", "A shield", "A scepter", "The cross"],
+    "options": [
+      "The crown of thorns",
+      "A shield",
+      "A scepter",
+      "The cross"
+    ],
     "answerIndex": 3,
     "hint": "He bore our suffering on His back."
   },
@@ -867,7 +1420,12 @@
     "month": 4,
     "day": 18,
     "question": "What is the original language in which the New Testament was written?",
-    "options": ["Hebrew", "Greek", "Latin", "Aramaic"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Latin",
+      "Aramaic"
+    ],
     "answerIndex": 1,
     "hint": "The common language of the Roman Empire at that time."
   },
@@ -875,7 +1433,12 @@
     "month": 4,
     "day": 19,
     "question": "Who was described as having extreme wisdom in the Bible?",
-    "options": ["Abraham", "Moses", "Solomon", "David"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Son of David, and king of Israel."
   },
@@ -883,7 +1446,12 @@
     "month": 4,
     "day": 20,
     "question": "What happened to the sun and moon when Joshua son of Nun prayed?",
-    "options": ["They became dark", "They stood still", "Their color changed", "Their light increased"],
+    "options": [
+      "They became dark",
+      "They stood still",
+      "Their color changed",
+      "Their light increased"
+    ],
     "answerIndex": 1,
     "hint": "To extend the time of the battle."
   },
@@ -891,7 +1459,12 @@
     "month": 4,
     "day": 21,
     "question": "What is the first verse in the Bible?",
-    "options": ["In the beginning God created the heavens and the earth", "Let there be light", "In the beginning was the Word", "God said: you are not alone"],
+    "options": [
+      "In the beginning God created the heavens and the earth",
+      "Let there be light",
+      "In the beginning was the Word",
+      "God said: you are not alone"
+    ],
     "answerIndex": 0,
     "hint": "The opening verse of the Book of Genesis."
   },
@@ -899,7 +1472,12 @@
     "month": 4,
     "day": 22,
     "question": "Who said: 'For I have tasted the love of God'?",
-    "options": ["Peter", "Paul", "John", "Timothy"],
+    "options": [
+      "Peter",
+      "Paul",
+      "John",
+      "Timothy"
+    ],
     "answerIndex": 1,
     "hint": "His name was Saul before he became Paul."
   },
@@ -907,7 +1485,12 @@
     "month": 4,
     "day": 23,
     "question": "How many fish did Jesus use to feed the multitude?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "They were with five loaves of bread."
   },
@@ -915,7 +1498,12 @@
     "month": 4,
     "day": 24,
     "question": "Which prophet foretold the coming of Christ?",
-    "options": ["Jeremiah", "Daniel", "Isaiah", "Amos"],
+    "options": [
+      "Jeremiah",
+      "Daniel",
+      "Isaiah",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Known as 'the prophet of salvation.'"
   },
@@ -923,7 +1511,12 @@
     "month": 4,
     "day": 25,
     "question": "Which king tried to kill the child Jesus?",
-    "options": ["Herod", "Pilate", "Solomon", "David"],
+    "options": [
+      "Herod",
+      "Pilate",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "He ordered the killing of all male children in Bethlehem."
   },
@@ -931,7 +1524,12 @@
     "month": 4,
     "day": 26,
     "question": "What was Saint Luke's profession?",
-    "options": ["Fisherman", "Physician", "Teacher", "Carpenter"],
+    "options": [
+      "Fisherman",
+      "Physician",
+      "Teacher",
+      "Carpenter"
+    ],
     "answerIndex": 1,
     "hint": "One of the four Gospels and author of the Book of Acts."
   },
@@ -939,7 +1537,12 @@
     "month": 4,
     "day": 27,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -947,7 +1550,12 @@
     "month": 4,
     "day": 28,
     "question": "How many major prophets are there in the Old Testament?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaiah, Jeremiah, Ezekiel, Daniel."
   },
@@ -955,7 +1563,12 @@
     "month": 4,
     "day": 29,
     "question": "Who attempted to walk on water with Jesus?",
-    "options": ["John", "Peter", "James", "Thomas"],
+    "options": [
+      "John",
+      "Peter",
+      "James",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jesus said to him: 'O you of little faith.'"
   },
@@ -963,7 +1576,12 @@
     "month": 4,
     "day": 30,
     "question": "Which book of the New Testament does not explicitly mention the name of God?",
-    "options": ["The Epistle of Jude", "The Epistle of James", "The Book of Revelation", "The Epistle to the Philippians"],
+    "options": [
+      "The Epistle of Jude",
+      "The Epistle of James",
+      "The Book of Revelation",
+      "The Epistle to the Philippians"
+    ],
     "answerIndex": 0,
     "hint": "It speaks about the Church and believers."
   },
@@ -971,7 +1589,12 @@
     "month": 5,
     "day": 1,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["It is finished", "Father, forgive them", "My God, my God, why have you forsaken me?", "I thirst"],
+    "options": [
+      "It is finished",
+      "Father, forgive them",
+      "My God, my God, why have you forsaken me?",
+      "I thirst"
+    ],
     "answerIndex": 0,
     "hint": "The last words He spoke before giving up His spirit."
   },
@@ -979,7 +1602,12 @@
     "month": 5,
     "day": 2,
     "question": "On which day of creation did God create the sun, moon, and stars?",
-    "options": ["The first", "The third", "The fourth", "The sixth"],
+    "options": [
+      "The first",
+      "The third",
+      "The fourth",
+      "The sixth"
+    ],
     "answerIndex": 2,
     "hint": "The lights in the sky."
   },
@@ -987,7 +1615,12 @@
     "month": 5,
     "day": 3,
     "question": "Which king ordered the beheading of John the Baptist because of a dance?",
-    "options": ["Herod", "Nebuchadnezzar", "Ahab", "Solomon"],
+    "options": [
+      "Herod",
+      "Nebuchadnezzar",
+      "Ahab",
+      "Solomon"
+    ],
     "answerIndex": 0,
     "hint": "King of Galilee, who beheaded John the Baptist."
   },
@@ -995,7 +1628,12 @@
     "month": 5,
     "day": 4,
     "question": "What type of tree did Zacchaeus climb to see Jesus?",
-    "options": ["Olive tree", "Sycamore tree", "Fig tree", "Mulberry tree"],
+    "options": [
+      "Olive tree",
+      "Sycamore tree",
+      "Fig tree",
+      "Mulberry tree"
+    ],
     "answerIndex": 1,
     "hint": "He was short and ran ahead of Jesus."
   },
@@ -1003,7 +1641,12 @@
     "month": 5,
     "day": 5,
     "question": "Who was thrown into the fiery furnace?",
-    "options": ["Daniel", "Jeremiah", "Elijah", "Hananiah, Mishael, and Azariah"],
+    "options": [
+      "Daniel",
+      "Jeremiah",
+      "Elijah",
+      "Hananiah, Mishael, and Azariah"
+    ],
     "answerIndex": 3,
     "hint": "Not a hair on their heads was singed."
   },
@@ -1011,7 +1654,12 @@
     "month": 5,
     "day": 6,
     "question": "How many books are in the New Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "The New Testament begins with the Gospel of Matthew."
   },
@@ -1019,7 +1667,12 @@
     "month": 5,
     "day": 7,
     "question": "Who sent out a dove after the flood?",
-    "options": ["Abraham", "Moses", "Noah", "Adam"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Noah",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "He sent a bird to see if the waters had receded."
   },
@@ -1027,7 +1680,12 @@
     "month": 5,
     "day": 8,
     "question": "Which king authorized the building of the Temple?",
-    "options": ["David", "Saul", "Solomon", "Herod"],
+    "options": [
+      "David",
+      "Saul",
+      "Solomon",
+      "Herod"
+    ],
     "answerIndex": 2,
     "hint": "Son of David."
   },
@@ -1035,7 +1693,12 @@
     "month": 5,
     "day": 9,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Hebrew", "Greek", "Aramaic", "Latin"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Aramaic",
+      "Latin"
+    ],
     "answerIndex": 0,
     "hint": "The ancient language of the Jews."
   },
@@ -1043,7 +1706,12 @@
     "month": 5,
     "day": 10,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -1051,7 +1719,12 @@
     "month": 5,
     "day": 11,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -1059,7 +1732,12 @@
     "month": 5,
     "day": 12,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -1067,7 +1745,12 @@
     "month": 5,
     "day": 13,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -1075,7 +1758,12 @@
     "month": 5,
     "day": 14,
     "question": "Who was the first human created by God?",
-    "options": ["Noah", "Adam", "Abraham", "Moses"],
+    "options": [
+      "Noah",
+      "Adam",
+      "Abraham",
+      "Moses"
+    ],
     "answerIndex": 1,
     "hint": "Our first father in the Book of Genesis."
   },
@@ -1083,7 +1771,12 @@
     "month": 5,
     "day": 15,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -1091,7 +1784,12 @@
     "month": 5,
     "day": 16,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -1099,7 +1797,12 @@
     "month": 5,
     "day": 17,
     "question": "Which prophet was swallowed by a great fish?",
-    "options": ["Elijah", "Isaiah", "Jonah", "Daniel"],
+    "options": [
+      "Elijah",
+      "Isaiah",
+      "Jonah",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "His story is well known in the Old Testament."
   },
@@ -1107,7 +1810,12 @@
     "month": 5,
     "day": 18,
     "question": "Which sea did Moses part?",
-    "options": ["The Dead Sea", "The Red Sea", "The Sea of Galilee", "The Mediterranean Sea"],
+    "options": [
+      "The Dead Sea",
+      "The Red Sea",
+      "The Sea of Galilee",
+      "The Mediterranean Sea"
+    ],
     "answerIndex": 1,
     "hint": "This miracle occurred during the Exodus of the Israelites from Egypt."
   },
@@ -1115,7 +1823,12 @@
     "month": 5,
     "day": 19,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -1123,7 +1836,12 @@
     "month": 5,
     "day": 20,
     "question": "What was the name of the tree that Adam and Eve ate from in the Garden of Eden?",
-    "options": ["The Tree of Life", "The Fig Tree", "The Tree of Knowledge of Good and Evil", "The Olive Tree"],
+    "options": [
+      "The Tree of Life",
+      "The Fig Tree",
+      "The Tree of Knowledge of Good and Evil",
+      "The Olive Tree"
+    ],
     "answerIndex": 2,
     "hint": "The forbidden fruit."
   },
@@ -1131,7 +1849,12 @@
     "month": 5,
     "day": 21,
     "question": "Who built the ark before the flood?",
-    "options": ["Abraham", "Joseph", "Moses", "Noah"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moses",
+      "Noah"
+    ],
     "answerIndex": 3,
     "hint": "He saved his family and two of every animal."
   },
@@ -1139,7 +1862,12 @@
     "month": 5,
     "day": 22,
     "question": "Which prophet was thrown into the lions' den?",
-    "options": ["Jeremiah", "Ezekiel", "Daniel", "Jonah"],
+    "options": [
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel",
+      "Jonah"
+    ],
     "answerIndex": 2,
     "hint": "He prayed three times a day."
   },
@@ -1147,7 +1875,12 @@
     "month": 5,
     "day": 23,
     "question": "What was the first miracle performed by Jesus?",
-    "options": ["Raising Lazarus", "Feeding the multitude", "Turning water into wine", "Healing the blind man"],
+    "options": [
+      "Raising Lazarus",
+      "Feeding the multitude",
+      "Turning water into wine",
+      "Healing the blind man"
+    ],
     "answerIndex": 2,
     "hint": "It took place at the wedding in Cana of Galilee."
   },
@@ -1155,7 +1888,12 @@
     "month": 5,
     "day": 24,
     "question": "Which shepherd became king of Israel?",
-    "options": ["Saul", "Joseph", "Solomon", "David"],
+    "options": [
+      "Saul",
+      "Joseph",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "The one who killed Goliath."
   },
@@ -1163,7 +1901,12 @@
     "month": 5,
     "day": 25,
     "question": "How many books are in the Old Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "The Bible consists of 46 books in the Old Testament and 27 in the New Testament."
   },
@@ -1171,7 +1914,12 @@
     "month": 5,
     "day": 26,
     "question": "Who sold his birthright for a meal of lentils?",
-    "options": ["Jacob", "Joseph", "Esau", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Esau",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Jacob's twin brother."
   },
@@ -1179,7 +1927,12 @@
     "month": 5,
     "day": 27,
     "question": "Which prophet ascended to heaven in a chariot of fire?",
-    "options": ["Elisha", "Elijah", "Amos", "Jeremiah"],
+    "options": [
+      "Elisha",
+      "Elijah",
+      "Amos",
+      "Jeremiah"
+    ],
     "answerIndex": 1,
     "hint": "His student was Elisha."
   },
@@ -1187,7 +1940,12 @@
     "month": 5,
     "day": 28,
     "question": "What was the name of the barren woman who gave birth to the prophet Samuel?",
-    "options": ["Sarah", "Rebekah", "Hannah", "Mary"],
+    "options": [
+      "Sarah",
+      "Rebekah",
+      "Hannah",
+      "Mary"
+    ],
     "answerIndex": 2,
     "hint": "She prayed in the temple and dedicated her son to God."
   },
@@ -1195,7 +1953,12 @@
     "month": 5,
     "day": 29,
     "question": "What was the first thing God said in the Bible?",
-    "options": ["Let there be light", "Let there be Adam", "Let there be a firmament", "Let the waters gather"],
+    "options": [
+      "Let there be light",
+      "Let there be Adam",
+      "Let there be a firmament",
+      "Let the waters gather"
+    ],
     "answerIndex": 0,
     "hint": "On the first day of creation."
   },
@@ -1203,7 +1966,12 @@
     "month": 5,
     "day": 30,
     "question": "What is the name of the mountain where Moses received the Ten Commandments?",
-    "options": ["Mount of Olives", "Mount Sinai", "Mount Carmel", "Mount Tabor"],
+    "options": [
+      "Mount of Olives",
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "The mountain of the commandments."
   },
@@ -1211,7 +1979,12 @@
     "month": 5,
     "day": 31,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["My God, my God, why have you forsaken me?", "Father, forgive them", "It is finished", "I thirst"],
+    "options": [
+      "My God, my God, why have you forsaken me?",
+      "Father, forgive them",
+      "It is finished",
+      "I thirst"
+    ],
     "answerIndex": 2,
     "hint": "Before He gave up His spirit."
   },
@@ -1219,7 +1992,12 @@
     "month": 6,
     "day": 1,
     "question": "Which disciple doubted the resurrection of Christ until he saw the wounds?",
-    "options": ["Peter", "Thomas", "Matthew", "Judas"],
+    "options": [
+      "Peter",
+      "Thomas",
+      "Matthew",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Known as 'Doubting Thomas.'"
   },
@@ -1227,7 +2005,12 @@
     "month": 6,
     "day": 2,
     "question": "On which day of creation did God create mankind?",
-    "options": ["The fourth", "The fifth", "The sixth", "The seventh"],
+    "options": [
+      "The fourth",
+      "The fifth",
+      "The sixth",
+      "The seventh"
+    ],
     "answerIndex": 2,
     "hint": "Before the day of rest."
   },
@@ -1235,7 +2018,12 @@
     "month": 6,
     "day": 3,
     "question": "Which ruler ordered the massacre of the children of Bethlehem?",
-    "options": ["Herod", "Pontius Pilate", "Caiaphas", "Caesar"],
+    "options": [
+      "Herod",
+      "Pontius Pilate",
+      "Caiaphas",
+      "Caesar"
+    ],
     "answerIndex": 0,
     "hint": "He feared that Christ would replace him as king."
   },
@@ -1243,7 +2031,12 @@
     "month": 6,
     "day": 4,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -1251,7 +2044,12 @@
     "month": 6,
     "day": 5,
     "question": "Who was the first martyr in Christianity?",
-    "options": ["Peter", "Paul", "Stephen", "John the Baptist"],
+    "options": [
+      "Peter",
+      "Paul",
+      "Stephen",
+      "John the Baptist"
+    ],
     "answerIndex": 2,
     "hint": "He was stoned to death."
   },
@@ -1259,7 +2057,12 @@
     "month": 6,
     "day": 6,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Greek", "Aramaic", "Hebrew", "Latin"],
+    "options": [
+      "Greek",
+      "Aramaic",
+      "Hebrew",
+      "Latin"
+    ],
     "answerIndex": 2,
     "hint": "The ancient language of the Jews."
   },
@@ -1267,7 +2070,12 @@
     "month": 6,
     "day": 7,
     "question": "What was the Apostle Peter's occupation before following Christ?",
-    "options": ["Carpenter", "Fisherman", "Soldier", "Farmer"],
+    "options": [
+      "Carpenter",
+      "Fisherman",
+      "Soldier",
+      "Farmer"
+    ],
     "answerIndex": 1,
     "hint": "Christ promised to make him a fisher of men."
   },
@@ -1275,7 +2083,12 @@
     "month": 6,
     "day": 8,
     "question": "What is the name of the mountain where Elijah killed the false prophets?",
-    "options": ["Mount Sinai", "Mount Carmel", "Mount of Olives", "Mount Tabor"],
+    "options": [
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount of Olives",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "He challenged the prophets of Baal there."
   },
@@ -1283,7 +2096,12 @@
     "month": 6,
     "day": 9,
     "question": "Who was healed of leprosy by washing in the Jordan River?",
-    "options": ["Abram", "Joshua", "Naaman the Syrian", "Saul of Tarsus"],
+    "options": [
+      "Abram",
+      "Joshua",
+      "Naaman the Syrian",
+      "Saul of Tarsus"
+    ],
     "answerIndex": 2,
     "hint": "A commander of a great army."
   },
@@ -1291,7 +2109,12 @@
     "month": 6,
     "day": 10,
     "question": "What is the name of the village where Jesus raised Lazarus from the dead?",
-    "options": ["Cana", "Bethany", "Bethlehem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Bethany",
+      "Bethlehem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "It is the village of Lazarus's sisters, Mary and Martha."
   },
@@ -1299,7 +2122,12 @@
     "month": 6,
     "day": 11,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -1307,7 +2135,12 @@
     "month": 6,
     "day": 12,
     "question": "What was Jesus doing when He calmed the storm?",
-    "options": ["He was praying", "He was sleeping", "He was eating", "He was talking with the disciples"],
+    "options": [
+      "He was praying",
+      "He was sleeping",
+      "He was eating",
+      "He was talking with the disciples"
+    ],
     "answerIndex": 1,
     "hint": "The disciples complained about His sleeping."
   },
@@ -1315,7 +2148,12 @@
     "month": 6,
     "day": 13,
     "question": "Which prophet was commanded by an angel to eat a scroll?",
-    "options": ["Ezekiel", "Isaiah", "Jeremiah", "Hosea"],
+    "options": [
+      "Ezekiel",
+      "Isaiah",
+      "Jeremiah",
+      "Hosea"
+    ],
     "answerIndex": 0,
     "hint": "The Old Testament prophet who saw the vision of the wheels."
   },
@@ -1323,7 +2161,12 @@
     "month": 6,
     "day": 14,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -1331,7 +2174,12 @@
     "month": 6,
     "day": 15,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -1339,7 +2187,12 @@
     "month": 6,
     "day": 16,
     "question": "Who did God create from Adam's rib?",
-    "options": ["Abel", "Eve", "Cain", "Seth"],
+    "options": [
+      "Abel",
+      "Eve",
+      "Cain",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "The first woman."
   },
@@ -1347,7 +2200,12 @@
     "month": 6,
     "day": 17,
     "question": "What was Jesus carrying when He was crucified?",
-    "options": ["The crown of thorns", "A shield", "A scepter", "The cross"],
+    "options": [
+      "The crown of thorns",
+      "A shield",
+      "A scepter",
+      "The cross"
+    ],
     "answerIndex": 3,
     "hint": "He bore our suffering on His back."
   },
@@ -1355,7 +2213,12 @@
     "month": 6,
     "day": 18,
     "question": "What is the original language in which the New Testament was written?",
-    "options": ["Hebrew", "Greek", "Latin", "Aramaic"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Latin",
+      "Aramaic"
+    ],
     "answerIndex": 1,
     "hint": "The common language of the Roman Empire at that time."
   },
@@ -1363,7 +2226,12 @@
     "month": 6,
     "day": 19,
     "question": "Who was described as having extreme wisdom in the Bible?",
-    "options": ["Abraham", "Moses", "Solomon", "David"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Son of David, and king of Israel."
   },
@@ -1371,7 +2239,12 @@
     "month": 6,
     "day": 20,
     "question": "What happened to the sun and moon when Joshua son of Nun prayed?",
-    "options": ["They became dark", "They stood still", "Their color changed", "Their light increased"],
+    "options": [
+      "They became dark",
+      "They stood still",
+      "Their color changed",
+      "Their light increased"
+    ],
     "answerIndex": 1,
     "hint": "To extend the time of the battle."
   },
@@ -1379,7 +2252,12 @@
     "month": 6,
     "day": 21,
     "question": "What is the first verse in the Bible?",
-    "options": ["In the beginning God created the heavens and the earth", "Let there be light", "In the beginning was the Word", "God said: you are not alone"],
+    "options": [
+      "In the beginning God created the heavens and the earth",
+      "Let there be light",
+      "In the beginning was the Word",
+      "God said: you are not alone"
+    ],
     "answerIndex": 0,
     "hint": "The opening verse of the Book of Genesis."
   },
@@ -1387,7 +2265,12 @@
     "month": 6,
     "day": 22,
     "question": "Who said: 'For I have tasted the love of God'?",
-    "options": ["Peter", "Paul", "John", "Timothy"],
+    "options": [
+      "Peter",
+      "Paul",
+      "John",
+      "Timothy"
+    ],
     "answerIndex": 1,
     "hint": "His name was Saul before he became Paul."
   },
@@ -1395,7 +2278,12 @@
     "month": 6,
     "day": 23,
     "question": "How many fish did Jesus use to feed the multitude?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "They were with five loaves of bread."
   },
@@ -1403,7 +2291,12 @@
     "month": 6,
     "day": 24,
     "question": "Which prophet foretold the coming of Christ?",
-    "options": ["Jeremiah", "Daniel", "Isaiah", "Amos"],
+    "options": [
+      "Jeremiah",
+      "Daniel",
+      "Isaiah",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Known as 'the prophet of salvation.'"
   },
@@ -1411,7 +2304,12 @@
     "month": 6,
     "day": 25,
     "question": "Which king tried to kill the child Jesus?",
-    "options": ["Herod", "Pilate", "Solomon", "David"],
+    "options": [
+      "Herod",
+      "Pilate",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "He ordered the killing of all male children in Bethlehem."
   },
@@ -1419,7 +2317,12 @@
     "month": 6,
     "day": 26,
     "question": "What was Saint Luke's profession?",
-    "options": ["Fisherman", "Physician", "Teacher", "Carpenter"],
+    "options": [
+      "Fisherman",
+      "Physician",
+      "Teacher",
+      "Carpenter"
+    ],
     "answerIndex": 1,
     "hint": "One of the four Gospels and author of the Book of Acts."
   },
@@ -1427,7 +2330,12 @@
     "month": 6,
     "day": 27,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -1435,7 +2343,12 @@
     "month": 6,
     "day": 28,
     "question": "How many major prophets are there in the Old Testament?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaiah, Jeremiah, Ezekiel, Daniel."
   },
@@ -1443,7 +2356,12 @@
     "month": 6,
     "day": 29,
     "question": "Who attempted to walk on water with Jesus?",
-    "options": ["John", "Peter", "James", "Thomas"],
+    "options": [
+      "John",
+      "Peter",
+      "James",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jesus said to him: 'O you of little faith.'"
   },
@@ -1451,7 +2369,12 @@
     "month": 6,
     "day": 30,
     "question": "Which book of the New Testament does not explicitly mention the name of God?",
-    "options": ["The Epistle of Jude", "The Epistle of James", "The Book of Revelation", "The Epistle to the Philippians"],
+    "options": [
+      "The Epistle of Jude",
+      "The Epistle of James",
+      "The Book of Revelation",
+      "The Epistle to the Philippians"
+    ],
     "answerIndex": 0,
     "hint": "It speaks about the Church and believers."
   },
@@ -1459,7 +2382,12 @@
     "month": 7,
     "day": 1,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["It is finished", "Father, forgive them", "My God, my God, why have you forsaken me?", "I thirst"],
+    "options": [
+      "It is finished",
+      "Father, forgive them",
+      "My God, my God, why have you forsaken me?",
+      "I thirst"
+    ],
     "answerIndex": 0,
     "hint": "The last words He spoke before giving up His spirit."
   },
@@ -1467,7 +2395,12 @@
     "month": 7,
     "day": 2,
     "question": "On which day of creation did God create the sun, moon, and stars?",
-    "options": ["The first", "The third", "The fourth", "The sixth"],
+    "options": [
+      "The first",
+      "The third",
+      "The fourth",
+      "The sixth"
+    ],
     "answerIndex": 2,
     "hint": "The lights in the sky."
   },
@@ -1475,7 +2408,12 @@
     "month": 7,
     "day": 3,
     "question": "Which king ordered the beheading of John the Baptist because of a dance?",
-    "options": ["Herod", "Nebuchadnezzar", "Ahab", "Solomon"],
+    "options": [
+      "Herod",
+      "Nebuchadnezzar",
+      "Ahab",
+      "Solomon"
+    ],
     "answerIndex": 0,
     "hint": "King of Galilee, who beheaded John the Baptist."
   },
@@ -1483,7 +2421,12 @@
     "month": 7,
     "day": 4,
     "question": "What type of tree did Zacchaeus climb to see Jesus?",
-    "options": ["Olive tree", "Sycamore tree", "Fig tree", "Mulberry tree"],
+    "options": [
+      "Olive tree",
+      "Sycamore tree",
+      "Fig tree",
+      "Mulberry tree"
+    ],
     "answerIndex": 1,
     "hint": "He was short and ran ahead of Jesus."
   },
@@ -1491,7 +2434,12 @@
     "month": 7,
     "day": 5,
     "question": "Who was thrown into the fiery furnace?",
-    "options": ["Daniel", "Jeremiah", "Elijah", "Hananiah, Mishael, and Azariah"],
+    "options": [
+      "Daniel",
+      "Jeremiah",
+      "Elijah",
+      "Hananiah, Mishael, and Azariah"
+    ],
     "answerIndex": 3,
     "hint": "Not a hair on their heads was singed."
   },
@@ -1499,7 +2447,12 @@
     "month": 7,
     "day": 6,
     "question": "How many books are in the New Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "The New Testament begins with the Gospel of Matthew."
   },
@@ -1507,7 +2460,12 @@
     "month": 7,
     "day": 7,
     "question": "Who sent out a dove after the flood?",
-    "options": ["Abraham", "Moses", "Noah", "Adam"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Noah",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "He sent a bird to see if the waters had receded."
   },
@@ -1515,7 +2473,12 @@
     "month": 7,
     "day": 8,
     "question": "Which king authorized the building of the Temple?",
-    "options": ["David", "Saul", "Solomon", "Herod"],
+    "options": [
+      "David",
+      "Saul",
+      "Solomon",
+      "Herod"
+    ],
     "answerIndex": 2,
     "hint": "Son of David."
   },
@@ -1523,7 +2486,12 @@
     "month": 7,
     "day": 9,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Hebrew", "Greek", "Aramaic", "Latin"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Aramaic",
+      "Latin"
+    ],
     "answerIndex": 0,
     "hint": "The ancient language of the Jews."
   },
@@ -1531,7 +2499,12 @@
     "month": 7,
     "day": 10,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -1539,7 +2512,12 @@
     "month": 7,
     "day": 11,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -1547,7 +2525,12 @@
     "month": 7,
     "day": 12,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -1555,7 +2538,12 @@
     "month": 7,
     "day": 13,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -1563,7 +2551,12 @@
     "month": 7,
     "day": 14,
     "question": "Who was the first human created by God?",
-    "options": ["Noah", "Adam", "Abraham", "Moses"],
+    "options": [
+      "Noah",
+      "Adam",
+      "Abraham",
+      "Moses"
+    ],
     "answerIndex": 1,
     "hint": "Our first father in the Book of Genesis."
   },
@@ -1571,7 +2564,12 @@
     "month": 7,
     "day": 15,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -1579,7 +2577,12 @@
     "month": 7,
     "day": 16,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -1587,7 +2590,12 @@
     "month": 7,
     "day": 17,
     "question": "Which prophet was swallowed by a great fish?",
-    "options": ["Elijah", "Isaiah", "Jonah", "Daniel"],
+    "options": [
+      "Elijah",
+      "Isaiah",
+      "Jonah",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "His story is well known in the Old Testament."
   },
@@ -1595,7 +2603,12 @@
     "month": 7,
     "day": 18,
     "question": "Which sea did Moses part?",
-    "options": ["The Dead Sea", "The Red Sea", "The Sea of Galilee", "The Mediterranean Sea"],
+    "options": [
+      "The Dead Sea",
+      "The Red Sea",
+      "The Sea of Galilee",
+      "The Mediterranean Sea"
+    ],
     "answerIndex": 1,
     "hint": "This miracle occurred during the Exodus of the Israelites from Egypt."
   },
@@ -1603,7 +2616,12 @@
     "month": 7,
     "day": 19,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -1611,7 +2629,12 @@
     "month": 7,
     "day": 20,
     "question": "What was the name of the tree that Adam and Eve ate from in the Garden of Eden?",
-    "options": ["The Tree of Life", "The Fig Tree", "The Tree of Knowledge of Good and Evil", "The Olive Tree"],
+    "options": [
+      "The Tree of Life",
+      "The Fig Tree",
+      "The Tree of Knowledge of Good and Evil",
+      "The Olive Tree"
+    ],
     "answerIndex": 2,
     "hint": "The forbidden fruit."
   },
@@ -1619,7 +2642,12 @@
     "month": 7,
     "day": 21,
     "question": "Who built the ark before the flood?",
-    "options": ["Abraham", "Joseph", "Moses", "Noah"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moses",
+      "Noah"
+    ],
     "answerIndex": 3,
     "hint": "He saved his family and two of every animal."
   },
@@ -1627,7 +2655,12 @@
     "month": 7,
     "day": 22,
     "question": "Which prophet was thrown into the lions' den?",
-    "options": ["Jeremiah", "Ezekiel", "Daniel", "Jonah"],
+    "options": [
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel",
+      "Jonah"
+    ],
     "answerIndex": 2,
     "hint": "He prayed three times a day."
   },
@@ -1635,7 +2668,12 @@
     "month": 7,
     "day": 23,
     "question": "What was the first miracle performed by Jesus?",
-    "options": ["Raising Lazarus", "Feeding the multitude", "Turning water into wine", "Healing the blind man"],
+    "options": [
+      "Raising Lazarus",
+      "Feeding the multitude",
+      "Turning water into wine",
+      "Healing the blind man"
+    ],
     "answerIndex": 2,
     "hint": "It took place at the wedding in Cana of Galilee."
   },
@@ -1643,7 +2681,12 @@
     "month": 7,
     "day": 24,
     "question": "Which shepherd became king of Israel?",
-    "options": ["Saul", "Joseph", "Solomon", "David"],
+    "options": [
+      "Saul",
+      "Joseph",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "The one who killed Goliath."
   },
@@ -1651,7 +2694,12 @@
     "month": 7,
     "day": 25,
     "question": "How many books are in the Old Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "The Bible consists of 46 books in the Old Testament and 27 in the New Testament."
   },
@@ -1659,7 +2707,12 @@
     "month": 7,
     "day": 26,
     "question": "Who sold his birthright for a meal of lentils?",
-    "options": ["Jacob", "Joseph", "Esau", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Esau",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Jacob's twin brother."
   },
@@ -1667,7 +2720,12 @@
     "month": 7,
     "day": 27,
     "question": "Which prophet ascended to heaven in a chariot of fire?",
-    "options": ["Elisha", "Elijah", "Amos", "Jeremiah"],
+    "options": [
+      "Elisha",
+      "Elijah",
+      "Amos",
+      "Jeremiah"
+    ],
     "answerIndex": 1,
     "hint": "His student was Elisha."
   },
@@ -1675,7 +2733,12 @@
     "month": 7,
     "day": 28,
     "question": "What was the name of the barren woman who gave birth to the prophet Samuel?",
-    "options": ["Sarah", "Rebekah", "Hannah", "Mary"],
+    "options": [
+      "Sarah",
+      "Rebekah",
+      "Hannah",
+      "Mary"
+    ],
     "answerIndex": 2,
     "hint": "She prayed in the temple and dedicated her son to God."
   },
@@ -1683,7 +2746,12 @@
     "month": 7,
     "day": 29,
     "question": "What was the first thing God said in the Bible?",
-    "options": ["Let there be light", "Let there be Adam", "Let there be a firmament", "Let the waters gather"],
+    "options": [
+      "Let there be light",
+      "Let there be Adam",
+      "Let there be a firmament",
+      "Let the waters gather"
+    ],
     "answerIndex": 0,
     "hint": "On the first day of creation."
   },
@@ -1691,7 +2759,12 @@
     "month": 7,
     "day": 30,
     "question": "What is the name of the mountain where Moses received the Ten Commandments?",
-    "options": ["Mount of Olives", "Mount Sinai", "Mount Carmel", "Mount Tabor"],
+    "options": [
+      "Mount of Olives",
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "The mountain of the commandments."
   },
@@ -1699,7 +2772,12 @@
     "month": 7,
     "day": 31,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["My God, my God, why have you forsaken me?", "Father, forgive them", "It is finished", "I thirst"],
+    "options": [
+      "My God, my God, why have you forsaken me?",
+      "Father, forgive them",
+      "It is finished",
+      "I thirst"
+    ],
     "answerIndex": 2,
     "hint": "Before He gave up His spirit."
   },
@@ -1707,7 +2785,12 @@
     "month": 8,
     "day": 1,
     "question": "Which disciple doubted the resurrection of Christ until he saw the wounds?",
-    "options": ["Peter", "Thomas", "Matthew", "Judas"],
+    "options": [
+      "Peter",
+      "Thomas",
+      "Matthew",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Known as 'Doubting Thomas.'"
   },
@@ -1715,7 +2798,12 @@
     "month": 8,
     "day": 2,
     "question": "On which day of creation did God create mankind?",
-    "options": ["The fourth", "The fifth", "The sixth", "The seventh"],
+    "options": [
+      "The fourth",
+      "The fifth",
+      "The sixth",
+      "The seventh"
+    ],
     "answerIndex": 2,
     "hint": "Before the day of rest."
   },
@@ -1723,7 +2811,12 @@
     "month": 8,
     "day": 3,
     "question": "Which ruler ordered the massacre of the children of Bethlehem?",
-    "options": ["Herod", "Pontius Pilate", "Caiaphas", "Caesar"],
+    "options": [
+      "Herod",
+      "Pontius Pilate",
+      "Caiaphas",
+      "Caesar"
+    ],
     "answerIndex": 0,
     "hint": "He feared that Christ would replace him as king."
   },
@@ -1731,7 +2824,12 @@
     "month": 8,
     "day": 4,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -1739,7 +2837,12 @@
     "month": 8,
     "day": 5,
     "question": "Who was the first martyr in Christianity?",
-    "options": ["Peter", "Paul", "Stephen", "John the Baptist"],
+    "options": [
+      "Peter",
+      "Paul",
+      "Stephen",
+      "John the Baptist"
+    ],
     "answerIndex": 2,
     "hint": "He was stoned to death."
   },
@@ -1747,7 +2850,12 @@
     "month": 8,
     "day": 6,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Greek", "Aramaic", "Hebrew", "Latin"],
+    "options": [
+      "Greek",
+      "Aramaic",
+      "Hebrew",
+      "Latin"
+    ],
     "answerIndex": 2,
     "hint": "The ancient language of the Jews."
   },
@@ -1755,7 +2863,12 @@
     "month": 8,
     "day": 7,
     "question": "What was the Apostle Peter's occupation before following Christ?",
-    "options": ["Carpenter", "Fisherman", "Soldier", "Farmer"],
+    "options": [
+      "Carpenter",
+      "Fisherman",
+      "Soldier",
+      "Farmer"
+    ],
     "answerIndex": 1,
     "hint": "Christ promised to make him a fisher of men."
   },
@@ -1763,7 +2876,12 @@
     "month": 8,
     "day": 8,
     "question": "What is the name of the mountain where Elijah killed the false prophets?",
-    "options": ["Mount Sinai", "Mount Carmel", "Mount of Olives", "Mount Tabor"],
+    "options": [
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount of Olives",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "He challenged the prophets of Baal there."
   },
@@ -1771,7 +2889,12 @@
     "month": 8,
     "day": 9,
     "question": "Who was healed of leprosy by washing in the Jordan River?",
-    "options": ["Abram", "Joshua", "Naaman the Syrian", "Saul of Tarsus"],
+    "options": [
+      "Abram",
+      "Joshua",
+      "Naaman the Syrian",
+      "Saul of Tarsus"
+    ],
     "answerIndex": 2,
     "hint": "A commander of a great army."
   },
@@ -1779,7 +2902,12 @@
     "month": 8,
     "day": 10,
     "question": "What is the name of the village where Jesus raised Lazarus from the dead?",
-    "options": ["Cana", "Bethany", "Bethlehem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Bethany",
+      "Bethlehem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "It is the village of Lazarus's sisters, Mary and Martha."
   },
@@ -1787,7 +2915,12 @@
     "month": 8,
     "day": 11,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -1795,7 +2928,12 @@
     "month": 8,
     "day": 12,
     "question": "What was Jesus doing when He calmed the storm?",
-    "options": ["He was praying", "He was sleeping", "He was eating", "He was talking with the disciples"],
+    "options": [
+      "He was praying",
+      "He was sleeping",
+      "He was eating",
+      "He was talking with the disciples"
+    ],
     "answerIndex": 1,
     "hint": "The disciples complained about His sleeping."
   },
@@ -1803,7 +2941,12 @@
     "month": 8,
     "day": 13,
     "question": "Which prophet was commanded by an angel to eat a scroll?",
-    "options": ["Ezekiel", "Isaiah", "Jeremiah", "Hosea"],
+    "options": [
+      "Ezekiel",
+      "Isaiah",
+      "Jeremiah",
+      "Hosea"
+    ],
     "answerIndex": 0,
     "hint": "The Old Testament prophet who saw the vision of the wheels."
   },
@@ -1811,7 +2954,12 @@
     "month": 8,
     "day": 14,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -1819,7 +2967,12 @@
     "month": 8,
     "day": 15,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -1827,7 +2980,12 @@
     "month": 8,
     "day": 16,
     "question": "Who did God create from Adam's rib?",
-    "options": ["Abel", "Eve", "Cain", "Seth"],
+    "options": [
+      "Abel",
+      "Eve",
+      "Cain",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "The first woman."
   },
@@ -1835,7 +2993,12 @@
     "month": 8,
     "day": 17,
     "question": "What was Jesus carrying when He was crucified?",
-    "options": ["The crown of thorns", "A shield", "A scepter", "The cross"],
+    "options": [
+      "The crown of thorns",
+      "A shield",
+      "A scepter",
+      "The cross"
+    ],
     "answerIndex": 3,
     "hint": "He bore our suffering on His back."
   },
@@ -1843,7 +3006,12 @@
     "month": 8,
     "day": 18,
     "question": "What is the original language in which the New Testament was written?",
-    "options": ["Hebrew", "Greek", "Latin", "Aramaic"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Latin",
+      "Aramaic"
+    ],
     "answerIndex": 1,
     "hint": "The common language of the Roman Empire at that time."
   },
@@ -1851,7 +3019,12 @@
     "month": 8,
     "day": 19,
     "question": "Who was described as having extreme wisdom in the Bible?",
-    "options": ["Abraham", "Moses", "Solomon", "David"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Son of David, and king of Israel."
   },
@@ -1859,7 +3032,12 @@
     "month": 8,
     "day": 20,
     "question": "What happened to the sun and moon when Joshua son of Nun prayed?",
-    "options": ["They became dark", "They stood still", "Their color changed", "Their light increased"],
+    "options": [
+      "They became dark",
+      "They stood still",
+      "Their color changed",
+      "Their light increased"
+    ],
     "answerIndex": 1,
     "hint": "To extend the time of the battle."
   },
@@ -1867,7 +3045,12 @@
     "month": 8,
     "day": 21,
     "question": "What is the first verse in the Bible?",
-    "options": ["In the beginning God created the heavens and the earth", "Let there be light", "In the beginning was the Word", "God said: you are not alone"],
+    "options": [
+      "In the beginning God created the heavens and the earth",
+      "Let there be light",
+      "In the beginning was the Word",
+      "God said: you are not alone"
+    ],
     "answerIndex": 0,
     "hint": "The opening verse of the Book of Genesis."
   },
@@ -1875,7 +3058,12 @@
     "month": 8,
     "day": 22,
     "question": "Who said: 'For I have tasted the love of God'?",
-    "options": ["Peter", "Paul", "John", "Timothy"],
+    "options": [
+      "Peter",
+      "Paul",
+      "John",
+      "Timothy"
+    ],
     "answerIndex": 1,
     "hint": "His name was Saul before he became Paul."
   },
@@ -1883,7 +3071,12 @@
     "month": 8,
     "day": 23,
     "question": "How many fish did Jesus use to feed the multitude?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "They were with five loaves of bread."
   },
@@ -1891,7 +3084,12 @@
     "month": 8,
     "day": 24,
     "question": "Which prophet foretold the coming of Christ?",
-    "options": ["Jeremiah", "Daniel", "Isaiah", "Amos"],
+    "options": [
+      "Jeremiah",
+      "Daniel",
+      "Isaiah",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Known as 'the prophet of salvation.'"
   },
@@ -1899,7 +3097,12 @@
     "month": 8,
     "day": 25,
     "question": "Which king tried to kill the child Jesus?",
-    "options": ["Herod", "Pilate", "Solomon", "David"],
+    "options": [
+      "Herod",
+      "Pilate",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "He ordered the killing of all male children in Bethlehem."
   },
@@ -1907,7 +3110,12 @@
     "month": 8,
     "day": 26,
     "question": "What was Saint Luke's profession?",
-    "options": ["Fisherman", "Physician", "Teacher", "Carpenter"],
+    "options": [
+      "Fisherman",
+      "Physician",
+      "Teacher",
+      "Carpenter"
+    ],
     "answerIndex": 1,
     "hint": "One of the four Gospels and author of the Book of Acts."
   },
@@ -1915,7 +3123,12 @@
     "month": 8,
     "day": 27,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -1923,7 +3136,12 @@
     "month": 8,
     "day": 28,
     "question": "How many major prophets are there in the Old Testament?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaiah, Jeremiah, Ezekiel, Daniel."
   },
@@ -1931,7 +3149,12 @@
     "month": 8,
     "day": 29,
     "question": "Who attempted to walk on water with Jesus?",
-    "options": ["John", "Peter", "James", "Thomas"],
+    "options": [
+      "John",
+      "Peter",
+      "James",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jesus said to him: 'O you of little faith.'"
   },
@@ -1939,7 +3162,12 @@
     "month": 8,
     "day": 30,
     "question": "Which book of the New Testament does not explicitly mention the name of God?",
-    "options": ["The Epistle of Jude", "The Epistle of James", "The Book of Revelation", "The Epistle to the Philippians"],
+    "options": [
+      "The Epistle of Jude",
+      "The Epistle of James",
+      "The Book of Revelation",
+      "The Epistle to the Philippians"
+    ],
     "answerIndex": 0,
     "hint": "It speaks about the Church and believers."
   },
@@ -1947,7 +3175,12 @@
     "month": 8,
     "day": 31,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["It is finished", "Father, forgive them", "My God, my God, why have you forsaken me?", "I thirst"],
+    "options": [
+      "It is finished",
+      "Father, forgive them",
+      "My God, my God, why have you forsaken me?",
+      "I thirst"
+    ],
     "answerIndex": 0,
     "hint": "The last words He spoke before giving up His spirit."
   },
@@ -1955,7 +3188,12 @@
     "month": 9,
     "day": 1,
     "question": "On which day of creation did God create the sun, moon, and stars?",
-    "options": ["The first", "The third", "The fourth", "The sixth"],
+    "options": [
+      "The first",
+      "The third",
+      "The fourth",
+      "The sixth"
+    ],
     "answerIndex": 2,
     "hint": "The lights in the sky."
   },
@@ -1963,7 +3201,12 @@
     "month": 9,
     "day": 2,
     "question": "Which king ordered the beheading of John the Baptist because of a dance?",
-    "options": ["Herod", "Nebuchadnezzar", "Ahab", "Solomon"],
+    "options": [
+      "Herod",
+      "Nebuchadnezzar",
+      "Ahab",
+      "Solomon"
+    ],
     "answerIndex": 0,
     "hint": "King of Galilee, who beheaded John the Baptist."
   },
@@ -1971,7 +3214,12 @@
     "month": 9,
     "day": 3,
     "question": "What type of tree did Zacchaeus climb to see Jesus?",
-    "options": ["Olive tree", "Sycamore tree", "Fig tree", "Mulberry tree"],
+    "options": [
+      "Olive tree",
+      "Sycamore tree",
+      "Fig tree",
+      "Mulberry tree"
+    ],
     "answerIndex": 1,
     "hint": "He was short and ran ahead of Jesus."
   },
@@ -1979,7 +3227,12 @@
     "month": 9,
     "day": 4,
     "question": "Who was thrown into the fiery furnace?",
-    "options": ["Daniel", "Jeremiah", "Elijah", "Hananiah, Mishael, and Azariah"],
+    "options": [
+      "Daniel",
+      "Jeremiah",
+      "Elijah",
+      "Hananiah, Mishael, and Azariah"
+    ],
     "answerIndex": 3,
     "hint": "Not a hair on their heads was singed."
   },
@@ -1987,7 +3240,12 @@
     "month": 9,
     "day": 5,
     "question": "How many books are in the New Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "The New Testament begins with the Gospel of Matthew."
   },
@@ -1995,7 +3253,12 @@
     "month": 9,
     "day": 6,
     "question": "Who sent out a dove after the flood?",
-    "options": ["Abraham", "Moses", "Noah", "Adam"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Noah",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "He sent a bird to see if the waters had receded."
   },
@@ -2003,7 +3266,12 @@
     "month": 9,
     "day": 7,
     "question": "Which king authorized the building of the Temple?",
-    "options": ["David", "Saul", "Solomon", "Herod"],
+    "options": [
+      "David",
+      "Saul",
+      "Solomon",
+      "Herod"
+    ],
     "answerIndex": 2,
     "hint": "Son of David."
   },
@@ -2011,7 +3279,12 @@
     "month": 9,
     "day": 8,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Hebrew", "Greek", "Aramaic", "Latin"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Aramaic",
+      "Latin"
+    ],
     "answerIndex": 0,
     "hint": "The ancient language of the Jews."
   },
@@ -2019,7 +3292,12 @@
     "month": 9,
     "day": 9,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -2027,7 +3305,12 @@
     "month": 9,
     "day": 10,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -2035,7 +3318,12 @@
     "month": 9,
     "day": 11,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -2043,7 +3331,12 @@
     "month": 9,
     "day": 12,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -2051,7 +3344,12 @@
     "month": 9,
     "day": 13,
     "question": "Who was the first human created by God?",
-    "options": ["Noah", "Adam", "Abraham", "Moses"],
+    "options": [
+      "Noah",
+      "Adam",
+      "Abraham",
+      "Moses"
+    ],
     "answerIndex": 1,
     "hint": "Our first father in the Book of Genesis."
   },
@@ -2059,7 +3357,12 @@
     "month": 9,
     "day": 14,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -2067,7 +3370,12 @@
     "month": 9,
     "day": 15,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -2075,7 +3383,12 @@
     "month": 9,
     "day": 16,
     "question": "Which prophet was swallowed by a great fish?",
-    "options": ["Elijah", "Isaiah", "Jonah", "Daniel"],
+    "options": [
+      "Elijah",
+      "Isaiah",
+      "Jonah",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "His story is well known in the Old Testament."
   },
@@ -2083,7 +3396,12 @@
     "month": 9,
     "day": 17,
     "question": "Which sea did Moses part?",
-    "options": ["The Dead Sea", "The Red Sea", "The Sea of Galilee", "The Mediterranean Sea"],
+    "options": [
+      "The Dead Sea",
+      "The Red Sea",
+      "The Sea of Galilee",
+      "The Mediterranean Sea"
+    ],
     "answerIndex": 1,
     "hint": "This miracle occurred during the Exodus of the Israelites from Egypt."
   },
@@ -2091,7 +3409,12 @@
     "month": 9,
     "day": 18,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -2099,7 +3422,12 @@
     "month": 9,
     "day": 19,
     "question": "What was the name of the tree that Adam and Eve ate from in the Garden of Eden?",
-    "options": ["The Tree of Life", "The Fig Tree", "The Tree of Knowledge of Good and Evil", "The Olive Tree"],
+    "options": [
+      "The Tree of Life",
+      "The Fig Tree",
+      "The Tree of Knowledge of Good and Evil",
+      "The Olive Tree"
+    ],
     "answerIndex": 2,
     "hint": "The forbidden fruit."
   },
@@ -2107,7 +3435,12 @@
     "month": 9,
     "day": 20,
     "question": "Who built the ark before the flood?",
-    "options": ["Abraham", "Joseph", "Moses", "Noah"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moses",
+      "Noah"
+    ],
     "answerIndex": 3,
     "hint": "He saved his family and two of every animal."
   },
@@ -2115,7 +3448,12 @@
     "month": 9,
     "day": 21,
     "question": "Which prophet was thrown into the lions' den?",
-    "options": ["Jeremiah", "Ezekiel", "Daniel", "Jonah"],
+    "options": [
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel",
+      "Jonah"
+    ],
     "answerIndex": 2,
     "hint": "He prayed three times a day."
   },
@@ -2123,7 +3461,12 @@
     "month": 9,
     "day": 22,
     "question": "What was the first miracle performed by Jesus?",
-    "options": ["Raising Lazarus", "Feeding the multitude", "Turning water into wine", "Healing the blind man"],
+    "options": [
+      "Raising Lazarus",
+      "Feeding the multitude",
+      "Turning water into wine",
+      "Healing the blind man"
+    ],
     "answerIndex": 2,
     "hint": "It took place at the wedding in Cana of Galilee."
   },
@@ -2131,7 +3474,12 @@
     "month": 9,
     "day": 23,
     "question": "Which shepherd became king of Israel?",
-    "options": ["Saul", "Joseph", "Solomon", "David"],
+    "options": [
+      "Saul",
+      "Joseph",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "The one who killed Goliath."
   },
@@ -2139,7 +3487,12 @@
     "month": 9,
     "day": 24,
     "question": "How many books are in the Old Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "The Bible consists of 46 books in the Old Testament and 27 in the New Testament."
   },
@@ -2147,7 +3500,12 @@
     "month": 9,
     "day": 25,
     "question": "Who sold his birthright for a meal of lentils?",
-    "options": ["Jacob", "Joseph", "Esau", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Esau",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Jacob's twin brother."
   },
@@ -2155,7 +3513,12 @@
     "month": 9,
     "day": 26,
     "question": "Which prophet ascended to heaven in a chariot of fire?",
-    "options": ["Elisha", "Elijah", "Amos", "Jeremiah"],
+    "options": [
+      "Elisha",
+      "Elijah",
+      "Amos",
+      "Jeremiah"
+    ],
     "answerIndex": 1,
     "hint": "His student was Elisha."
   },
@@ -2163,7 +3526,12 @@
     "month": 9,
     "day": 27,
     "question": "What was the name of the barren woman who gave birth to the prophet Samuel?",
-    "options": ["Sarah", "Rebekah", "Hannah", "Mary"],
+    "options": [
+      "Sarah",
+      "Rebekah",
+      "Hannah",
+      "Mary"
+    ],
     "answerIndex": 2,
     "hint": "She prayed in the temple and dedicated her son to God."
   },
@@ -2171,7 +3539,12 @@
     "month": 9,
     "day": 28,
     "question": "What was the first thing God said in the Bible?",
-    "options": ["Let there be light", "Let there be Adam", "Let there be a firmament", "Let the waters gather"],
+    "options": [
+      "Let there be light",
+      "Let there be Adam",
+      "Let there be a firmament",
+      "Let the waters gather"
+    ],
     "answerIndex": 0,
     "hint": "On the first day of creation."
   },
@@ -2179,7 +3552,12 @@
     "month": 9,
     "day": 29,
     "question": "What is the name of the mountain where Moses received the Ten Commandments?",
-    "options": ["Mount of Olives", "Mount Sinai", "Mount Carmel", "Mount Tabor"],
+    "options": [
+      "Mount of Olives",
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "The mountain of the commandments."
   },
@@ -2187,7 +3565,12 @@
     "month": 9,
     "day": 30,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["My God, my God, why have you forsaken me?", "Father, forgive them", "It is finished", "I thirst"],
+    "options": [
+      "My God, my God, why have you forsaken me?",
+      "Father, forgive them",
+      "It is finished",
+      "I thirst"
+    ],
     "answerIndex": 2,
     "hint": "Before He gave up His spirit."
   },
@@ -2195,7 +3578,12 @@
     "month": 10,
     "day": 1,
     "question": "Which disciple doubted the resurrection of Christ until he saw the wounds?",
-    "options": ["Peter", "Thomas", "Matthew", "Judas"],
+    "options": [
+      "Peter",
+      "Thomas",
+      "Matthew",
+      "Judas"
+    ],
     "answerIndex": 1,
     "hint": "Known as 'Doubting Thomas.'"
   },
@@ -2203,7 +3591,12 @@
     "month": 10,
     "day": 2,
     "question": "On which day of creation did God create mankind?",
-    "options": ["The fourth", "The fifth", "The sixth", "The seventh"],
+    "options": [
+      "The fourth",
+      "The fifth",
+      "The sixth",
+      "The seventh"
+    ],
     "answerIndex": 2,
     "hint": "Before the day of rest."
   },
@@ -2211,7 +3604,12 @@
     "month": 10,
     "day": 3,
     "question": "Which ruler ordered the massacre of the children of Bethlehem?",
-    "options": ["Herod", "Pontius Pilate", "Caiaphas", "Caesar"],
+    "options": [
+      "Herod",
+      "Pontius Pilate",
+      "Caiaphas",
+      "Caesar"
+    ],
     "answerIndex": 0,
     "hint": "He feared that Christ would replace him as king."
   },
@@ -2219,7 +3617,12 @@
     "month": 10,
     "day": 4,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -2227,7 +3630,12 @@
     "month": 10,
     "day": 5,
     "question": "Who was the first martyr in Christianity?",
-    "options": ["Peter", "Paul", "Stephen", "John the Baptist"],
+    "options": [
+      "Peter",
+      "Paul",
+      "Stephen",
+      "John the Baptist"
+    ],
     "answerIndex": 2,
     "hint": "He was stoned to death."
   },
@@ -2235,7 +3643,12 @@
     "month": 10,
     "day": 6,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Greek", "Aramaic", "Hebrew", "Latin"],
+    "options": [
+      "Greek",
+      "Aramaic",
+      "Hebrew",
+      "Latin"
+    ],
     "answerIndex": 2,
     "hint": "The ancient language of the Jews."
   },
@@ -2243,7 +3656,12 @@
     "month": 10,
     "day": 7,
     "question": "What was the Apostle Peter's occupation before following Christ?",
-    "options": ["Carpenter", "Fisherman", "Soldier", "Farmer"],
+    "options": [
+      "Carpenter",
+      "Fisherman",
+      "Soldier",
+      "Farmer"
+    ],
     "answerIndex": 1,
     "hint": "Christ promised to make him a fisher of men."
   },
@@ -2251,7 +3669,12 @@
     "month": 10,
     "day": 8,
     "question": "What is the name of the mountain where Elijah killed the false prophets?",
-    "options": ["Mount Sinai", "Mount Carmel", "Mount of Olives", "Mount Tabor"],
+    "options": [
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount of Olives",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "He challenged the prophets of Baal there."
   },
@@ -2259,7 +3682,12 @@
     "month": 10,
     "day": 9,
     "question": "Who was healed of leprosy by washing in the Jordan River?",
-    "options": ["Abram", "Joshua", "Naaman the Syrian", "Saul of Tarsus"],
+    "options": [
+      "Abram",
+      "Joshua",
+      "Naaman the Syrian",
+      "Saul of Tarsus"
+    ],
     "answerIndex": 2,
     "hint": "A commander of a great army."
   },
@@ -2267,7 +3695,12 @@
     "month": 10,
     "day": 10,
     "question": "What is the name of the village where Jesus raised Lazarus from the dead?",
-    "options": ["Cana", "Bethany", "Bethlehem", "Nazareth"],
+    "options": [
+      "Cana",
+      "Bethany",
+      "Bethlehem",
+      "Nazareth"
+    ],
     "answerIndex": 1,
     "hint": "It is the village of Lazarus's sisters, Mary and Martha."
   },
@@ -2275,7 +3708,12 @@
     "month": 10,
     "day": 11,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -2283,7 +3721,12 @@
     "month": 10,
     "day": 12,
     "question": "What was Jesus doing when He calmed the storm?",
-    "options": ["He was praying", "He was sleeping", "He was eating", "He was talking with the disciples"],
+    "options": [
+      "He was praying",
+      "He was sleeping",
+      "He was eating",
+      "He was talking with the disciples"
+    ],
     "answerIndex": 1,
     "hint": "The disciples complained about His sleeping."
   },
@@ -2291,7 +3734,12 @@
     "month": 10,
     "day": 13,
     "question": "Which prophet was commanded by an angel to eat a scroll?",
-    "options": ["Ezekiel", "Isaiah", "Jeremiah", "Hosea"],
+    "options": [
+      "Ezekiel",
+      "Isaiah",
+      "Jeremiah",
+      "Hosea"
+    ],
     "answerIndex": 0,
     "hint": "The Old Testament prophet who saw the vision of the wheels."
   },
@@ -2299,7 +3747,12 @@
     "month": 10,
     "day": 14,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -2307,7 +3760,12 @@
     "month": 10,
     "day": 15,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -2315,7 +3773,12 @@
     "month": 10,
     "day": 16,
     "question": "Who did God create from Adam's rib?",
-    "options": ["Abel", "Eve", "Cain", "Seth"],
+    "options": [
+      "Abel",
+      "Eve",
+      "Cain",
+      "Seth"
+    ],
     "answerIndex": 1,
     "hint": "The first woman."
   },
@@ -2323,7 +3786,12 @@
     "month": 10,
     "day": 17,
     "question": "What was Jesus carrying when He was crucified?",
-    "options": ["The crown of thorns", "A shield", "A scepter", "The cross"],
+    "options": [
+      "The crown of thorns",
+      "A shield",
+      "A scepter",
+      "The cross"
+    ],
     "answerIndex": 3,
     "hint": "He bore our suffering on His back."
   },
@@ -2331,7 +3799,12 @@
     "month": 10,
     "day": 18,
     "question": "What is the original language in which the New Testament was written?",
-    "options": ["Hebrew", "Greek", "Latin", "Aramaic"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Latin",
+      "Aramaic"
+    ],
     "answerIndex": 1,
     "hint": "The common language of the Roman Empire at that time."
   },
@@ -2339,7 +3812,12 @@
     "month": 10,
     "day": 19,
     "question": "Who was described as having extreme wisdom in the Bible?",
-    "options": ["Abraham", "Moses", "Solomon", "David"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 2,
     "hint": "Son of David, and king of Israel."
   },
@@ -2347,7 +3825,12 @@
     "month": 10,
     "day": 20,
     "question": "What happened to the sun and moon when Joshua son of Nun prayed?",
-    "options": ["They became dark", "They stood still", "Their color changed", "Their light increased"],
+    "options": [
+      "They became dark",
+      "They stood still",
+      "Their color changed",
+      "Their light increased"
+    ],
     "answerIndex": 1,
     "hint": "To extend the time of the battle."
   },
@@ -2355,7 +3838,12 @@
     "month": 10,
     "day": 21,
     "question": "What is the first verse in the Bible?",
-    "options": ["In the beginning God created the heavens and the earth", "Let there be light", "In the beginning was the Word", "God said: you are not alone"],
+    "options": [
+      "In the beginning God created the heavens and the earth",
+      "Let there be light",
+      "In the beginning was the Word",
+      "God said: you are not alone"
+    ],
     "answerIndex": 0,
     "hint": "The opening verse of the Book of Genesis."
   },
@@ -2363,7 +3851,12 @@
     "month": 10,
     "day": 22,
     "question": "Who said: 'For I have tasted the love of God'?",
-    "options": ["Peter", "Paul", "John", "Timothy"],
+    "options": [
+      "Peter",
+      "Paul",
+      "John",
+      "Timothy"
+    ],
     "answerIndex": 1,
     "hint": "His name was Saul before he became Paul."
   },
@@ -2371,7 +3864,12 @@
     "month": 10,
     "day": 23,
     "question": "How many fish did Jesus use to feed the multitude?",
-    "options": ["1", "2", "3", "5"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
     "answerIndex": 1,
     "hint": "They were with five loaves of bread."
   },
@@ -2379,7 +3877,12 @@
     "month": 10,
     "day": 24,
     "question": "Which prophet foretold the coming of Christ?",
-    "options": ["Jeremiah", "Daniel", "Isaiah", "Amos"],
+    "options": [
+      "Jeremiah",
+      "Daniel",
+      "Isaiah",
+      "Amos"
+    ],
     "answerIndex": 2,
     "hint": "Known as 'the prophet of salvation.'"
   },
@@ -2387,7 +3890,12 @@
     "month": 10,
     "day": 25,
     "question": "Which king tried to kill the child Jesus?",
-    "options": ["Herod", "Pilate", "Solomon", "David"],
+    "options": [
+      "Herod",
+      "Pilate",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 0,
     "hint": "He ordered the killing of all male children in Bethlehem."
   },
@@ -2395,7 +3903,12 @@
     "month": 10,
     "day": 26,
     "question": "What was Saint Luke's profession?",
-    "options": ["Fisherman", "Physician", "Teacher", "Carpenter"],
+    "options": [
+      "Fisherman",
+      "Physician",
+      "Teacher",
+      "Carpenter"
+    ],
     "answerIndex": 1,
     "hint": "One of the four Gospels and author of the Book of Acts."
   },
@@ -2403,7 +3916,12 @@
     "month": 10,
     "day": 27,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -2411,7 +3929,12 @@
     "month": 10,
     "day": 28,
     "question": "How many major prophets are there in the Old Testament?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1,
     "hint": "Isaiah, Jeremiah, Ezekiel, Daniel."
   },
@@ -2419,7 +3942,12 @@
     "month": 10,
     "day": 29,
     "question": "Who attempted to walk on water with Jesus?",
-    "options": ["John", "Peter", "James", "Thomas"],
+    "options": [
+      "John",
+      "Peter",
+      "James",
+      "Thomas"
+    ],
     "answerIndex": 1,
     "hint": "Jesus said to him: 'O you of little faith.'"
   },
@@ -2427,7 +3955,12 @@
     "month": 10,
     "day": 30,
     "question": "Which book of the New Testament does not explicitly mention the name of God?",
-    "options": ["The Epistle of Jude", "The Epistle of James", "The Book of Revelation", "The Epistle to the Philippians"],
+    "options": [
+      "The Epistle of Jude",
+      "The Epistle of James",
+      "The Book of Revelation",
+      "The Epistle to the Philippians"
+    ],
     "answerIndex": 0,
     "hint": "It speaks about the Church and believers."
   },
@@ -2435,7 +3968,12 @@
     "month": 10,
     "day": 31,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["It is finished", "Father, forgive them", "My God, my God, why have you forsaken me?", "I thirst"],
+    "options": [
+      "It is finished",
+      "Father, forgive them",
+      "My God, my God, why have you forsaken me?",
+      "I thirst"
+    ],
     "answerIndex": 0,
     "hint": "The last words He spoke before giving up His spirit."
   },
@@ -2443,7 +3981,12 @@
     "month": 11,
     "day": 1,
     "question": "On which day of creation did God create the sun, moon, and stars?",
-    "options": ["The first", "The third", "The fourth", "The sixth"],
+    "options": [
+      "The first",
+      "The third",
+      "The fourth",
+      "The sixth"
+    ],
     "answerIndex": 2,
     "hint": "The lights in the sky."
   },
@@ -2451,7 +3994,12 @@
     "month": 11,
     "day": 2,
     "question": "Which king ordered the beheading of John the Baptist because of a dance?",
-    "options": ["Herod", "Nebuchadnezzar", "Ahab", "Solomon"],
+    "options": [
+      "Herod",
+      "Nebuchadnezzar",
+      "Ahab",
+      "Solomon"
+    ],
     "answerIndex": 0,
     "hint": "King of Galilee, who beheaded John the Baptist."
   },
@@ -2459,7 +4007,12 @@
     "month": 11,
     "day": 3,
     "question": "What type of tree did Zacchaeus climb to see Jesus?",
-    "options": ["Olive tree", "Sycamore tree", "Fig tree", "Mulberry tree"],
+    "options": [
+      "Olive tree",
+      "Sycamore tree",
+      "Fig tree",
+      "Mulberry tree"
+    ],
     "answerIndex": 1,
     "hint": "He was short and ran ahead of Jesus."
   },
@@ -2467,7 +4020,12 @@
     "month": 11,
     "day": 4,
     "question": "Who was thrown into the fiery furnace?",
-    "options": ["Daniel", "Jeremiah", "Elijah", "Hananiah, Mishael, and Azariah"],
+    "options": [
+      "Daniel",
+      "Jeremiah",
+      "Elijah",
+      "Hananiah, Mishael, and Azariah"
+    ],
     "answerIndex": 3,
     "hint": "Not a hair on their heads was singed."
   },
@@ -2475,7 +4033,12 @@
     "month": 11,
     "day": 5,
     "question": "How many books are in the New Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 0,
     "hint": "The New Testament begins with the Gospel of Matthew."
   },
@@ -2483,7 +4046,12 @@
     "month": 11,
     "day": 6,
     "question": "Who sent out a dove after the flood?",
-    "options": ["Abraham", "Moses", "Noah", "Adam"],
+    "options": [
+      "Abraham",
+      "Moses",
+      "Noah",
+      "Adam"
+    ],
     "answerIndex": 2,
     "hint": "He sent a bird to see if the waters had receded."
   },
@@ -2491,7 +4059,12 @@
     "month": 11,
     "day": 7,
     "question": "Which king authorized the building of the Temple?",
-    "options": ["David", "Saul", "Solomon", "Herod"],
+    "options": [
+      "David",
+      "Saul",
+      "Solomon",
+      "Herod"
+    ],
     "answerIndex": 2,
     "hint": "Son of David."
   },
@@ -2499,7 +4072,12 @@
     "month": 11,
     "day": 8,
     "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Hebrew", "Greek", "Aramaic", "Latin"],
+    "options": [
+      "Hebrew",
+      "Greek",
+      "Aramaic",
+      "Latin"
+    ],
     "answerIndex": 0,
     "hint": "The ancient language of the Jews."
   },
@@ -2507,7 +4085,12 @@
     "month": 11,
     "day": 9,
     "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "options": [
+      "Mount of Olives",
+      "Golgotha",
+      "Mount Carmel",
+      "Mount Sinai"
+    ],
     "answerIndex": 1,
     "hint": "The place of the skull."
   },
@@ -2515,7 +4098,12 @@
     "month": 11,
     "day": 10,
     "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "options": [
+      "Abel",
+      "Cain",
+      "Seth",
+      "Lamech"
+    ],
     "answerIndex": 0,
     "hint": "He was killed by his brother Cain."
   },
@@ -2523,7 +4111,12 @@
     "month": 11,
     "day": 11,
     "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "options": [
+      "The Nile",
+      "The Jordan",
+      "The Euphrates",
+      "The Tigris"
+    ],
     "answerIndex": 1,
     "hint": "He was baptized by John the Baptist."
   },
@@ -2531,7 +4124,12 @@
     "month": 11,
     "day": 12,
     "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
+    "options": [
+      "Psalms",
+      "Proverbs",
+      "Song of Songs",
+      "Job"
+    ],
     "answerIndex": 2,
     "hint": "A poetic book in the Old Testament."
   },
@@ -2539,7 +4137,12 @@
     "month": 11,
     "day": 13,
     "question": "Who was the first human created by God?",
-    "options": ["Noah", "Adam", "Abraham", "Moses"],
+    "options": [
+      "Noah",
+      "Adam",
+      "Abraham",
+      "Moses"
+    ],
     "answerIndex": 1,
     "hint": "Our first father in the Book of Genesis."
   },
@@ -2547,7 +4150,12 @@
     "month": 11,
     "day": 14,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -2555,7 +4163,12 @@
     "month": 11,
     "day": 15,
     "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 2,
     "hint": "The same number of days that Jesus fasted."
   },
@@ -2563,7 +4176,12 @@
     "month": 11,
     "day": 16,
     "question": "Which prophet was swallowed by a great fish?",
-    "options": ["Elijah", "Isaiah", "Jonah", "Daniel"],
+    "options": [
+      "Elijah",
+      "Isaiah",
+      "Jonah",
+      "Daniel"
+    ],
     "answerIndex": 2,
     "hint": "His story is well known in the Old Testament."
   },
@@ -2571,7 +4189,12 @@
     "month": 11,
     "day": 17,
     "question": "Which sea did Moses part?",
-    "options": ["The Dead Sea", "The Red Sea", "The Sea of Galilee", "The Mediterranean Sea"],
+    "options": [
+      "The Dead Sea",
+      "The Red Sea",
+      "The Sea of Galilee",
+      "The Mediterranean Sea"
+    ],
     "answerIndex": 1,
     "hint": "This miracle occurred during the Exodus of the Israelites from Egypt."
   },
@@ -2579,7 +4202,12 @@
     "month": 11,
     "day": 18,
     "question": "Who denied Jesus three times before the rooster crowed?",
-    "options": ["John", "Peter", "Judas", "Matthew"],
+    "options": [
+      "John",
+      "Peter",
+      "Judas",
+      "Matthew"
+    ],
     "answerIndex": 1,
     "hint": "The leader of the disciples."
   },
@@ -2587,7 +4215,12 @@
     "month": 11,
     "day": 19,
     "question": "What was the name of the tree that Adam and Eve ate from in the Garden of Eden?",
-    "options": ["The Tree of Life", "The Fig Tree", "The Tree of Knowledge of Good and Evil", "The Olive Tree"],
+    "options": [
+      "The Tree of Life",
+      "The Fig Tree",
+      "The Tree of Knowledge of Good and Evil",
+      "The Olive Tree"
+    ],
     "answerIndex": 2,
     "hint": "The forbidden fruit."
   },
@@ -2595,7 +4228,12 @@
     "month": 11,
     "day": 20,
     "question": "Who built the ark before the flood?",
-    "options": ["Abraham", "Joseph", "Moses", "Noah"],
+    "options": [
+      "Abraham",
+      "Joseph",
+      "Moses",
+      "Noah"
+    ],
     "answerIndex": 3,
     "hint": "He saved his family and two of every animal."
   },
@@ -2603,7 +4241,12 @@
     "month": 11,
     "day": 21,
     "question": "Which prophet was thrown into the lions' den?",
-    "options": ["Jeremiah", "Ezekiel", "Daniel", "Jonah"],
+    "options": [
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel",
+      "Jonah"
+    ],
     "answerIndex": 2,
     "hint": "He prayed three times a day."
   },
@@ -2611,7 +4254,12 @@
     "month": 11,
     "day": 22,
     "question": "What was the first miracle performed by Jesus?",
-    "options": ["Raising Lazarus", "Feeding the multitude", "Turning water into wine", "Healing the blind man"],
+    "options": [
+      "Raising Lazarus",
+      "Feeding the multitude",
+      "Turning water into wine",
+      "Healing the blind man"
+    ],
     "answerIndex": 2,
     "hint": "It took place at the wedding in Cana of Galilee."
   },
@@ -2619,7 +4267,12 @@
     "month": 11,
     "day": 23,
     "question": "Which shepherd became king of Israel?",
-    "options": ["Saul", "Joseph", "Solomon", "David"],
+    "options": [
+      "Saul",
+      "Joseph",
+      "Solomon",
+      "David"
+    ],
     "answerIndex": 3,
     "hint": "The one who killed Goliath."
   },
@@ -2627,7 +4280,12 @@
     "month": 11,
     "day": 24,
     "question": "How many books are in the Old Testament?",
-    "options": ["27", "39", "46", "66"],
+    "options": [
+      "27",
+      "39",
+      "46",
+      "66"
+    ],
     "answerIndex": 2,
     "hint": "The Bible consists of 46 books in the Old Testament and 27 in the New Testament."
   },
@@ -2635,7 +4293,12 @@
     "month": 11,
     "day": 25,
     "question": "Who sold his birthright for a meal of lentils?",
-    "options": ["Jacob", "Joseph", "Esau", "Isaac"],
+    "options": [
+      "Jacob",
+      "Joseph",
+      "Esau",
+      "Isaac"
+    ],
     "answerIndex": 2,
     "hint": "Jacob's twin brother."
   },
@@ -2643,7 +4306,12 @@
     "month": 11,
     "day": 26,
     "question": "Which prophet ascended to heaven in a chariot of fire?",
-    "options": ["Elisha", "Elijah", "Amos", "Jeremiah"],
+    "options": [
+      "Elisha",
+      "Elijah",
+      "Amos",
+      "Jeremiah"
+    ],
     "answerIndex": 1,
     "hint": "His student was Elisha."
   },
@@ -2651,7 +4319,12 @@
     "month": 11,
     "day": 27,
     "question": "What was the name of the barren woman who gave birth to the prophet Samuel?",
-    "options": ["Sarah", "Rebekah", "Hannah", "Mary"],
+    "options": [
+      "Sarah",
+      "Rebekah",
+      "Hannah",
+      "Mary"
+    ],
     "answerIndex": 2,
     "hint": "She prayed in the temple and dedicated her son to God."
   },
@@ -2659,7 +4332,12 @@
     "month": 11,
     "day": 28,
     "question": "What was the first thing God said in the Bible?",
-    "options": ["Let there be light", "Let there be Adam", "Let there be a firmament", "Let the waters gather"],
+    "options": [
+      "Let there be light",
+      "Let there be Adam",
+      "Let there be a firmament",
+      "Let the waters gather"
+    ],
     "answerIndex": 0,
     "hint": "On the first day of creation."
   },
@@ -2667,7 +4345,12 @@
     "month": 11,
     "day": 29,
     "question": "What is the name of the mountain where Moses received the Ten Commandments?",
-    "options": ["Mount of Olives", "Mount Sinai", "Mount Carmel", "Mount Tabor"],
+    "options": [
+      "Mount of Olives",
+      "Mount Sinai",
+      "Mount Carmel",
+      "Mount Tabor"
+    ],
     "answerIndex": 1,
     "hint": "The mountain of the commandments."
   },
@@ -2675,264 +4358,416 @@
     "month": 11,
     "day": 30,
     "question": "What were the last words Jesus said on the cross?",
-    "options": ["My God, my God, why have you forsaken me?", "Father, forgive them", "It is finished", "I thirst"],
+    "options": [
+      "My God, my God, why have you forsaken me?",
+      "Father, forgive them",
+      "It is finished",
+      "I thirst"
+    ],
     "answerIndex": 2,
     "hint": "Before He gave up His spirit."
   },
   {
     "month": 12,
     "day": 1,
-    "question": "Which disciple doubted the resurrection of Christ until he saw the wounds?",
-    "options": ["Peter", "Thomas", "Matthew", "Judas"],
-    "answerIndex": 1,
-    "hint": "Known as 'Doubting Thomas.'"
+    "question": "What did Isaiah 7:14 prophecy?",
+    "options": [
+      "A virgin would conceive and bear Immanuel",
+      "The temple would fall",
+      "David would return",
+      "Moses would leave Egypt"
+    ],
+    "answerIndex": 0,
+    "hint": "Immanuel means God with us."
   },
   {
     "month": 12,
     "day": 2,
-    "question": "On which day of creation did God create mankind?",
-    "options": ["The fourth", "The fifth", "The sixth", "The seventh"],
-    "answerIndex": 2,
-    "hint": "Before the day of rest."
+    "question": "Where did Micah say the ruler of Israel would be born?",
+    "options": [
+      "Nazareth",
+      "Bethlehem Ephrathah",
+      "Jericho",
+      "Jerusalem"
+    ],
+    "answerIndex": 1,
+    "hint": "Micah 5:2 names Bethlehem Ephrathah."
   },
   {
     "month": 12,
     "day": 3,
-    "question": "Which ruler ordered the massacre of the children of Bethlehem?",
-    "options": ["Herod", "Pontius Pilate", "Caiaphas", "Caesar"],
+    "question": "Which angel announced Jesus’ birth to Mary?",
+    "options": [
+      "Gabriel",
+      "Michael",
+      "Raphael",
+      "Uriel"
+    ],
     "answerIndex": 0,
-    "hint": "He feared that Christ would replace him as king."
+    "hint": "Gabriel was sent to Nazareth."
   },
   {
     "month": 12,
     "day": 4,
-    "question": "Which book of songs was written by the wise Solomon?",
-    "options": ["Psalms", "Proverbs", "Song of Songs", "Job"],
-    "answerIndex": 2,
-    "hint": "A poetic book in the Old Testament."
+    "question": "Which town was Mary living in?",
+    "options": [
+      "Bethlehem",
+      "Nazareth",
+      "Jericho",
+      "Capernaum"
+    ],
+    "answerIndex": 1,
+    "hint": "Luke 1:26 says Nazareth."
   },
   {
     "month": 12,
     "day": 5,
-    "question": "Who was the first martyr in Christianity?",
-    "options": ["Peter", "Paul", "Stephen", "John the Baptist"],
-    "answerIndex": 2,
-    "hint": "He was stoned to death."
+    "question": "How did Mary respond to Gabriel?",
+    "options": [
+      "She refused",
+      "I am the Lord’s servant",
+      "She asked for a crown",
+      "She left immediately"
+    ],
+    "answerIndex": 1,
+    "hint": "Luke 1:38."
   },
   {
     "month": 12,
     "day": 6,
-    "question": "What is the original language in which the Old Testament was written?",
-    "options": ["Greek", "Aramaic", "Hebrew", "Latin"],
-    "answerIndex": 2,
-    "hint": "The ancient language of the Jews."
+    "question": "Who was Mary’s relative who bore John in old age?",
+    "options": [
+      "Elizabeth",
+      "Anna",
+      "Martha",
+      "Mary Magdalene"
+    ],
+    "answerIndex": 0,
+    "hint": "Elizabeth was pregnant in her old age."
   },
   {
     "month": 12,
     "day": 7,
-    "question": "What was the Apostle Peter's occupation before following Christ?",
-    "options": ["Carpenter", "Fisherman", "Soldier", "Farmer"],
-    "answerIndex": 1,
-    "hint": "Christ promised to make him a fisher of men."
+    "question": "Who was John the Baptist’s father?",
+    "options": [
+      "Zechariah",
+      "Joseph",
+      "Simeon",
+      "James"
+    ],
+    "answerIndex": 0,
+    "hint": "Zechariah was a priest."
   },
   {
     "month": 12,
     "day": 8,
-    "question": "What is the name of the mountain where Elijah killed the false prophets?",
-    "options": ["Mount Sinai", "Mount Carmel", "Mount of Olives", "Mount Tabor"],
-    "answerIndex": 1,
-    "hint": "He challenged the prophets of Baal there."
+    "question": "Why was Zechariah unable to speak?",
+    "options": [
+      "He doubted Gabriel’s message",
+      "He was asleep",
+      "He was traveling",
+      "He was fasting"
+    ],
+    "answerIndex": 0,
+    "hint": "Gabriel told him he would be silent until the promise came."
   },
   {
     "month": 12,
     "day": 9,
-    "question": "Who was healed of leprosy by washing in the Jordan River?",
-    "options": ["Abram", "Joshua", "Naaman the Syrian", "Saul of Tarsus"],
-    "answerIndex": 2,
-    "hint": "A commander of a great army."
+    "question": "What is Mary’s song called?",
+    "options": [
+      "The Magnificat",
+      "The Benedictus",
+      "The Gloria",
+      "The Te Deum"
+    ],
+    "answerIndex": 0,
+    "hint": "It begins, “My soul glorifies the Lord.”"
   },
   {
     "month": 12,
     "day": 10,
-    "question": "What is the name of the village where Jesus raised Lazarus from the dead?",
-    "options": ["Cana", "Bethany", "Bethlehem", "Nazareth"],
-    "answerIndex": 1,
-    "hint": "It is the village of Lazarus's sisters, Mary and Martha."
+    "question": "When was John given his name?",
+    "options": [
+      "At circumcision on the eighth day",
+      "At birth",
+      "At baptism",
+      "At age thirty"
+    ],
+    "answerIndex": 0,
+    "hint": "Luke 1:59."
   },
   {
     "month": 12,
     "day": 11,
-    "question": "Who was the first person to be killed?",
-    "options": ["Abel", "Cain", "Seth", "Lamech"],
+    "question": "Why did Augustus issue the census?",
+    "options": [
+      "To register the Roman world",
+      "To summon shepherds",
+      "To rebuild the temple",
+      "To count Magi"
+    ],
     "answerIndex": 0,
-    "hint": "He was killed by his brother Cain."
+    "hint": "Luke 2:1."
   },
   {
     "month": 12,
     "day": 12,
-    "question": "What was Jesus doing when He calmed the storm?",
-    "options": ["He was praying", "He was sleeping", "He was eating", "He was talking with the disciples"],
+    "question": "Why did Joseph and Mary go to Bethlehem?",
+    "options": [
+      "For a festival",
+      "For the census",
+      "To visit the Magi",
+      "To trade"
+    ],
     "answerIndex": 1,
-    "hint": "The disciples complained about His sleeping."
+    "hint": "Joseph went to Bethlehem of Judea."
   },
   {
     "month": 12,
     "day": 13,
-    "question": "Which prophet was commanded by an angel to eat a scroll?",
-    "options": ["Ezekiel", "Isaiah", "Jeremiah", "Hosea"],
+    "question": "Where was Jesus laid after His birth?",
+    "options": [
+      "In a manger",
+      "In a palace",
+      "In the temple",
+      "In a cave hotel"
+    ],
     "answerIndex": 0,
-    "hint": "The Old Testament prophet who saw the vision of the wheels."
+    "hint": "Luke 2:7."
   },
   {
     "month": 12,
     "day": 14,
-    "question": "How many days and nights did Moses fast on Mount Sinai?",
-    "options": ["20", "30", "40", "50"],
-    "answerIndex": 2,
-    "hint": "The same number of days that Jesus fasted."
+    "question": "Who first announced the birth to the shepherds?",
+    "options": [
+      "An angel of the Lord",
+      "A centurion",
+      "A priest",
+      "Herod"
+    ],
+    "answerIndex": 0,
+    "hint": "Luke 2:9."
   },
   {
     "month": 12,
     "day": 15,
-    "question": "What is the name of the mountain where Jesus was crucified?",
-    "options": ["Mount of Olives", "Golgotha", "Mount Carmel", "Mount Sinai"],
+    "question": "What sign identified Jesus to the shepherds?",
+    "options": [
+      "A child in the temple",
+      "A baby wrapped in cloths in a manger",
+      "A baby in Herod’s palace",
+      "A star on a throne"
+    ],
     "answerIndex": 1,
-    "hint": "The place of the skull."
+    "hint": "Luke 2:12."
   },
   {
     "month": 12,
     "day": 16,
-    "question": "Who did God create from Adam's rib?",
-    "options": ["Abel", "Eve", "Cain", "Seth"],
-    "answerIndex": 1,
-    "hint": "The first woman."
+    "question": "Who proclaimed glory to God and peace on earth?",
+    "options": [
+      "Simeon",
+      "Anna",
+      "The heavenly host",
+      "The Magi"
+    ],
+    "answerIndex": 2,
+    "hint": "The angels praised God."
   },
   {
     "month": 12,
     "day": 17,
-    "question": "What was Jesus carrying when He was crucified?",
-    "options": ["The crown of thorns", "A shield", "A scepter", "The cross"],
-    "answerIndex": 3,
-    "hint": "He bore our suffering on His back."
+    "question": "What did the shepherds do after visiting Jesus?",
+    "options": [
+      "Glorified and praised God",
+      "Went to Herod",
+      "Returned to Rome",
+      "Stayed silent"
+    ],
+    "answerIndex": 0,
+    "hint": "Luke 2:20."
   },
   {
     "month": 12,
     "day": 18,
-    "question": "What is the original language in which the New Testament was written?",
-    "options": ["Hebrew", "Greek", "Latin", "Aramaic"],
-    "answerIndex": 1,
-    "hint": "The common language of the Roman Empire at that time."
+    "question": "What did Mary do with these events?",
+    "options": [
+      "Treasured and pondered them",
+      "Forgot them",
+      "Destroyed the story",
+      "Ignored them"
+    ],
+    "answerIndex": 0,
+    "hint": "Luke 2:19."
   },
   {
     "month": 12,
     "day": 19,
-    "question": "Who was described as having extreme wisdom in the Bible?",
-    "options": ["Abraham", "Moses", "Solomon", "David"],
-    "answerIndex": 2,
-    "hint": "Son of David, and king of Israel."
+    "question": "Who held Jesus in the temple?",
+    "options": [
+      "Simeon",
+      "Zechariah",
+      "John",
+      "Joseph of Arimathea"
+    ],
+    "answerIndex": 0,
+    "hint": "Simeon was righteous and devout."
   },
   {
     "month": 12,
     "day": 20,
-    "question": "What happened to the sun and moon when Joshua son of Nun prayed?",
-    "options": ["They became dark", "They stood still", "Their color changed", "Their light increased"],
-    "answerIndex": 1,
-    "hint": "To extend the time of the battle."
+    "question": "Who was the prophetess in the temple?",
+    "options": [
+      "Anna",
+      "Deborah",
+      "Martha",
+      "Esther"
+    ],
+    "answerIndex": 0,
+    "hint": "Anna was the daughter of Penuel."
   },
   {
     "month": 12,
     "day": 21,
-    "question": "What is the first verse in the Bible?",
-    "options": ["In the beginning God created the heavens and the earth", "Let there be light", "In the beginning was the Word", "God said: you are not alone"],
-    "answerIndex": 0,
-    "hint": "The opening verse of the Book of Genesis."
+    "question": "What did Simeon call Jesus for the nations?",
+    "options": [
+      "A political ruler",
+      "A light for revelation",
+      "A temple builder",
+      "A Roman governor"
+    ],
+    "answerIndex": 1,
+    "hint": "Luke 2:32."
   },
   {
     "month": 12,
     "day": 22,
-    "question": "Who said: 'For I have tasted the love of God'?",
-    "options": ["Peter", "Paul", "John", "Timothy"],
+    "question": "Who followed the star to the child Jesus?",
+    "options": [
+      "The shepherds",
+      "The Magi",
+      "The priests",
+      "The Pharisees"
+    ],
     "answerIndex": 1,
-    "hint": "His name was Saul before he became Paul."
+    "hint": "Matthew 2."
   },
   {
     "month": 12,
     "day": 23,
-    "question": "How many fish did Jesus use to feed the multitude?",
-    "options": ["1", "2", "3", "5"],
-    "answerIndex": 1,
-    "hint": "They were with five loaves of bread."
+    "question": "Which gifts did the Magi present?",
+    "options": [
+      "Gold, frankincense, and myrrh",
+      "Silver and wheat",
+      "Oil and wine",
+      "Purple and linen"
+    ],
+    "answerIndex": 0,
+    "hint": "Matthew 2:11."
   },
   {
     "month": 12,
     "day": 24,
-    "question": "Which prophet foretold the coming of Christ?",
-    "options": ["Jeremiah", "Daniel", "Isaiah", "Amos"],
-    "answerIndex": 2,
-    "hint": "Known as 'the prophet of salvation.'"
+    "question": "Who warned Joseph to flee to Egypt?",
+    "options": [
+      "An angel in a dream",
+      "Mary",
+      "Herod",
+      "The chief priest"
+    ],
+    "answerIndex": 0,
+    "hint": "Matthew 2:13."
   },
   {
     "month": 12,
     "day": 25,
-    "question": "Which king tried to kill the child Jesus?",
-    "options": ["Herod", "Pilate", "Solomon", "David"],
+    "question": "Who ordered the massacre of Bethlehem’s children?",
+    "options": [
+      "Herod the Great",
+      "Augustus",
+      "Pilate",
+      "Caiaphas"
+    ],
     "answerIndex": 0,
-    "hint": "He ordered the killing of all male children in Bethlehem."
+    "hint": "Matthew 2:16."
   },
   {
     "month": 12,
     "day": 26,
-    "question": "What was Saint Luke's profession?",
-    "options": ["Fisherman", "Physician", "Teacher", "Carpenter"],
-    "answerIndex": 1,
-    "hint": "One of the four Gospels and author of the Book of Acts."
+    "question": "Where did the family settle after returning from Egypt?",
+    "options": [
+      "Nazareth",
+      "Bethlehem",
+      "Jerusalem",
+      "Capernaum"
+    ],
+    "answerIndex": 0,
+    "hint": "Matthew 2:23."
   },
   {
     "month": 12,
     "day": 27,
-    "question": "What is the name of the river in which Jesus was baptized?",
-    "options": ["The Nile", "The Jordan", "The Euphrates", "The Tigris"],
+    "question": "What name was given to the child on the eighth day?",
+    "options": [
+      "John",
+      "Jesus",
+      "Immanuel",
+      "David"
+    ],
     "answerIndex": 1,
-    "hint": "He was baptized by John the Baptist."
+    "hint": "Luke 2:21."
   },
   {
     "month": 12,
     "day": 28,
-    "question": "How many major prophets are there in the Old Testament?",
-    "options": ["2", "4", "6", "8"],
-    "answerIndex": 1,
-    "hint": "Isaiah, Jeremiah, Ezekiel, Daniel."
+    "question": "Which Gospel includes the visit of the Magi?",
+    "options": [
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "answerIndex": 0,
+    "hint": "Matthew 2."
   },
   {
     "month": 12,
     "day": 29,
-    "question": "Who attempted to walk on water with Jesus?",
-    "options": ["John", "Peter", "James", "Thomas"],
-    "answerIndex": 1,
-    "hint": "Jesus said to him: 'O you of little faith.'"
+    "question": "How old was Jesus in the temple incident?",
+    "options": [
+      "Twelve",
+      "Seven",
+      "Three",
+      "Thirty"
+    ],
+    "answerIndex": 0,
+    "hint": "Luke 2:42."
   },
   {
     "month": 12,
     "day": 30,
-    "question": "Which book of the New Testament does not explicitly mention the name of God?",
-    "options": ["The Epistle of Jude", "The Epistle of James", "The Book of Revelation", "The Epistle to the Philippians"],
+    "question": "What was Jesus doing in the temple at twelve?",
+    "options": [
+      "Listening to and questioning teachers",
+      "Selling grain",
+      "Meeting Herod",
+      "Leading soldiers"
+    ],
     "answerIndex": 0,
-    "hint": "It speaks about the Church and believers."
+    "hint": "Luke 2:46."
   },
   {
     "month": 12,
     "day": 31,
-    "question": "What were the last words Jesus said on the cross?",
-    "options": ["It is finished", "Father, forgive them", "My God, my God, why have you forsaken me?", "I thirst"],
+    "question": "How did Luke describe Jesus’ growth?",
+    "options": [
+      "In wisdom and stature and favor",
+      "As a Roman citizen",
+      "As a military leader",
+      "As a temple builder"
+    ],
     "answerIndex": 0,
-    "hint": "The last words He spoke before giving up His spirit."
-  },
-  {
-    "month": 2,
-    "day": 29,
-    "question": "Which king tried to kill the child Jesus?",
-    "options": ["Herod", "Pilate", "Solomon", "David"],
-    "answerIndex": 0,
-    "hint": "He ordered the killing of all male children in Bethlehem."
+    "hint": "Luke 2:52."
   }
 ]

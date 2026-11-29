@@ -151,6 +151,7 @@ const calculatePointsFromData = (data, isLocal = false, stringsParam = null) => 
     unlockedFromFirestore: data.badges || [],
     streak: data.streak || 0,
     streakFreezes: data.streakFreezes || 0,
+    christmasChallenge: data.christmas26 || {},
     rawStats: {
       questions: Object.keys(answeredQuestions).length,
       maps: (data.visitedMapPoints || []).length,
@@ -158,7 +159,9 @@ const calculatePointsFromData = (data, isLocal = false, stringsParam = null) => 
       chapters: Object.keys(data.completedChapters || {}).filter(k => data.completedChapters[k]).length,
       quizzes: (data.completedQuizzes || []).length,
       perfectQuizzes: (data.completedQuizzes || []).filter(q => q.score === q.total).length,
-      shares: history.filter(h => h.activity === 'share').length
+      shares: history.filter(h => h.activity === 'share').length,
+      referrals: Math.max(Object.keys(data.registeredInvitedUsers || {}).length, data.invitedCount || 0),
+      christmasCompletedCount: (data.badges || []).filter(id => String(id).startsWith('christmas26_')).length
     }
   };
 };
@@ -320,6 +323,36 @@ export default function Points() {
             progress = { current: pointsData?.rawStats.shares || 0, target: 1 };
           } else if (badge.id === 'social_influencer') {
             progress = { current: pointsData?.rawStats.shares || 0, target: 50 };
+          } else if (badge.id.startsWith('christmas26_')) {
+            const targets = { christmas26_login28:28, christmas26_quiz28:28, christmas26_referral20:20, christmas26_message28:28, christmas26_ai50:50, christmas26_annotations50:50, christmas26_plan15:1, christmas26_chosen_star:7 };
+            const challenge = pointsData?.christmasChallenge || {};
+            // الإحالات: نأخذ الأعلى بين registeredInvitedUsers وrawStats.referrals
+            const referralCurrent = Math.max(
+              Object.keys(challenge.referralMap || {}).length,
+              pointsData?.rawStats.referrals || 0
+            );
+            // حساب كم شرطاً مكتملاً لوسام النجمة المختارة
+            const conditionValues = {
+              christmas26_login28: Object.keys(challenge.loginDays||{}).length >= 28,
+              christmas26_quiz28: Object.keys(challenge.correctQuizDays||{}).length >= 28,
+              christmas26_referral20: referralCurrent >= 20,
+              christmas26_message28: Object.keys(challenge.dailyMessageDays||{}).length >= 28,
+              christmas26_ai50: (challenge.aiUses||0) >= 50,
+              christmas26_annotations50: (Array.isArray(challenge.annotatedVerseKeys) ? challenge.annotatedVerseKeys.length : 0) >= 50,
+              christmas26_plan15: challenge.completedPlan15 === true
+            };
+            const completedCount = Object.values(conditionValues).filter(Boolean).length;
+            const values = {
+              christmas26_login28: Object.keys(challenge.loginDays||{}).length,
+              christmas26_quiz28: Object.keys(challenge.correctQuizDays||{}).length,
+              christmas26_referral20: referralCurrent,
+              christmas26_message28: Object.keys(challenge.dailyMessageDays||{}).length,
+              christmas26_ai50: challenge.aiUses||0,
+              christmas26_annotations50: Array.isArray(challenge.annotatedVerseKeys) ? challenge.annotatedVerseKeys.length : 0,
+              christmas26_plan15: challenge.completedPlan15 ? 1 : 0,
+              christmas26_chosen_star: completedCount
+            };
+            progress = { current:values[badge.id]||0, target:targets[badge.id]||1 };
           }
         }
         return { ...badge, progress };
@@ -343,6 +376,13 @@ export default function Points() {
       </div>
     </div>
   );
+
+  const christmasFamilyName = badgesData.badge_families.find(family => /Christmas|ميلاد|Noël|Weihnacht/i.test(family.family_name))?.family_name;
+  const orderedFamilies = [...badgesData.badge_families].sort((a, b) => {
+    if (a.family_name === christmasFamilyName) return -1;
+    if (b.family_name === christmasFamilyName) return 1;
+    return 0;
+  });
 
   return (
     <div className={`${styles.container} ${dir === 'rtl' ? styles.rtl : styles.ltr}`} dir={dir}>
@@ -413,7 +453,7 @@ export default function Points() {
       {activeTab === 'badges' && (
         <section className={styles.sectionWrapper}>
           <div className={styles.badgesGrid}>
-            {filteredBadges.map((family) => (
+            {orderedFamilies.map((family) => (
               <div key={family.family_name} className={styles.familyRow}>
                 <h3 className={styles.familyTitleSmall}>{String(family.family_name)}</h3>
                 <div className={styles.badgesListHorizontal}>

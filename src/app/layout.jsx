@@ -16,6 +16,8 @@ import { LanguageProvider } from './context/LanguageContext';
 import GlobalAudioPlayer from '../components/GlobalAudioPlayer';
 import LanguageWelcome from '../components/LanguageWelcome';
 import TopHeader from '../components/TopHeader';
+import ChristmasAtmosphere from '../components/ChristmasAtmosphere';
+import ReferralCapture from '../components/ReferralCapture';
 
 export const viewport = {
   width: 'device-width',
@@ -39,7 +41,7 @@ export const metadata = {
 
   itunes: {
     appId: '6773141320',
-    appArgument: 'https://agios-bible.vercel.app/',
+    appArgument: 'https://agios-bible.com/',
   },
 
   appleWebApp: {
@@ -51,12 +53,12 @@ export const metadata = {
     title: 'Agios Bible - الكتاب المقدس التفاعلي',
     description: 'قراءة ودراسة الكتاب المقدس مع خرائط وأدوات ذكية.',
     type: 'website',
-    url: 'https://agios-bible.vercel.app/',
+    url: 'https://agios-bible.com/',
     siteName: 'Agios Bible',
     locale: 'ar_EG',
     images: [
       {
-        url: 'https://agios-bible.vercel.app/favicon.ico',
+        url: 'https://agios-bible.com/favicon.ico',
         width: 1200,
         height: 630,
         type: 'image/png',
@@ -99,7 +101,7 @@ export default function RootLayout({ children }) {
     <html suppressHydrationWarning>
       <head>
         <meta name="color-scheme" content="light dark" />
-        <link rel="alternate" href="android-app://com.agios.bible/https/agios-bible.vercel.app/" />
+        <link rel="alternate" href="android-app://com.agios.bible/https/agios-bible.com/" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -111,7 +113,10 @@ export default function RootLayout({ children }) {
           defaultTheme="system"
           enableSystem={true}
           storageKey="theme"
+          themes={['light', 'dark', 'gold', 'nativity', 'system']}
         >
+          <ChristmasAtmosphere />
+          <ReferralCapture />
           <LanguageProvider>
             <LanguageWelcome />
             <BadgeProvider>

@@ -51,14 +51,14 @@ const BadgeUnlockModal = ({ badge, onClose }) => {
         await Share.share({
           title: strings.components.badges.share_title,
           text: text,
-          url: 'https://agios-bible.vercel.app/',
+          url: 'https://agios-bible.com/',
           dialogTitle: strings.components.badges.share_dialog,
         });
       } else if (navigator.share) {
         await navigator.share({
           title: strings.components.badges.share_title,
           text: text,
-          url: 'https://agios-bible.vercel.app/'
+          url: 'https://agios-bible.com/'
         });
       }
     } catch (err) {

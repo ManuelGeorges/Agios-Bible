@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://agios-bible.vercel.app/
+Host: https://agios-bible.com/
 
 # Sitemaps
-Sitemap: https://agios-bible.vercel.app/sitemap.xml
+Sitemap: https://agios-bible.com/sitemap.xml

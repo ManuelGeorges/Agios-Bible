@@ -12,12 +12,14 @@ import {
   BookOpen, Heart, Activity, Trophy, Settings as SettingsIcon,
   LogIn, CloudSync, Crown, Medal,
   ChevronRight, History, MessageSquare, Star,
-  Flame, Target, Award, ExternalLink
+  Flame, Target, Award, ExternalLink, Users
 } from 'lucide-react';
 import styles from './profile.module.css';
 import { StorageService } from '../../lib/storage';
 import { useLanguage } from '../context/LanguageContext';
 import LoadingScreen from '../../components/LoadingScreen';
+import { bindPendingReferral, ensureReferralCode, getShareAppUrl } from '../../lib/referrals';
+import { toast } from 'react-hot-toast';
 
 // استيراد ملفات الأوسمة (النظام القديم للأوسمة كما هو متبع في الصفحة الرئيسية)
 import badgesAr from '../data/translations/arabic/badges_ar.json';
@@ -39,7 +41,9 @@ const ProfilePage = () => {
     points: 0,
     streak: 0,
     level: 1,
-    nextLevelXP: 100
+    nextLevelXP: 100,
+    invitedCount: 0,
+    referralCode: null
   });
 
   const router = useRouter();
@@ -126,7 +130,9 @@ const ProfilePage = () => {
             points,
             streak: data.streak || 0,
             level,
-            nextLevelXP
+            nextLevelXP,
+            invitedCount: data.invitedCount || 0,
+            referralCode: data.referralCode || null
           });
         }
         setLoading(false);
@@ -143,6 +149,8 @@ const ProfilePage = () => {
     const unsubscribeAuth = onAuthStateChanged(auth, async (currentUser) => {
       if (currentUser) {
         setUser(currentUser);
+        await ensureReferralCode(currentUser);
+        await bindPendingReferral(currentUser);
         unsubSnap = await fetchProfileData(currentUser);
       } else {
         setUser(null);
@@ -153,10 +161,11 @@ const ProfilePage = () => {
   }, [fetchProfileData, fetchLocalProfile]);
 
   const handleShareApp = async () => {
+    const shareUrl = getShareAppUrl(userStats.referralCode);
     const shareData = {
       title: strings?.profile?.share_title || 'Agios Bible',
-      text: strings?.profile?.share_text || '',
-      url: 'https://play.google.com/store/apps/details?id=com.agios.bible', 
+      text: `${strings?.profile?.share_text || ''}\n${shareUrl}`,
+      url: shareUrl,
     };
     if (Capacitor.isNativePlatform()) {
       await Share.share(shareData);
@@ -280,6 +289,18 @@ const ProfilePage = () => {
             <span className={styles.statLabel}>{strings?.profile?.active_plans_count}</span>
           </div>
         </div>
+
+        {!isGuest && (
+          <div className={styles.modernStatCard} onClick={handleShareApp}>
+            <div className={`${styles.statIconWrapper} ${styles.bgPurple}`}>
+              <Users size={20} />
+            </div>
+            <div className={styles.statData}>
+              <span className={styles.statValue}>{formatNumber(userStats.invitedCount)}</span>
+              <span className={styles.statLabel}>{strings?.profile?.invited_friends || 'Invited friends'}</span>
+            </div>
+          </div>
+        )}
       </div>
 
       <div className={styles.listSection}>
@@ -317,7 +338,11 @@ const ProfilePage = () => {
       </div>
       <div className={styles.earnedBadgesGrid}>
         {userData?.badges?.length > 0 ? (
-          userData.badges.slice(0, 12).map((badgeId, idx) => {
+          [...userData.badges].sort((a, b) => {
+            const aChristmas = String(a).startsWith('christmas26_') ? 0 : 1;
+            const bChristmas = String(b).startsWith('christmas26_') ? 0 : 1;
+            return aChristmas - bChristmas;
+          }).slice(0, 12).map((badgeId, idx) => {
             const details = getBadgeDetails(badgeId);
             return (
               <div
@@ -395,7 +420,6 @@ const ProfilePage = () => {
 
       <div className={styles.profileFooter}>
         <p>{strings?.profile?.version}</p>
-        <p>{strings?.about?.footer}</p>
       </div>
     </div>
   );
