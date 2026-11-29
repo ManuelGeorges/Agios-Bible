@@ -13,7 +13,7 @@ import { fetchAndActivate, getValue } from "firebase/remote-config";
 import { Capacitor } from '@capacitor/core';
 import { toast } from 'react-hot-toast';
 import {
-    BookOpenText, Map, Search, User, Trophy,
+    BookOpenText, Map as MapIcon, Search, User, Trophy,
     Settings, Heart, BookMarked, Sparkles,
     ChevronLeft, Award, Flame, LogIn, ArrowRight,
     CheckCircle, Circle, ArrowUpRight, Bell,
@@ -42,6 +42,7 @@ import { syncLocalDataToFirebase } from '../lib/SyncService';
 import { openExternalLink, fetchWithTimeout } from '../lib/utils';
 import { languageManager } from '../services/languageManager';
 import { markChristmasChallengeDay } from '../lib/christmasChallenge';
+
 import badgesAr from './data/translations/arabic/badges_ar.json';
 import badgesEn from './data/translations/English/badges_en.json';
 import badgesFr from './data/translations/French/badges_fr.json';
@@ -188,16 +189,21 @@ const LandingPage = () => {
             ? customPlanData
             : (typeof planOrId === 'object' ? planOrId : staticPlans.find(p => String(p.id) === String(planOrId)));
         const planId = basePlan?.id ?? planOrId;
+        
+        // For static plans, preserve the readings array and use completedChapters directly
+        // For custom/shared plans, merge completion data if available
         const progressData = isCustom
             ? (customPlanData || basePlan)
-            : { ...basePlan, ...(completionData?.[planId] || {}) };
+            : { ...basePlan };
 
         return getPlanProgress(progressData, completedChapters, allBookNames);
     }, [allBookNames]);
 
 // Cache داخل نفس جلسة التطبيق لمنع إعادة تحميل نفس المحتوى
-const dailyContentCache = new globalThis.Map();
-const dailyContentPromises = new globalThis.Map();
+const dailyContentCacheRef = useRef(new Map());
+const dailyContentPromisesRef = useRef(new Map());
+const dailyContentCache = dailyContentCacheRef.current;
+const dailyContentPromises = dailyContentPromisesRef.current;
 
 const fetchDailyContent = useCallback(async () => {
     if (!allBookNames || Object.keys(allBookNames).length === 0) return;
@@ -205,13 +211,22 @@ const fetchDailyContent = useCallback(async () => {
     const { month, day } = getCairoDateInfo();
     const cacheKey = `${language}-${month}-${day}`;
 
+    const markDailyMessage = async (verse) => {
+        if (!user || !verse) return;
+        try {
+            await markChristmasChallengeDay(user, 'message', getCairoDate());
+        } catch (error) {
+            console.error('Christmas challenge update error:', error);
+        }
+    };
+
     // لو المحتوى موجود بالفعل في الذاكرة، استخدمه فورًا
     if (dailyContentCache.has(cacheKey)) {
         const cached = dailyContentCache.get(cacheKey);
 
         setDailyVerse(cached.verse);
-        if (user && cached.verse) markChristmasChallengeDay(user, 'message', getCairoDate());
         setDailyQuestion(cached.question);
+        await markDailyMessage(cached.verse);
         setIsDailyLoading(false);
 
         return;
@@ -227,6 +242,7 @@ const fetchDailyContent = useCallback(async () => {
             if (result) {
                 setDailyVerse(result.verse);
                 setDailyQuestion(result.question);
+                await markDailyMessage(result.verse);
             }
         } catch (e) {
             console.error("Daily content shared fetch error:", e);
@@ -394,6 +410,7 @@ const fetchDailyContent = useCallback(async () => {
         if (result) {
             setDailyVerse(result.verse);
             setDailyQuestion(result.question);
+            await markDailyMessage(result.verse);
         }
     } catch (e) {
         console.error(
@@ -403,7 +420,7 @@ const fetchDailyContent = useCallback(async () => {
     } finally {
         setIsDailyLoading(false);
     }
-}, [language, allBookNames]);
+}, [language, allBookNames, user]);
 
 useEffect(() => {
     if (
@@ -825,16 +842,21 @@ useEffect(() => {
             const isNew = !newFavs[verseKey];
             newFavs[verseKey] = verseData;
             setFavouriteVerses(newFavs);
-            await updateDoc(userRef, {
+            const favoriteUpdate = {
                 totalPoints: isNew ? increment(5) : increment(0),
-                [`favorites.verses.${verseKey}`]: verseData,
-                pointsHistory: isNew ? arrayUnion({
+                [`favorites.verses.${verseKey}`]: verseData
+            };
+
+            if (isNew) {
+                favoriteUpdate.pointsHistory = arrayUnion({
                     type: 'favouriteVerse',
                     points: 5,
                     reason: 'تظليل آية اليوم من الصفحة الرئيسية',
                     timestamp: getCairoIsoString()
-                }) : arrayUnion()
-            });
+                });
+            }
+
+            await updateDoc(userRef, favoriteUpdate);
             if (isNew) {
                 toast.success(strings.home.toasts.added_to_favs_points);
                 const favCount = Object.keys(newFavs).length;
@@ -907,9 +929,9 @@ useEffect(() => {
     };
 
     const quickLinks = [
+        { name: strings.home.home_quick_link, icon: <Sparkles size={24} />, path: '/nativity', color: '#f59e0b' },
         { name: strings.home.quick_links.bible, icon: <BookOpenText size={24} />, path: '/bible', color: '#6366f1' },
-        { name: strings.home.quick_links.maps, icon: <Map size={24} />, path: '/maps', color: '#10b981' },
-        { name: strings.home.quick_links.search, icon: <Search size={24} />, path: '/search', color: '#f59e0b' },
+{ name: strings.home.quick_links.maps, icon: <MapIcon size={24} />, path: '/maps', color: '#10b981' },        { name: strings.home.quick_links.search, icon: <Search size={24} />, path: '/search', color: '#f59e0b' },
         { name: strings.home.quick_links.plans, icon: <BookMarked size={24} />, path: '/studyPlans', color: '#ec4899' },
         language === 'ar' ? { name: strings.home.quick_links.competitions, icon: <Trophy size={24} />, path: '/competitions', color: '#8b5cf6' } : null,
         { name: strings.home.quick_links.favorites, icon: <Heart size={24} />, path: '/favourites', color: '#ef4444' },
@@ -926,10 +948,21 @@ useEffect(() => {
         const acquired = allBadges
             .filter(b => userBadges.includes(b.id))
             .sort((a, b) => {
+                const aChristmas = String(a.id).startsWith('christmas26_') ? 0 : 1;
+                const bChristmas = String(b.id).startsWith('christmas26_') ? 0 : 1;
+                if (aChristmas !== bChristmas) return aChristmas - bChristmas;
                 const rarityOrder = { "خرافي": 0, "أسطوري": 1, "نادر": 2, "مميز": 3, "عادي": 4, "سري": 5 };
                 return rarityOrder[a.rarity] - rarityOrder[b.rarity];
             })
-            .slice(0, 5);
+            .slice(0, 8);
+
+        const christmasBadges = allBadges
+            .filter(b => String(b.id).startsWith('christmas26_'))
+            .sort((a, b) => {
+                if (a.id === 'christmas26_chosen_star') return -1;
+                if (b.id === 'christmas26_chosen_star') return 1;
+                return 0;
+            });
 
         const stats = {
             streak: rawUserData?.streak || 0,
@@ -975,13 +1008,20 @@ useEffect(() => {
             .sort((a, b) => b.progress - a.progress)
             .slice(0, 5);
 
-        return { acquired, near };
+        return { acquired, near, christmas: christmasBadges };
     }, [badgesData, rawUserData, userBadges]);
 
     const formattedDailyRef = useMemo(() => formatReference(dailyVerse?.reference), [dailyVerse]);
 
     const toggleTheme = () => {
-        setTheme(theme === 'dark' ? 'light' : 'dark');
+        if (theme === 'light') {
+            setTheme('dark');
+        } else if (theme === 'dark') {
+            setTheme('nativity');
+            toast.success(strings.home.home_theme_toast);
+        } else {
+            setTheme('light');
+        }
     };
 
     const handleFacebookOpen = (e) => {
@@ -1008,7 +1048,7 @@ useEffect(() => {
                     <div className={styles.topActions}>
                         {mounted && (
                             <button onClick={toggleTheme} className={styles.iconCircle} aria-label="Toggle Theme">
-                                {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
+                                {theme === 'nativity' ? <Sparkles size={20} color="#fbbf24" /> : theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
                             </button>
                         )}
                         <Link href={"/points"} prefetch={false} className={styles.iconCircle}><Award size={20} /></Link>
@@ -1031,6 +1071,51 @@ useEffect(() => {
                     </div>
                 </div>
             </header>
+
+            {/* بطاقة الموسم الروحي لموسم صوم وعيد الميلاد المجيد */}
+            <section className={styles.nativitySeasonBanner}>
+                <div className={styles.nativityBannerContent}>
+                    <div className={styles.nativityBadge}>
+                        <Sparkles size={14} className={styles.spinGlow} />
+                        <span>{strings.home.home_season_badge}</span>
+                    </div>
+                    <h2 className={styles.nativityBannerTitle}>
+                        {theme === 'nativity'
+                            ? strings.home.home_title_active
+                            : strings.home.home_title}
+                    </h2>
+                    <p className={styles.nativityBannerDesc}>
+                        {theme === 'nativity'
+                            ? strings.home.home_desc_active
+                            : strings.home.home_desc}
+                    </p>
+                    <div className={styles.nativityActionsRow}>
+                        <Link href="/nativity" prefetch={false} className={styles.nativityActionBtn}>
+                            <Calendar size={16} />
+                            <span>{strings.home.home_calendar}</span>
+                            <ArrowRight size={14} />
+                        </Link>
+
+                        <button
+                            type="button"
+                            className={styles.nativityThemeToggleBtn}
+                            onClick={() => {
+                                if (theme !== 'nativity') {
+                                    setTheme('nativity');
+                                    toast.success(strings.home.home_theme_toast);
+                                } else {
+                                    setTheme('dark');
+                                    toast(strings.home.home_theme_dark_toast);
+                                }
+                            }}
+                            title={strings.home.home_theme_title}
+                        >
+                            <Sparkles size={16} color={theme === 'nativity' ? '#fbbf24' : undefined} />
+                            <span>{theme === 'nativity' ? strings.home.home_theme_enabled : strings.home.home_theme_enable}</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
 
             {remoteNews.length > 0 && (
                 <div className={styles.newsSliderWrapper}>
@@ -1073,7 +1158,7 @@ useEffect(() => {
                                                 <img src={news.imageUrl} alt={news.title} className={styles.newsImage} />
                                             </div>
                                         ) : (
-                                            <div className={styles.newsIconBox} style={{ backgroundColor: `${news.accentColor}15` }}>
+                                            <div className={styles.newsIconBox} style={{ backgroundColor: `${news.accentColor || '#3b82f6'}15` }}>
                                                 <IconComponent size={28} color={news.accentColor || '#3b82f6'} />
                                             </div>
                                         )}
@@ -1219,7 +1304,26 @@ useEffect(() => {
                     </div>
                 </section>
             )}
- <div className={styles.verseGlass}>
+
+            {lastRead && !readingHistory.length && (
+                <button
+                    onClick={() => {
+                        router.push(`/bible?book=${encodeURIComponent(lastRead.bookName)}&chapter=${lastRead.chapterIndex + 1}`)
+                    }}
+                    className={styles.lastReadBar}
+                >
+                    <div className={styles.lastReadContent}>
+                        <ChevronLeft size={18} />
+                        <div className={styles.lastReadText}>
+                            <small>{strings.common.continue_reading}</small>
+                            <strong>{lastRead.bookName} - {strings.common.chapter} {formatNumber(lastRead.chapterIndex + 1)}</strong>
+                        </div>
+                    </div>
+                    <div className={styles.lastReadIcon}><BookOpenText size={20} /></div>
+                </button>
+            )}
+            <section className={styles.dailyHighlight} id="daily-verse">
+                <div className={styles.verseGlass}>
                     <div className={styles.glassHeader}><Sparkles size={18} color="#ffd700" /><span>{strings.home.daily_verse}</span></div>
                     {isDailyLoading ? <div className={styles.skeletonText} /> : dailyVerse ? (
                         <>
@@ -1301,6 +1405,8 @@ useEffect(() => {
                         </div>
                     ) : null}
                 </div>
+            </section>
+
             <section className={styles.aiFeaturesSection}>
                 <h2 className={styles.sectionTitle}>{strings.home.ai_features_title}</h2>
                 <div className={styles.aiFeaturesGrid}>
