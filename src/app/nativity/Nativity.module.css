@@ -189,6 +189,7 @@
   justify-content: space-between;
   align-items: center;
   margin-top: 8px;
+  gap: 12px;
 }
 
 .sectionTitle {
@@ -626,22 +627,57 @@
   }
 }
 
-@media (max-width: 500px) {
+@media (max-width: 600px) {
+  .heroCard {
+    padding: 20px 16px;
+    border-radius: 20px;
+  }
   .heroTitle {
-    font-size: 21px;
+    font-size: 22px;
+  }
+  .heroSubtitle {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+  .countdownGrid {
+    gap: 8px;
+  }
+  .countdownBox {
+    padding: 10px 4px;
   }
   .countdownValue {
     font-size: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .sectionHeader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
   }
   .daysGrid {
     grid-template-columns: repeat(3, 1fr);
     gap: 8px;
   }
   .dayTile {
-    padding: 12px 8px;
+    padding: 10px 6px;
+    gap: 4px;
   }
   .dayNumber {
-    font-size: 20px;
+    font-size: 18px;
+  }
+  .dayDate {
+    font-size: 10px;
+  }
+  .dayThemeBadge {
+    font-size: 9px;
+    padding: 2px 6px;
+  }
+  .dayStatusIcon svg {
+    width: 14px;
+    height: 14px;
   }
   .challengeBadgesGrid { grid-template-columns: repeat(2, 1fr); }
   .challengeBadgeTile { min-height: auto; padding: 20px 12px; }
@@ -659,11 +695,16 @@
   .verseText { font-size: 15px; }
 }
 
+@media (max-width: 400px) {
+  .daysGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 360px) {
-  .heroCard { padding: 24px 14px; }
-  .heroTitle { font-size: 19px; }
-  .heroSubtitle { font-size: 13px; }
-  .daysGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .heroCard { padding: 16px 12px; }
+  .heroTitle { font-size: 18px; }
+  .heroSubtitle { font-size: 12px; }
   .challengeBadgesGrid { grid-template-columns: 1fr; }
   .chosenStarCard { align-items: center; flex-direction: row; }
   .chosenStarIcon { width: 50px; height: 50px; flex-basis: 50px; font-size: 33px; }
