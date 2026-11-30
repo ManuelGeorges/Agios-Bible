@@ -116,8 +116,9 @@ export const bindPendingReferral = async (user) => {
         createdAt: new Date().toISOString()
       });
 
+      // ملاحظة: تم إزالة زيادة invitedCount من هنا لأنها تُحسب بالفعل عند فتح الرابط (countReferralStoreClick)
+      // لضمان عدم الحساب مرتين لنفس الشخص.
       transaction.update(inviterRef, {
-        invitedCount: increment(1),
         [`registeredInvitedUsers.${user.uid}`]: new Date().toISOString()
       });
 
