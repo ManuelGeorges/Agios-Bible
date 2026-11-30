@@ -9,14 +9,15 @@ import android.content.res.Configuration;
 import android.util.Log;
 import org.json.JSONArray;
 import org.json.JSONObject;
+import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.InputStream;
+import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.List;
 import java.util.Locale;
-import java.util.Scanner;
 
 public class DataHelper {
     private static final String TAG = "AgiosDataHelper";
@@ -24,22 +25,20 @@ public class DataHelper {
     
     private static String lastLoadedBiblePath = "";
     private static JSONArray cachedBibleArray = null;
+    private static String cachedLang = null;
+    private static long lastLangCheck = 0;
 
     public static String getLang(Context context) {
+        long now = System.currentTimeMillis();
+        if (cachedLang != null && (now - lastLangCheck < 10000)) {
+            return cachedLang;
+        }
+
         try {
             if (context == null) return "ar";
             SharedPreferences prefs = context.getSharedPreferences("CapacitorStorage", Context.MODE_PRIVATE);
 
-            String[] langKeys = {
-                "i18nextLng",
-                "language",
-                "lang",
-                "app_lang",
-                "settings_lang",
-                "selected_lang",
-                "settings-language",
-                "locale"
-            };
+            String[] langKeys = {"i18nextLng", "language", "lang", "app_lang", "settings_lang", "selected_lang", "settings-language", "locale"};
 
             String lang = null;
             for (String key : langKeys) {
@@ -47,10 +46,7 @@ public class DataHelper {
                 if (lang != null && !lang.isEmpty()) break;
             }
             
-            if (lang == null || lang.isEmpty()) {
-                lang = Locale.getDefault().getLanguage();
-            }
-
+            if (lang == null || lang.isEmpty()) lang = Locale.getDefault().getLanguage();
             if (lang == null || lang.isEmpty()) lang = "ar";
             lang = lang.toLowerCase().split("-")[0].split("_")[0];
 
@@ -58,6 +54,8 @@ public class DataHelper {
                 lang = "ar";
             }
 
+            cachedLang = lang;
+            lastLangCheck = now;
             return lang;
         } catch (Exception e) {
             return "ar";
@@ -84,12 +82,7 @@ public class DataHelper {
             AppWidgetManager am = AppWidgetManager.getInstance(appCtx);
             if (am == null) return;
 
-            Class<?>[] providers = {
-                VerseWidgetProvider.class, 
-                QuestionWidgetProvider.class, 
-                StudyPlanWidgetProvider.class, 
-                PointsWidgetProvider.class
-            };
+            Class<?>[] providers = {VerseWidgetProvider.class, QuestionWidgetProvider.class, StudyPlanWidgetProvider.class, PointsWidgetProvider.class};
             
             for (Class<?> provider : providers) {
                 try {
@@ -126,45 +119,41 @@ public class DataHelper {
     public static String loadAssetString(Context context, String path) {
         if (context == null || path == null || path.isEmpty()) return null;
 
-        // 1. محاولة التحميل من نظام الملفات (R2)
         try {
             File internalFile = new File(context.getFilesDir(), "translations/" + path);
             if (internalFile.exists()) {
-                FileInputStream fis = new FileInputStream(internalFile);
-                Scanner s = new Scanner(fis).useDelimiter("\\A");
-                String res = s.hasNext() ? s.next() : "";
-                fis.close();
-                if (!res.isEmpty()) return res;
+                return readFile(new FileInputStream(internalFile));
             }
         } catch (Exception ignored) {}
         
-        // 2. محاولة التحميل من الأصول المدمجة
-        String[] searchPaths = {
-                path,
-                "public/data/" + path,
-                "public/data/translations/" + path,
-                "data/" + path,
-                "data/translations/" + path,
-                "translations/" + path,
-                "www/data/" + path,
-                "www/" + path
-        };
+        String[] searchPaths = {path, "public/data/" + path, "public/data/translations/" + path, "data/" + path, "data/translations/" + path, "translations/" + path, "www/data/" + path, "www/" + path};
 
         for (String p : searchPaths) {
             try (InputStream is = context.getAssets().open(p)) {
-                Scanner s = new Scanner(is).useDelimiter("\\A");
-                String res = s.hasNext() ? s.next() : "";
-                if (!res.isEmpty()) return res;
+                String res = readFile(is);
+                if (res != null && !res.isEmpty()) return res;
             } catch (Exception ignored) {}
         }
         return null;
     }
 
+    private static String readFile(InputStream is) {
+        try (BufferedReader reader = new BufferedReader(new InputStreamReader(is))) {
+            StringBuilder sb = new StringBuilder();
+            String line;
+            while ((line = reader.readLine()) != null) {
+                sb.append(line);
+            }
+            return sb.toString();
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
     public static JSONObject getDailyVerse(Context context) {
         if (context == null) return null;
         String lang = getLang(context);
-        Calendar now = Calendar.getInstance();
-        int dayOfYear = now.get(Calendar.DAY_OF_YEAR);
+        int dayOfYear = Calendar.getInstance().get(Calendar.DAY_OF_YEAR);
         SharedPreferences cache = context.getSharedPreferences(CACHE_PREFS, Context.MODE_PRIVATE);
         String cacheKey = "dv_" + lang + "_" + dayOfYear;
         
@@ -175,32 +164,22 @@ public class DataHelper {
 
         String folder = getLanguageFolder(lang);
         String fileName = "dailyVerses_" + lang + ".json";
-        
-        JSONObject dataResult = null;
-        String[] paths = {
-            folder + fileName,
-            "data/translations/" + folder + fileName,
-            "dailyVerses.json",
-            "data/dailyVerses.json",
-            "dailyVerses_ar.json"
-        };
+        String[] paths = {folder + fileName, "data/translations/" + folder + fileName, "dailyVerses.json", "data/dailyVerses.json", "dailyVerses_ar.json"};
 
         for (String path : paths) {
-            dataResult = getTodayData(context, path);
-            if (dataResult != null) break;
+            JSONObject res = getTodayData(context, path);
+            if (res != null) {
+                cache.edit().putString(cacheKey, res.toString()).apply();
+                return res;
+            }
         }
-
-        if (dataResult != null) {
-            cache.edit().putString(cacheKey, dataResult.toString()).apply();
-        }
-        return dataResult;
+        return null;
     }
 
     public static JSONObject getDailyQuestion(Context context) {
         if (context == null) return null;
         String lang = getLang(context);
-        Calendar now = Calendar.getInstance();
-        int dayOfYear = now.get(Calendar.DAY_OF_YEAR);
+        int dayOfYear = Calendar.getInstance().get(Calendar.DAY_OF_YEAR);
         SharedPreferences cache = context.getSharedPreferences(CACHE_PREFS, Context.MODE_PRIVATE);
         String cacheKey = "dq_" + lang + "_" + dayOfYear;
 
@@ -211,24 +190,16 @@ public class DataHelper {
 
         String folder = getLanguageFolder(lang);
         String fileName = "dailyQuestions_" + lang + ".json";
-        
-        JSONObject dataResult = null;
-        String[] paths = {
-            folder + fileName,
-            "data/translations/" + folder + fileName,
-            "dailyQuestions.json",
-            "data/dailyQuestions.json"
-        };
+        String[] paths = {folder + fileName, "data/translations/" + folder + fileName, "dailyQuestions.json", "data/dailyQuestions.json"};
 
         for (String path : paths) {
-            dataResult = getTodayData(context, path);
-            if (dataResult != null) break;
+            JSONObject res = getTodayData(context, path);
+            if (res != null) {
+                cache.edit().putString(cacheKey, res.toString()).apply();
+                return res;
+            }
         }
-
-        if (dataResult != null) {
-            cache.edit().putString(cacheKey, dataResult.toString()).apply();
-        }
-        return dataResult;
+        return null;
     }
 
     public static JSONObject getTodayData(Context context, String path) {
@@ -254,8 +225,7 @@ public class DataHelper {
         try {
             if (context == null) return planList;
             SharedPreferences prefs = context.getSharedPreferences("CapacitorStorage", Context.MODE_PRIVATE);
-            String summaryRaw = getPrefsString(prefs, "studyPlansSummary");
-            String summaryJson = cleanCapacitorString(summaryRaw);
+            String summaryJson = cleanCapacitorString(getPrefsString(prefs, "studyPlansSummary"));
             
             if (summaryJson != null && !summaryJson.isEmpty()) {
                 if (summaryJson.startsWith("[")) {
@@ -281,7 +251,6 @@ public class DataHelper {
 
         try {
             String bibleFile = getBibleFilePath(lang);
-            
             if (!lastLoadedBiblePath.equals(bibleFile) || cachedBibleArray == null) {
                 String content = loadAssetString(context, bibleFile);
                 if (content == null || content.isEmpty()) return "";
@@ -291,14 +260,7 @@ public class DataHelper {
             
             for (int i = 0; i < cachedBibleArray.length(); i++) {
                 JSONObject bookObj = cachedBibleArray.getJSONObject(i);
-                String bAbbrev = bookObj.optString("abbrev", "");
-                String bId = bookObj.optString("id", "");
-                String bBookId = bookObj.optString("book_id", "");
-                
-                if (bAbbrev.equalsIgnoreCase(bookId) || 
-                    bId.equalsIgnoreCase(bookId) ||
-                    bBookId.equalsIgnoreCase(bookId)) {
-                    
+                if (bookObj.optString("abbrev").equalsIgnoreCase(bookId) || bookObj.optString("id").equalsIgnoreCase(bookId) || bookObj.optString("book_id").equalsIgnoreCase(bookId)) {
                     JSONArray chapters = bookObj.getJSONArray("chapters");
                     if (chapter > 0 && chapter <= chapters.length()) {
                         JSONArray verses = chapters.getJSONArray(chapter - 1);
@@ -330,15 +292,11 @@ public class DataHelper {
             String content = loadAssetString(context, "bookNames.json");
             if (content != null) {
                 JSONObject allNames = new JSONObject(content);
-                String lookupLang = lang;
-                if (!allNames.has(lookupLang)) lookupLang = "ar";
-                
+                String lookupLang = allNames.has(lang) ? lang : "ar";
                 JSONArray books = allNames.getJSONArray(lookupLang);
                 for (int i = 0; i < books.length(); i++) {
                     JSONObject b = books.getJSONObject(i);
-                    if (b.optString("book_id").equalsIgnoreCase(bookId) || 
-                        b.optString("id").equalsIgnoreCase(bookId) ||
-                        b.optString("abbrev").equalsIgnoreCase(bookId)) {
+                    if (b.optString("book_id").equalsIgnoreCase(bookId) || b.optString("id").equalsIgnoreCase(bookId) || b.optString("abbrev").equalsIgnoreCase(bookId)) {
                         return b.getString("name");
                     }
                 }

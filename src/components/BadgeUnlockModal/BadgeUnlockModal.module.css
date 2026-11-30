@@ -2,7 +2,7 @@
   position: fixed;
   inset: 0;
   overflow-y: auto;
-  background: rgba(8, 10, 25, 0.88); /* Simplified for performance */
+  background: rgba(8, 10, 25, 0.88);
   z-index: 1000001;
   display: flex;
   align-items: center;
@@ -22,7 +22,7 @@
   padding: 34px 28px 28px;
   text-align: center;
   border: 1px solid rgba(255, 255, 255, 0.15);
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5); /* Single shadow for better performance */
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
 }
 
 .topShine {
@@ -206,8 +206,17 @@
 .rarity_secret { background: #1e293b; color: #fff; border: 1px solid #475569; }
 
 @media (max-width: 600px) {
-  .topShine, .rays, .particle { display: none !important; }
   .modal { padding: 24px 20px; border-radius: 28px; }
-  .badgeStage { height: 160px; }
-  .iconWrapper { width: 100px; height: 100px; }
+  .badgeStage { height: 140px; }
+  .iconWrapper { width: 90px; height: 90px; }
+  .rays { width: 140px; height: 140px; }
+  .badgeName { font-size: 1.4rem; }
+  .celebrationText { font-size: 1.1rem; }
+}
+
+@media (max-width: 400px) {
+  .badgeStage { height: 120px; }
+  .iconWrapper { width: 80px; height: 80px; }
+  .rays { width: 120px; height: 120px; }
+  .particle { width: 4px; height: 7px; }
 }

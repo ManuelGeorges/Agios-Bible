@@ -21,7 +21,6 @@
 }
 
 .starRay {
-  /* Reduced filter complexity for better performance */
   filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.8));
 }
 
@@ -33,7 +32,6 @@
   50% {
     transform: translateX(-50%) scale(1.1);
     opacity: 1;
-    /* Removed expensive filter animation that causes heavy repaints */
   }
 }
 
@@ -45,7 +43,7 @@
   animation-name: fallAndSway;
   animation-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
   animation-iteration-count: infinite;
-  will-change: transform; /* Optimized will-change */
+  will-change: transform;
 }
 
 @keyframes fallAndSway {
@@ -62,6 +60,20 @@
   100% {
     transform: translate3d(var(--sway-x, 25px), 105vh, 0) rotate(360deg);
     opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .bethlehemStar {
+    top: 8px;
+    transform: translateX(-50%) scale(0.8);
+  }
+  @keyframes starBreathe {
+    0%, 100% { transform: translateX(-50%) scale(0.75); opacity: 0.85; }
+    50% { transform: translateX(-50%) scale(0.85); opacity: 1; }
+  }
+  .snowflake {
+    font-size: inherit; /* Controlled by inline style but we can scale container if needed */
   }
 }
 

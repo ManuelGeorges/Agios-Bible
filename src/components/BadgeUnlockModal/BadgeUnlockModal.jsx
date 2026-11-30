@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import styles from './BadgeUnlockModal.module.css';
 import { motion, useReducedMotion } from 'framer-motion';
 import { X, Share2, Trophy, ArrowRight, Flame, BookOpen, BrainCircuit, Target, MapPin, Heart, Zap, Lock, CalendarCheck, Sparkles } from 'lucide-react';
@@ -13,6 +13,19 @@ const BadgeUnlockModal = ({ badge, onClose }) => {
   const router = useRouter();
   const { strings, dir } = useLanguage();
   const shouldReduceMotion = useReducedMotion();
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    setIsMobile(window.innerWidth < 768);
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [onClose]);
+
+  if (!badge) return null;
+
   const badgeId = badge?.id || '';
   const IconComponent = badgeId.startsWith('streak_') ? Flame
     : /^(reader_|testament_|bible_)/.test(badgeId) ? BookOpen
@@ -32,14 +45,6 @@ const BadgeUnlockModal = ({ badge, onClose }) => {
     : /أسطوري|epic|épique|episch/.test(rarity) ? 'epic'
     : /خرافي|mythic|mythique|mythisch/.test(rarity) ? 'mythic'
     : /سري|secret|geheim/.test(rarity) ? 'secret' : 'common';
-
-  useEffect(() => {
-    const handleKeyDown = (event) => {
-      if (event.key === 'Escape') onClose();
-    };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [onClose]);
 
   const handleShare = async () => {
     const text = strings.components.badges.share_text
@@ -66,15 +71,6 @@ const BadgeUnlockModal = ({ badge, onClose }) => {
     }
   };
 
-  if (!badge) return null;
-
-  const particles = Array.from({ length: 8 }, (_, index) => ({
-    angle: `${index * 45}deg`,
-    distance: `${82 + (index % 4) * 12}px`,
-    color: ['#ffd166', '#66e3c4', '#8b7cff', '#ff78a8', '#ffffff'][index % 5],
-    delay: `${(index % 6) * 0.025}s`,
-  }));
-
   return (
     <motion.div
       className={styles.overlay}
@@ -82,21 +78,19 @@ const BadgeUnlockModal = ({ badge, onClose }) => {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      transition={{ duration: shouldReduceMotion ? 0.01 : 0.16 }}
+      transition={{ duration: 0.15 }}
     >
       <motion.div
         role="dialog"
         aria-modal="true"
-        aria-labelledby="badge-unlock-title"
-        aria-describedby="badge-unlock-description"
-        initial={shouldReduceMotion ? { opacity: 0 } : { scale: 0.96, y: 12, opacity: 0 }}
-        animate={shouldReduceMotion ? { opacity: 1 } : { scale: 1, y: 0, opacity: 1 }}
-        exit={shouldReduceMotion ? { opacity: 0 } : { scale: 0.98, y: 8, opacity: 0 }}
-        transition={shouldReduceMotion ? { duration: 0.01 } : { duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+        initial={shouldReduceMotion ? { opacity: 0 } : { scale: 0.9, opacity: 0 }}
+        animate={{ scale: 1, opacity: 1 }}
         className={styles.modal}
+        transition={{ duration: 0.2 }}
       >
-        <div className={styles.topShine} />
-        <button className={styles.closeBtn} onClick={onClose} aria-label={strings.common?.close || 'Close'}>
+        {!isMobile && <div className={styles.topShine} />}
+
+        <button className={styles.closeBtn} onClick={onClose}>
           <X size={20} />
         </button>
 
@@ -108,44 +102,29 @@ const BadgeUnlockModal = ({ badge, onClose }) => {
 
         <div className={styles.badgeDisplay}>
           <div className={styles.badgeStage}>
-            <div className={styles.rays} />
-            {!shouldReduceMotion && particles.map((particle, index) => (
-              <span
-                key={index}
-                className={styles.particle}
-                style={{
-                  '--particle-angle': particle.angle,
-                  '--particle-distance': particle.distance,
-                  '--particle-color': particle.color,
-                  '--particle-delay': particle.delay,
-                }}
-              />
-            ))}
-            <motion.div
-              className={styles.iconWrapper}
-              initial={shouldReduceMotion ? { opacity: 0 } : { scale: 0.84, y: 8 }}
-              animate={shouldReduceMotion ? { opacity: 1 } : { scale: 1, y: 0 }}
-              transition={shouldReduceMotion ? { duration: 0.01 } : { duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
-            >
-              <div className={styles.glow} />
-              <div className={styles.iconInner}><IconComponent size={54} strokeWidth={1.7} /></div>
-            </motion.div>
+            {!isMobile && <div className={styles.rays} />}
+            <div className={styles.iconWrapper}>
+              <div className={styles.iconInner}>
+                <IconComponent size={50} strokeWidth={1.5} />
+              </div>
+            </div>
           </div>
+
           <div className={`${styles.rarityTag} ${styles[`rarity_${rarityClass}`]}`}>
-            <Sparkles size={13} />
             {badge.rarity}
           </div>
-          <h2 id="badge-unlock-title" className={styles.badgeName}>{badge.name}</h2>
+
+          <h2 className={styles.badgeName}>{badge.name}</h2>
         </div>
 
-        <p id="badge-unlock-description" className={styles.description}>{badge.requirement}</p>
+        <p className={styles.description}>{badge.requirement}</p>
 
         <div className={styles.actions}>
           <button className={styles.primaryBtn} onClick={handleShare}>
             <Share2 size={20} /> {strings.components.badges.share_achievement}
           </button>
           <button className={styles.secondaryBtn} onClick={() => { router.push('/points'); onClose(); }}>
-            {strings.components.badges.view_all} <ArrowRight size={20} />
+            {strings.components.badges.view_all}
           </button>
         </div>
       </motion.div>
