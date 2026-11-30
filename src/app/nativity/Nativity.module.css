@@ -618,97 +618,352 @@
 .challengeBadgeContent button:hover { transform: translateY(-2px); border-color: #f59e0b; }
 
 /* ============================================================
-   RESPONSIVENESS (100% PERFECT FIX)
+   RESPONSIVENESS — MOBILE & TABLET FIX
    ============================================================ */
 
+.container,
+.container * {
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+}
+
+.heroCard,
+.trackerCard,
+.chosenStarCard,
+.modalContent,
+.dayTile,
+.challengeBadgeTile {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.heroTitle,
+.heroSubtitle,
+.modalTitle,
+.verseText,
+.devotionalText,
+.prayerText {
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 800px) {
-  .challengeBadgesGrid { grid-template-columns: repeat(2, 1fr); }
-  .daysGrid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+  .challengeBadgesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .daysGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
 }
 
 @media (max-width: 600px) {
-  .heroCard { padding: 28px 20px; border-radius: 24px; }
-  .heroSubtitle { font-size: 13px; margin-bottom: 20px; }
-  .countdownGrid { gap: 10px; }
-  .countdownBox { padding: 12px 6px; border-radius: 14px; }
-  .modalContent { padding: 24px 20px; border-radius: 28px; }
-  .trackerHeader, .trackerFooter { gap: 10px; }
-}
-
-@media (max-width: 500px) {
-  .container { padding: 12px 12px 100px 12px; gap: 20px; }
-
-  .heroCard { padding: 24px 16px; border-radius: 22px; }
-  .heroTitle { font-size: clamp(20px, 7vw, 26px); }
-  .heroSubtitle { font-size: 12px; margin-bottom: 18px; padding: 0 10px; }
-
-  .countdownGrid { grid-template-columns: repeat(4, 1fr); gap: 6px; max-width: 100%; }
-  .countdownBox { padding: 8px 4px; border-radius: 12px; }
-  .countdownValue { font-size: clamp(16px, 5vw, 20px); }
-  .countdownUnit { font-size: 8px; margin-top: 4px; letter-spacing: 0; }
-
-  .trackerCard { padding: 16px; border-radius: 20px; }
-  .trackerHeader { flex-direction: column; align-items: center; text-align: center; gap: 8px; }
-  .trackerFooter { flex-direction: column; align-items: center; text-align: center; gap: 6px; }
-
-  .sectionHeader { flex-direction: column; text-align: center; gap: 12px; }
-  .sectionTitle { font-size: 16px; }
-
-  .daysGrid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
-  .dayTile { padding: 12px 6px; border-radius: 16px; min-height: 100px; gap: 4px; }
-  .dayNumber { font-size: 18px; }
-  .dayDate { font-size: 10px; }
-  .dayThemeBadge { font-size: 9px; padding: 2px 4px; }
-  .dayStatusIcon svg { width: 14px; height: 14px; }
-
-  .chosenStarCard { flex-direction: column; text-align: center; padding: 20px 16px; gap: 14px; border-radius: 24px; }
-  .chosenStarIcon { width: 60px; height: 60px; flex-basis: 60px; font-size: 38px; }
-  .chosenStarCopy h2 { font-size: 18px; }
-  .chosenStarCopy p { font-size: 12px; }
-
-  .challengeBadgesGrid { gap: 10px; }
-  .challengeBadgeTile { padding: 14px 8px; border-radius: 16px; }
-  .challengeBadgeContent strong { font-size: 12px; }
-  .challengeBadgeContent p { min-height: auto; font-size: 10px; margin-bottom: 6px; }
-  .challengeBadgeContent button { font-size: 10px; padding: 6px; }
-
-  .modalOverlay { padding: 0; align-items: flex-end; }
-  .modalContent {
-    max-height: 85vh;
-    border-radius: 28px 28px 0 0;
-    padding: 24px 16px;
-    animation: slideUpMobile 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  .container {
+    padding: 12px 12px calc(100px + env(safe-area-inset-bottom)) 12px;
+    gap: 20px;
   }
-  @keyframes slideUpMobile { from { transform: translateY(100%); } to { transform: translateY(0); } }
 
-  .modalTitle { font-size: 18px; }
-  .verseText { font-size: 15px; line-height: 1.6; }
-  .devotionalText, .prayerText { font-size: 14px; line-height: 1.5; }
-  .verseBox, .prayerBox { padding: 16px; border-radius: 16px; }
+  .heroCard {
+    padding: 26px 18px;
+    border-radius: 22px;
+  }
 
-  .secondaryRow { grid-template-columns: 1fr; }
-  .completeBtn { font-size: 14px; padding: 14px; border-radius: 14px; }
-  .secondaryBtn { padding: 12px; font-size: 13px; }
+  .heroTitle {
+    font-size: clamp(20px, 5.5vw, 27px);
+  }
+
+  .heroSubtitle {
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  .countdownGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+
+  .countdownBox {
+    padding: 12px 4px;
+    border-radius: 14px;
+  }
+
+  .countdownValue {
+    font-size: clamp(16px, 4.5vw, 22px);
+  }
+
+  .countdownUnit {
+    font-size: 9px;
+  }
+
+  .trackerCard {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .trackerHeader {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .trackerFooter {
+    gap: 8px;
+  }
+
+  .daysGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .dayTile {
+    padding: 14px 6px;
+    min-height: 105px;
+    border-radius: 16px;
+    gap: 6px;
+  }
+
+  .dayNumber {
+    font-size: 21px;
+  }
+
+  .dayThemeBadge {
+    max-width: 100%;
+    font-size: 9px;
+  }
+
+  .chosenStarCard {
+    gap: 14px;
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .chosenStarIcon {
+    width: 60px;
+    height: 60px;
+    flex: 0 0 60px;
+    font-size: 38px;
+  }
+
+  .chosenStarCopy {
+    min-width: 0;
+  }
+
+  .chosenStarCopy h2 {
+    font-size: 20px;
+  }
+
+  .challengeBadgesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .challengeBadgeTile {
+    padding: 14px 10px;
+    border-radius: 16px;
+  }
+
+  .challengeBadgeContent {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .challengeBadgeContent p {
+    min-height: auto;
+    overflow-wrap: anywhere;
+  }
+
+  .modalOverlay {
+    padding: 0;
+    align-items: flex-end;
+  }
+
+  .modalContent {
+    width: 100%;
+    max-width: 100%;
+    max-height: 88dvh;
+    padding: 24px 18px calc(24px + env(safe-area-inset-bottom));
+    border-radius: 26px 26px 0 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .modalHeader {
+    min-width: 0;
+  }
+
+  .modalHeader > div {
+    min-width: 0;
+  }
+
+  .modalTitle {
+    font-size: 19px;
+  }
+
+  .verseText {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .devotionalText,
+  .prayerText {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .secondaryRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 400px) {
-  .daysGrid { grid-template-columns: repeat(3, 1fr); gap: 6px; }
-  .dayTile { padding: 10px 4px; min-height: 90px; }
-  .dayNumber { font-size: 16px; }
-  .countdownValue { font-size: 15px; }
+  .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .daysGrid {
+    gap: 7px;
+  }
+
+  .dayTile {
+    padding: 12px 4px;
+    min-height: 95px;
+  }
+
+  .dayNumber {
+    font-size: 19px;
+  }
+
+  .dayDate {
+    font-size: 9px;
+  }
+
+  .dayThemeBadge {
+    font-size: 8px;
+    padding: 3px 4px;
+  }
+
+  .challengeBadgesGrid {
+    gap: 8px;
+  }
+
+  .challengeBadgeTile {
+    padding: 12px 7px;
+  }
+
+  .heroBadge {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .countdownGrid {
+    gap: 5px;
+  }
+
+  .countdownBox {
+    padding: 10px 3px;
+  }
+
+  .countdownValue {
+    font-size: 17px;
+  }
+
+  .secondaryRow {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 360px) {
-  .heroTitle { font-size: 18px; }
-  .countdownGrid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
-  .daysGrid { grid-template-columns: repeat(2, 1fr); }
-  .challengeBadgesGrid { grid-template-columns: 1fr; }
-  .heroBadge { font-size: 11px; padding: 4px 12px; }
+  .heroCard {
+    padding: 22px 12px;
+  }
+
+  .heroTitle {
+    font-size: 19px;
+  }
+
+  .heroSubtitle {
+    font-size: 12px;
+    padding: 0 4px;
+  }
+
+  .countdownGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .countdownValue {
+    font-size: 15px;
+  }
+
+  .countdownUnit {
+    font-size: 8px;
+  }
+
+  .daysGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .challengeBadgesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .chosenStarCard {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .chosenStarCopy h2 {
+    font-size: 18px;
+  }
+
+  .modalContent {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
 }
 
 @media (max-width: 320px) {
-  .container { padding: 8px 8px 100px 8px; gap: 16px; }
-  .heroCard { padding: 20px 12px; }
-  .dayNumber { font-size: 14px; }
-  .heroTitle { font-size: 16px; }
+  .container {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .daysGrid {
+    gap: 5px;
+  }
+
+  .dayTile {
+    padding: 10px 3px;
+  }
+
+  .dayNumber {
+    font-size: 16px;
+  }
+
+  .challengeBadgeContent strong {
+    font-size: 11px;
+  }
+
+  .challengeBadgeContent p {
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dayToday {
+    animation: none;
+  }
+
+  .dayTile,
+  .completeBtn,
+  .secondaryBtn,
+  .challengeBadgeTile {
+    transition: none;
+  }
 }
