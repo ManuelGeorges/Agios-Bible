@@ -6,18 +6,12 @@ android {
         release {
             // Use a path relative to the project root to avoid drive letter issues
             def keystoreFile = rootProject.file("E://AlMalak system//Agios Bible//website/my-release-key.jks")
-            storeFile file('E:\\AlMalak system\\Agios Bible\\website\\my-release-key.jks')
             if (keystoreFile.exists()) {
                 storeFile keystoreFile
             } else {
                 // Fallback or warning if file is missing in the expected location
                 println("Warning: Keystore file not found at ${keystoreFile.absolutePath}")
             }
-
-            // These properties should ideally be in local.properties or environment variables
-            // storePassword 'your_password'
-            // keyAlias 'your_alias'
-            // keyPassword 'your_password'
         }
     }
     namespace = "com.agios.bible"
@@ -80,4 +74,11 @@ try {
     }
 } catch(Exception e) {
     logger.info("google-services.json not found, google-services plugin not applied.")
+}
+
+task fixDuplicateResources(type: Delete) {
+    delete fileTree('src/main/res') {
+        include '**/ic_launcher.webp'
+        include '**/ic_launcher_round.webp'
+    }
 }
