@@ -890,7 +890,7 @@
   .container {
     padding-top:
       calc(
-        68px + var(--safe-top, 0px)
+        72px + var(--safe-top, 0px)
       );
     padding-inline: 0 !important;
   }
@@ -922,7 +922,7 @@
     border-radius: 0 !important;
 
     /* تقليل الهامش الداخلي للنص جداً لاستغلال العرض */
-    padding: 10px 6px !important;
+    padding: 10px 5px !important;
     width: 100% !important;
     margin: 0 !important;
   }
@@ -930,7 +930,7 @@
   .navigation {
     top:
       calc(
-        8px + var(--safe-top, 0px)
+        10px + var(--safe-top, 0px)
       );
 
     bottom: auto;
@@ -955,18 +955,18 @@
   }
 
   .chapterHeader {
-    margin-bottom: 12px;
-    padding-bottom: 10px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
     /* الحفاظ على هوامش قليلة جداً للنص في الرأس */
     padding-inline: 10px;
   }
 
   .chapterTitle {
-    font-size: 1.25rem;
+    font-size: 1.3rem;
   }
 
   .aiBtn {
-    padding: 6px 9px;
+    padding: 7px 10px;
   }
 
   .aiBtnText {
@@ -974,7 +974,7 @@
   }
 
   .verseText {
-    line-height: 1.82;
+    line-height: 1.85;
   }
 
   .completionWrapper {
@@ -989,7 +989,7 @@
 @media (max-width: 430px) {
   .versesParagraph,
   .versesList {
-    padding: 8px 4px !important;
+    padding: 8px 3px !important;
   }
 
   .chapterHeader, .completionWrapper {
@@ -1096,6 +1096,10 @@
     line-height: 1.9;
   }
 }
+
+/* ========================================
+   MODAL
+======================================== */
 
 .modalOverlay {
   position: fixed;
@@ -1214,6 +1218,10 @@
   cursor: pointer;
 }
 
+/* ========================================
+   LOADING
+======================================== */
+
 .spinning {
   animation:
     spin 1s linear infinite;
@@ -1226,6 +1234,10 @@
 
   to { transform: rotate(360deg); }
 }
+
+/* ========================================
+   COMPLETION
+======================================== */
 
 .completionWrapper {
   display: flex;
@@ -1295,6 +1307,10 @@
   color: #4caf50;
 }
 
+/* ========================================
+   PARALLEL MODE
+======================================== */
+
 .parallelVerseRow {
   display: flex;
 
@@ -1352,12 +1368,20 @@
   }
 }
 
+/* ========================================
+   PERFORMANCE
+======================================== */
+
 .optimize-list {
   content-visibility: auto;
 
   contain-intrinsic-size:
     0 500px;
 }
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
 
 @media (prefers-reduced-motion: reduce) {
 

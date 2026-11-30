@@ -105,8 +105,6 @@
         </receiver>
 
         <!-- Service for ListView in StudyPlanWidget -->
-        <service android:name=".StudyPlanWidgetService"
-            android:permission="android.permission.BIND_REMOTEVIEWS" />
-
+        <service android:name=".StudyPlanWidgetService" android:permission="android.permission.BIND_REMOTEVIEWS" />
     </application>
 </manifest>

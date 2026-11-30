@@ -6,361 +6,2435 @@
 	objectVersion = 60;
 	objects = {
 
-		2FAD9763203C412B000D30F8 /* config.xml in Resources */ = {isa = PBXBuildFile; fileRef = 2FAD9762203C412B000D30F8 /* config.xml */; };
-		4D22ABE92AF431CB00220026 /* CapApp-SPM in Frameworks */ = {isa = PBXBuildFile; productRef = 4D22ABE82AF431CB00220026 /* CapApp-SPM */; };
-		50379B232058CBB4000EE86E /* capacitor.config.json in Resources */ = {isa = PBXBuildFile; fileRef = 50379B222058CBB4000EE86E /* capacitor.config.json */; };
-		504EC3081FED79650016851F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 504EC3071FED79650016851F /* AppDelegate.swift */; };
-		504EC30D1FED79650016851F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30B1FED79650016851F /* Main.storyboard */; };
-		504EC30F1FED79650016851F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30E1FED79650016851F /* Assets.xcassets */; };
-		504EC3121FED79650016851F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC3101FED79650016851F /* LaunchScreen.storyboard */; };
-		50B271D11FEDC1A000F3C39B /* public in Resources */ = {isa = PBXBuildFile; fileRef = 50B271D01FEDC1A000F3C39B /* public */; };
-		958DCC762DB07C7200EA8C5F /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 958DCC752DB07C7200EA8C5F /* GoogleService-Info.plist */; };
-
-		2FAD9762203C412B000D30F8 /* config.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = config.xml; sourceTree = "<group>"; };
-		50379B222058CBB4000EE86E /* capacitor.config.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = capacitor.config.json; sourceTree = "<group>"; };
-		504EC3041FED79650016851F /* App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = App.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		504EC3071FED79650016851F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		504EC30C1FED79650016851F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		504EC30E1FED79650016851F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		504EC3111FED79650016851F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		504EC3131FED79650016851F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		50B271D01FEDC1A000F3C39B /* public */ = {isa = PBXFileReference; lastKnownFileType = folder; path = public; sourceTree = "<group>"; };
-		958DCC722DB07C7200EA8C5F /* debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = debug.xcconfig; path = ../debug.xcconfig; sourceTree = SOURCE_ROOT; };
-		958DCC752DB07C7200EA8C5F /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-
-		504EC3011FED79650016851F /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				4D22ABE92AF431CB00220026 /* CapApp-SPM in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
+/* Begin 2FAD9763203C412B000D30F8 section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = B;
+			4 = u;
+			5 = i;
+			6 = l;
+			7 = d;
+			8 = F;
+			9 = i;
+			10 = l;
+			11 = e;
 		};
+		fileRef /* config.xml */ = {
+			0 = 2;
+			1 = F;
+			2 = A;
+			3 = D;
+			4 = 9;
+			5 = 7;
+			6 = 6;
+			7 = 2;
+			8 = 2;
+			9 = 0;
+			10 = 3;
+			11 = C;
+			12 = 4;
+			13 = 1;
+			14 = 2;
+			15 = B;
+			16 = 0;
+			17 = 0;
+			18 = 0;
+			19 = D;
+			20 = 3;
+			21 = 0;
+			22 = F;
+			23 = 8;
+		};
+/* End 2FAD9763203C412B000D30F8 section */
 
-		504EC2FB1FED79650016851F = {
-			isa = PBXGroup;
-			children = (
-				958DCC722DB07C7200EA8C5F /* debug.xcconfig */,
-				504EC3061FED79650016851F /* App */,
-				504EC3051FED79650016851F /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		504EC3051FED79650016851F /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				504EC3041FED79650016851F /* App.app */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		504EC3061FED79650016851F /* App */ = {
-			isa = PBXGroup;
-			children = (
-				50379B222058CBB4000EE86E /* capacitor.config.json */,
-				504EC3071FED79650016851F /* AppDelegate.swift */,
-				958DCC752DB07C7200EA8C5F /* GoogleService-Info.plist */,
-				504EC30B1FED79650016851F /* Main.storyboard */,
-				504EC30E1FED79650016851F /* Assets.xcassets */,
-				504EC3101FED79650016851F /* LaunchScreen.storyboard */,
-				504EC3131FED79650016851F /* Info.plist */,
-				2FAD9762203C412B000D30F8 /* config.xml */,
-				50B271D01FEDC1A000F3C39B /* public */,
-			);
-			path = App;
-			sourceTree = "<group>";
-		};
 
-		504EC3031FED79650016851F /* App */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 504EC3161FED79650016851F /* Build configuration list for PBXNativeTarget "App" */;
-			buildPhases = (
-				504EC3001FED79650016851F /* Sources */,
-				504EC3011FED79650016851F /* Frameworks */,
-				504EC3021FED79650016851F /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = App;
-			packageProductDependencies = (
-				4D22ABE82AF431CB00220026 /* CapApp-SPM */,
-			);
-			productName = App;
-			productReference = 504EC3041FED79650016851F /* App.app */;
-			productType = "com.apple.product-type.application";
+/* Begin 4D22ABE92AF431CB00220026 section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = B;
+			4 = u;
+			5 = i;
+			6 = l;
+			7 = d;
+			8 = F;
+			9 = i;
+			10 = l;
+			11 = e;
 		};
+		productRef /* CapApp-SPM */ = {
+			0 = 4;
+			1 = D;
+			2 = 2;
+			3 = 2;
+			4 = A;
+			5 = B;
+			6 = E;
+			7 = 8;
+			8 = 2;
+			9 = A;
+			10 = F;
+			11 = 4;
+			12 = 3;
+			13 = 1;
+			14 = C;
+			15 = B;
+			16 = 0;
+			17 = 0;
+			18 = 2;
+			19 = 2;
+			20 = 0;
+			21 = 0;
+			22 = 2;
+			23 = 6;
+		};
+/* End 4D22ABE92AF431CB00220026 section */
 
-		504EC2FC1FED79650016851F /* Project object */ = {
-			isa = PBXProject;
-			attributes = {
-				LastSwiftUpdateCheck = 920;
-				LastUpgradeCheck = 920;
-				TargetAttributes = {
-					504EC3031FED79650016851F = {
-						CreatedOnToolsVersion = 9.2;
-						LastSwiftMigration = 1100;
-						ProvisioningStyle = Manual;
-						SystemCapabilities = {
-							com.apple.AppleSignIn = {
-								enabled = 1;
-							};
-							com.apple.Push = {
-								enabled = 1;
-							};
+
+/* Begin 50379B232058CBB4000EE86E section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = B;
+			4 = u;
+			5 = i;
+			6 = l;
+			7 = d;
+			8 = F;
+			9 = i;
+			10 = l;
+			11 = e;
+		};
+		fileRef /* capacitor.config.json */ = {
+			0 = 5;
+			1 = 0;
+			2 = 3;
+			3 = 7;
+			4 = 9;
+			5 = B;
+			6 = 2;
+			7 = 2;
+			8 = 2;
+			9 = 0;
+			10 = 5;
+			11 = 8;
+			12 = C;
+			13 = B;
+			14 = B;
+			15 = 4;
+			16 = 0;
+			17 = 0;
+			18 = 0;
+			19 = E;
+			20 = E;
+			21 = 8;
+			22 = 6;
+			23 = E;
+		};
+/* End 50379B232058CBB4000EE86E section */
+
+
+/* Begin 504EC3081FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = B;
+			4 = u;
+			5 = i;
+			6 = l;
+			7 = d;
+			8 = F;
+			9 = i;
+			10 = l;
+			11 = e;
+		};
+		fileRef /* AppDelegate.swift */ = {
+			0 = 5;
+			1 = 0;
+			2 = 4;
+			3 = E;
+			4 = C;
+			5 = 3;
+			6 = 0;
+			7 = 7;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = 7;
+			13 = 9;
+			14 = 6;
+			15 = 5;
+			16 = 0;
+			17 = 0;
+			18 = 1;
+			19 = 6;
+			20 = 8;
+			21 = 5;
+			22 = 1;
+			23 = F;
+		};
+/* End 504EC3081FED79650016851F section */
+
+
+/* Begin 504EC30D1FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = B;
+			4 = u;
+			5 = i;
+			6 = l;
+			7 = d;
+			8 = F;
+			9 = i;
+			10 = l;
+			11 = e;
+		};
+		fileRef /* Main.storyboard */ = {
+			0 = 5;
+			1 = 0;
+			2 = 4;
+			3 = E;
+			4 = C;
+			5 = 3;
+			6 = 0;
+			7 = B;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = 7;
+			13 = 9;
+			14 = 6;
+			15 = 5;
+			16 = 0;
+			17 = 0;
+			18 = 1;
+			19 = 6;
+			20 = 8;
+			21 = 5;
+			22 = 1;
+			23 = F;
+		};
+/* End 504EC30D1FED79650016851F section */
+
+
+/* Begin 504EC30F1FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = B;
+			4 = u;
+			5 = i;
+			6 = l;
+			7 = d;
+			8 = F;
+			9 = i;
+			10 = l;
+			11 = e;
+		};
+		fileRef /* Assets.xcassets */ = {
+			0 = 5;
+			1 = 0;
+			2 = 4;
+			3 = E;
+			4 = C;
+			5 = 3;
+			6 = 0;
+			7 = E;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = 7;
+			13 = 9;
+			14 = 6;
+			15 = 5;
+			16 = 0;
+			17 = 0;
+			18 = 1;
+			19 = 6;
+			20 = 8;
+			21 = 5;
+			22 = 1;
+			23 = F;
+		};
+/* End 504EC30F1FED79650016851F section */
+
+
+/* Begin 504EC3121FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = B;
+			4 = u;
+			5 = i;
+			6 = l;
+			7 = d;
+			8 = F;
+			9 = i;
+			10 = l;
+			11 = e;
+		};
+		fileRef /* LaunchScreen.storyboard */ = {
+			0 = 5;
+			1 = 0;
+			2 = 4;
+			3 = E;
+			4 = C;
+			5 = 3;
+			6 = 1;
+			7 = 0;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = 7;
+			13 = 9;
+			14 = 6;
+			15 = 5;
+			16 = 0;
+			17 = 0;
+			18 = 1;
+			19 = 6;
+			20 = 8;
+			21 = 5;
+			22 = 1;
+			23 = F;
+		};
+/* End 504EC3121FED79650016851F section */
+
+
+/* Begin 50B271D11FEDC1A000F3C39B section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = B;
+			4 = u;
+			5 = i;
+			6 = l;
+			7 = d;
+			8 = F;
+			9 = i;
+			10 = l;
+			11 = e;
+		};
+		fileRef /* public */ = {
+			0 = 5;
+			1 = 0;
+			2 = B;
+			3 = 2;
+			4 = 7;
+			5 = 1;
+			6 = D;
+			7 = 0;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = C;
+			13 = 1;
+			14 = A;
+			15 = 0;
+			16 = 0;
+			17 = 0;
+			18 = F;
+			19 = 3;
+			20 = C;
+			21 = 3;
+			22 = 9;
+			23 = B;
+		};
+/* End 50B271D11FEDC1A000F3C39B section */
+
+
+/* Begin 958DCC762DB07C7200EA8C5F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = B;
+			4 = u;
+			5 = i;
+			6 = l;
+			7 = d;
+			8 = F;
+			9 = i;
+			10 = l;
+			11 = e;
+		};
+		fileRef /* GoogleService-Info.plist */ = {
+			0 = 9;
+			1 = 5;
+			2 = 8;
+			3 = D;
+			4 = C;
+			5 = C;
+			6 = 7;
+			7 = 5;
+			8 = 2;
+			9 = D;
+			10 = B;
+			11 = 0;
+			12 = 7;
+			13 = C;
+			14 = 7;
+			15 = 2;
+			16 = 0;
+			17 = 0;
+			18 = E;
+			19 = A;
+			20 = 8;
+			21 = C;
+			22 = 5;
+			23 = F;
+		};
+/* End 958DCC762DB07C7200EA8C5F section */
+
+
+/* Begin 2FAD9762203C412B000D30F8 section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		lastKnownFileType = {
+			0 = t;
+			1 = e;
+			2 = x;
+			3 = t;
+			4 = .;
+			5 = x;
+			6 = m;
+			7 = l;
+		};
+		path = {
+			0 = c;
+			1 = o;
+			2 = n;
+			3 = f;
+			4 = i;
+			5 = g;
+			6 = .;
+			7 = x;
+			8 = m;
+			9 = l;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 2FAD9762203C412B000D30F8 section */
+
+
+/* Begin 50379B222058CBB4000EE86E section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		fileEncoding = {
+		};
+		lastKnownFileType = {
+			0 = t;
+			1 = e;
+			2 = x;
+			3 = t;
+			4 = .;
+			5 = j;
+			6 = s;
+			7 = o;
+			8 = n;
+		};
+		path = {
+			0 = c;
+			1 = a;
+			2 = p;
+			3 = a;
+			4 = c;
+			5 = i;
+			6 = t;
+			7 = o;
+			8 = r;
+			9 = .;
+			10 = c;
+			11 = o;
+			12 = n;
+			13 = f;
+			14 = i;
+			15 = g;
+			16 = .;
+			17 = j;
+			18 = s;
+			19 = o;
+			20 = n;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 50379B222058CBB4000EE86E section */
+
+
+/* Begin 504EC3041FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		explicitFileType = {
+			0 = w;
+			1 = r;
+			2 = a;
+			3 = p;
+			4 = p;
+			5 = e;
+			6 = r;
+			7 = .;
+			8 = a;
+			9 = p;
+			10 = p;
+			11 = l;
+			12 = i;
+			13 = c;
+			14 = a;
+			15 = t;
+			16 = i;
+			17 = o;
+			18 = n;
+		};
+		includeInIndex = {
+		};
+		path = {
+			0 = A;
+			1 = p;
+			2 = p;
+			3 = .;
+			4 = a;
+			5 = p;
+			6 = p;
+		};
+		sourceTree = {
+			0 = B;
+			1 = U;
+			2 = I;
+			3 = L;
+			4 = T;
+			5 = _;
+			6 = P;
+			7 = R;
+			8 = O;
+			9 = D;
+			10 = U;
+			11 = C;
+			12 = T;
+			13 = S;
+			14 = _;
+			15 = D;
+			16 = I;
+			17 = R;
+		};
+/* End 504EC3041FED79650016851F section */
+
+
+/* Begin 504EC3071FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		lastKnownFileType = {
+			0 = s;
+			1 = o;
+			2 = u;
+			3 = r;
+			4 = c;
+			5 = e;
+			6 = c;
+			7 = o;
+			8 = d;
+			9 = e;
+			10 = .;
+			11 = s;
+			12 = w;
+			13 = i;
+			14 = f;
+			15 = t;
+		};
+		path = {
+			0 = A;
+			1 = p;
+			2 = p;
+			3 = D;
+			4 = e;
+			5 = l;
+			6 = e;
+			7 = g;
+			8 = a;
+			9 = t;
+			10 = e;
+			11 = .;
+			12 = s;
+			13 = w;
+			14 = i;
+			15 = f;
+			16 = t;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC3071FED79650016851F section */
+
+
+/* Begin 504EC30C1FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		lastKnownFileType = {
+			0 = f;
+			1 = i;
+			2 = l;
+			3 = e;
+			4 = .;
+			5 = s;
+			6 = t;
+			7 = o;
+			8 = r;
+			9 = y;
+			10 = b;
+			11 = o;
+			12 = a;
+			13 = r;
+			14 = d;
+		};
+		name = {
+			0 = B;
+			1 = a;
+			2 = s;
+			3 = e;
+		};
+		path = {
+			0 = B;
+			1 = a;
+			2 = s;
+			3 = e;
+			4 = .;
+			5 = l;
+			6 = p;
+			7 = r;
+			8 = o;
+			9 = j;
+			10 = /;
+			11 = M;
+			12 = a;
+			13 = i;
+			14 = n;
+			15 = .;
+			16 = s;
+			17 = t;
+			18 = o;
+			19 = r;
+			20 = y;
+			21 = b;
+			22 = o;
+			23 = a;
+			24 = r;
+			25 = d;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC30C1FED79650016851F section */
+
+
+/* Begin 504EC30E1FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		lastKnownFileType = {
+			0 = f;
+			1 = o;
+			2 = l;
+			3 = d;
+			4 = e;
+			5 = r;
+			6 = .;
+			7 = a;
+			8 = s;
+			9 = s;
+			10 = e;
+			11 = t;
+			12 = c;
+			13 = a;
+			14 = t;
+			15 = a;
+			16 = l;
+			17 = o;
+			18 = g;
+		};
+		path = {
+			0 = A;
+			1 = s;
+			2 = s;
+			3 = e;
+			4 = t;
+			5 = s;
+			6 = .;
+			7 = x;
+			8 = c;
+			9 = a;
+			10 = s;
+			11 = s;
+			12 = e;
+			13 = t;
+			14 = s;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC30E1FED79650016851F section */
+
+
+/* Begin 504EC3111FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		lastKnownFileType = {
+			0 = f;
+			1 = i;
+			2 = l;
+			3 = e;
+			4 = .;
+			5 = s;
+			6 = t;
+			7 = o;
+			8 = r;
+			9 = y;
+			10 = b;
+			11 = o;
+			12 = a;
+			13 = r;
+			14 = d;
+		};
+		name = {
+			0 = B;
+			1 = a;
+			2 = s;
+			3 = e;
+		};
+		path = {
+			0 = B;
+			1 = a;
+			2 = s;
+			3 = e;
+			4 = .;
+			5 = l;
+			6 = p;
+			7 = r;
+			8 = o;
+			9 = j;
+			10 = /;
+			11 = L;
+			12 = a;
+			13 = u;
+			14 = n;
+			15 = c;
+			16 = h;
+			17 = S;
+			18 = c;
+			19 = r;
+			20 = e;
+			21 = e;
+			22 = n;
+			23 = .;
+			24 = s;
+			25 = t;
+			26 = o;
+			27 = r;
+			28 = y;
+			29 = b;
+			30 = o;
+			31 = a;
+			32 = r;
+			33 = d;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC3111FED79650016851F section */
+
+
+/* Begin 504EC3131FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		lastKnownFileType = {
+			0 = t;
+			1 = e;
+			2 = x;
+			3 = t;
+			4 = .;
+			5 = p;
+			6 = l;
+			7 = i;
+			8 = s;
+			9 = t;
+			10 = .;
+			11 = x;
+			12 = m;
+			13 = l;
+		};
+		path = {
+			0 = I;
+			1 = n;
+			2 = f;
+			3 = o;
+			4 = .;
+			5 = p;
+			6 = l;
+			7 = i;
+			8 = s;
+			9 = t;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC3131FED79650016851F section */
+
+
+/* Begin 50B271D01FEDC1A000F3C39B section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		lastKnownFileType = {
+			0 = f;
+			1 = o;
+			2 = l;
+			3 = d;
+			4 = e;
+			5 = r;
+		};
+		path = {
+			0 = p;
+			1 = u;
+			2 = b;
+			3 = l;
+			4 = i;
+			5 = c;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 50B271D01FEDC1A000F3C39B section */
+
+
+/* Begin 958DCC722DB07C7200EA8C5F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		lastKnownFileType = {
+			0 = t;
+			1 = e;
+			2 = x;
+			3 = t;
+			4 = .;
+			5 = x;
+			6 = c;
+			7 = c;
+			8 = o;
+			9 = n;
+			10 = f;
+			11 = i;
+			12 = g;
+		};
+		name = {
+			0 = d;
+			1 = e;
+			2 = b;
+			3 = u;
+			4 = g;
+			5 = .;
+			6 = x;
+			7 = c;
+			8 = c;
+			9 = o;
+			10 = n;
+			11 = f;
+			12 = i;
+			13 = g;
+		};
+		path = {
+			0 = .;
+			1 = .;
+			2 = /;
+			3 = d;
+			4 = e;
+			5 = b;
+			6 = u;
+			7 = g;
+			8 = .;
+			9 = x;
+			10 = c;
+			11 = c;
+			12 = o;
+			13 = n;
+			14 = f;
+			15 = i;
+			16 = g;
+		};
+		sourceTree = {
+			0 = S;
+			1 = O;
+			2 = U;
+			3 = R;
+			4 = C;
+			5 = E;
+			6 = _;
+			7 = R;
+			8 = O;
+			9 = O;
+			10 = T;
+		};
+/* End 958DCC722DB07C7200EA8C5F section */
+
+
+/* Begin 958DCC752DB07C7200EA8C5F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = i;
+			5 = l;
+			6 = e;
+			7 = R;
+			8 = e;
+			9 = f;
+			10 = e;
+			11 = r;
+			12 = e;
+			13 = n;
+			14 = c;
+			15 = e;
+		};
+		lastKnownFileType = {
+			0 = t;
+			1 = e;
+			2 = x;
+			3 = t;
+			4 = .;
+			5 = p;
+			6 = l;
+			7 = i;
+			8 = s;
+			9 = t;
+			10 = .;
+			11 = x;
+			12 = m;
+			13 = l;
+		};
+		path = {
+			0 = ";
+			1 = G;
+			2 = o;
+			3 = o;
+			4 = g;
+			5 = l;
+			6 = e;
+			7 = S;
+			8 = e;
+			9 = r;
+			10 = v;
+			11 = i;
+			12 = c;
+			13 = e;
+			14 = -;
+			15 = I;
+			16 = n;
+			17 = f;
+			18 = o;
+			19 = .;
+			20 = p;
+			21 = l;
+			22 = i;
+			23 = s;
+			24 = t;
+			25 = ";
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 958DCC752DB07C7200EA8C5F section */
+
+
+/* Begin 504EC3011FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = F;
+			4 = r;
+			5 = a;
+			6 = m;
+			7 = e;
+			8 = w;
+			9 = o;
+			10 = r;
+			11 = k;
+			12 = s;
+			13 = B;
+			14 = u;
+			15 = i;
+			16 = l;
+			17 = d;
+			18 = P;
+			19 = h;
+			20 = a;
+			21 = s;
+			22 = e;
+		};
+		buildActionMask = {
+		};
+		files = {
+			0 = {
+				value = 4D22ABE92AF431CB00220026;
+				comment = CapApp-SPM in Frameworks;
+			};
+		};
+		runOnlyForDeploymentPostprocessing = {
+		};
+/* End 504EC3011FED79650016851F section */
+
+
+/* Begin 504EC2FB1FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = G;
+			4 = r;
+			5 = o;
+			6 = u;
+			7 = p;
+		};
+		children = {
+			0 = {
+				value = 958DCC722DB07C7200EA8C5F;
+				comment = debug.xcconfig;
+			};
+			1 = {
+				value = 504EC3061FED79650016851F;
+				comment = App;
+			};
+			2 = {
+				value = 504EC3051FED79650016851F;
+				comment = Products;
+			};
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC2FB1FED79650016851F section */
+
+/* Begin 504EC3051FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = G;
+			4 = r;
+			5 = o;
+			6 = u;
+			7 = p;
+		};
+		children = {
+			0 = {
+				value = 504EC3041FED79650016851F;
+				comment = App.app;
+			};
+		};
+		name = {
+			0 = P;
+			1 = r;
+			2 = o;
+			3 = d;
+			4 = u;
+			5 = c;
+			6 = t;
+			7 = s;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC3051FED79650016851F section */
+
+
+/* Begin 504EC3061FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = G;
+			4 = r;
+			5 = o;
+			6 = u;
+			7 = p;
+		};
+		children = {
+			0 = {
+				value = 50379B222058CBB4000EE86E;
+				comment = capacitor.config.json;
+			};
+			1 = {
+				value = 504EC3071FED79650016851F;
+				comment = AppDelegate.swift;
+			};
+			2 = {
+				value = 958DCC752DB07C7200EA8C5F;
+				comment = GoogleService-Info.plist;
+			};
+			3 = {
+				value = 504EC30B1FED79650016851F;
+				comment = Main.storyboard;
+			};
+			4 = {
+				value = 504EC30E1FED79650016851F;
+				comment = Assets.xcassets;
+			};
+			5 = {
+				value = 504EC3101FED79650016851F;
+				comment = LaunchScreen.storyboard;
+			};
+			6 = {
+				value = 504EC3131FED79650016851F;
+				comment = Info.plist;
+			};
+			7 = {
+				value = 2FAD9762203C412B000D30F8;
+				comment = config.xml;
+			};
+			8 = {
+				value = 50B271D01FEDC1A000F3C39B;
+				comment = public;
+			};
+		};
+		path = {
+			0 = A;
+			1 = p;
+			2 = p;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC3061FED79650016851F section */
+
+
+/* Begin 504EC3031FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = N;
+			4 = a;
+			5 = t;
+			6 = i;
+			7 = v;
+			8 = e;
+			9 = T;
+			10 = a;
+			11 = r;
+			12 = g;
+			13 = e;
+			14 = t;
+		};
+		buildConfigurationList /* Build configuration list for PBXNativeTarget "App" */ = {
+			0 = 5;
+			1 = 0;
+			2 = 4;
+			3 = E;
+			4 = C;
+			5 = 3;
+			6 = 1;
+			7 = 6;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = 7;
+			13 = 9;
+			14 = 6;
+			15 = 5;
+			16 = 0;
+			17 = 0;
+			18 = 1;
+			19 = 6;
+			20 = 8;
+			21 = 5;
+			22 = 1;
+			23 = F;
+		};
+		buildPhases = {
+			0 = {
+				value = 504EC3001FED79650016851F;
+				comment = Sources;
+			};
+			1 = {
+				value = 504EC3011FED79650016851F;
+				comment = Frameworks;
+			};
+			2 = {
+				value = 504EC3021FED79650016851F;
+				comment = Resources;
+			};
+		};
+		buildRules = {
+		};
+		dependencies = {
+		};
+		name = {
+			0 = A;
+			1 = p;
+			2 = p;
+		};
+		packageProductDependencies = {
+			0 = {
+				value = 4D22ABE82AF431CB00220026;
+				comment = CapApp-SPM;
+			};
+		};
+		productName = {
+			0 = A;
+			1 = p;
+			2 = p;
+		};
+		productReference /* App.app */ = {
+			0 = 5;
+			1 = 0;
+			2 = 4;
+			3 = E;
+			4 = C;
+			5 = 3;
+			6 = 0;
+			7 = 4;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = 7;
+			13 = 9;
+			14 = 6;
+			15 = 5;
+			16 = 0;
+			17 = 0;
+			18 = 1;
+			19 = 6;
+			20 = 8;
+			21 = 5;
+			22 = 1;
+			23 = F;
+		};
+		productType = {
+			0 = ";
+			1 = c;
+			2 = o;
+			3 = m;
+			4 = .;
+			5 = a;
+			6 = p;
+			7 = p;
+			8 = l;
+			9 = e;
+			10 = .;
+			11 = p;
+			12 = r;
+			13 = o;
+			14 = d;
+			15 = u;
+			16 = c;
+			17 = t;
+			18 = -;
+			19 = t;
+			20 = y;
+			21 = p;
+			22 = e;
+			23 = .;
+			24 = a;
+			25 = p;
+			26 = p;
+			27 = l;
+			28 = i;
+			29 = c;
+			30 = a;
+			31 = t;
+			32 = i;
+			33 = o;
+			34 = n;
+			35 = ";
+		};
+/* End 504EC3031FED79650016851F section */
+
+
+/* Begin 504EC2FC1FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = P;
+			4 = r;
+			5 = o;
+			6 = j;
+			7 = e;
+			8 = c;
+			9 = t;
+		};
+		attributes = {
+			LastSwiftUpdateCheck = 920;
+			LastUpgradeCheck = 920;
+			TargetAttributes = {
+				504EC3031FED79650016851F = {
+					CreatedOnToolsVersion = 9.2;
+					LastSwiftMigration = 1100;
+					ProvisioningStyle = Manual;
+					SystemCapabilities = {
+						com.apple.AppleSignIn = {
+							enabled = 1;
+						};
+						com.apple.Push = {
+							enabled = 1;
 						};
 					};
 				};
 			};
-			buildConfigurationList = 504EC2FF1FED79650016851F /* Build configuration list for PBXProject "App" */;
-			compatibilityVersion = "Xcode 8.0";
-			developmentRegion = en;
-			hasScannedForEncodings = 0;
-			knownRegions = (
-				en,
-				Base,
-			);
-			mainGroup = 504EC2FB1FED79650016851F;
-			packageReferences = (
-				D4C12C0A2AAA248700AAC8A2 /* XCLocalSwiftPackageReference "CapApp-SPM" */,
-			);
-			productRefGroup = 504EC3051FED79650016851F /* Products */;
-			projectDirPath = "";
-			projectRoot = "";
-			targets = (
-				504EC3031FED79650016851F /* App */,
-			);
 		};
-
-		504EC3021FED79650016851F /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				504EC3121FED79650016851F /* LaunchScreen.storyboard in Resources */,
-				50B271D11FEDC1A000F3C39B /* public in Resources */,
-				504EC30F1FED79650016851F /* Assets.xcassets in Resources */,
-				958DCC762DB07C7200EA8C5F /* GoogleService-Info.plist in Resources */,
-				50379B232058CBB4000EE86E /* capacitor.config.json in Resources */,
-				504EC30D1FED79650016851F /* Main.storyboard in Resources */,
-				2FAD9763203C412B000D30F8 /* config.xml in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
+		buildConfigurationList /* Build configuration list for PBXProject "App" */ = {
+			0 = 5;
+			1 = 0;
+			2 = 4;
+			3 = E;
+			4 = C;
+			5 = 2;
+			6 = F;
+			7 = F;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = 7;
+			13 = 9;
+			14 = 6;
+			15 = 5;
+			16 = 0;
+			17 = 0;
+			18 = 1;
+			19 = 6;
+			20 = 8;
+			21 = 5;
+			22 = 1;
+			23 = F;
 		};
-
-		504EC3001FED79650016851F /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				504EC3081FED79650016851F /* AppDelegate.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
+		compatibilityVersion = {
+			0 = ";
+			1 = X;
+			2 = c;
+			3 = o;
+			4 = d;
+			5 = e;
+			6 =  ;
+			7 = 8;
+			8 = .;
+			9 = 0;
+			10 = ";
 		};
-
-		504EC30B1FED79650016851F /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				504EC30C1FED79650016851F /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
+		developmentRegion = {
+			0 = e;
+			1 = n;
 		};
-		504EC3101FED79650016851F /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				504EC3111FED79650016851F /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
+		hasScannedForEncodings = {
 		};
-
-		504EC3141FED79650016851F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 958DCC722DB07C7200EA8C5F /* debug.xcconfig */;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				MTL_ENABLE_DEBUG_INFO = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+		knownRegions = {
+			0 = en;
+			1 = Base;
+		};
+		mainGroup = {
+			0 = 5;
+			1 = 0;
+			2 = 4;
+			3 = E;
+			4 = C;
+			5 = 2;
+			6 = F;
+			7 = B;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = 7;
+			13 = 9;
+			14 = 6;
+			15 = 5;
+			16 = 0;
+			17 = 0;
+			18 = 1;
+			19 = 6;
+			20 = 8;
+			21 = 5;
+			22 = 1;
+			23 = F;
+		};
+		packageReferences = {
+			0 = {
+				value = D4C12C0A2AAA248700AAC8A2;
+				comment = XCLocalSwiftPackageReference "CapApp-SPM";
 			};
-			name = Debug;
 		};
-		504EC3151FED79650016851F /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				SDKROOT = iphoneos;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				VALIDATE_PRODUCT = YES;
+		productRefGroup /* Products */ = {
+			0 = 5;
+			1 = 0;
+			2 = 4;
+			3 = E;
+			4 = C;
+			5 = 3;
+			6 = 0;
+			7 = 5;
+			8 = 1;
+			9 = F;
+			10 = E;
+			11 = D;
+			12 = 7;
+			13 = 9;
+			14 = 6;
+			15 = 5;
+			16 = 0;
+			17 = 0;
+			18 = 1;
+			19 = 6;
+			20 = 8;
+			21 = 5;
+			22 = 1;
+			23 = F;
+		};
+		projectDirPath = {
+			0 = ";
+			1 = ";
+		};
+		projectRoot = {
+			0 = ";
+			1 = ";
+		};
+		targets = {
+			0 = {
+				value = 504EC3031FED79650016851F;
+				comment = App;
 			};
-			name = Release;
 		};
-		504EC3171FED79650016851F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 958DCC722DB07C7200EA8C5F /* debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
-				INFOPLIST_FILE = App/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-DDEBUG\"";
-				PRODUCT_BUNDLE_IDENTIFIER = com.agios.bible;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		504EC3181FED79650016851F /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
-				INFOPLIST_FILE = App/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.agios.bible;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				CODE_SIGN_IDENTITY = "iPhone Distribution";
-				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
+/* End 504EC2FC1FED79650016851F section */
 
-		504EC2FF1FED79650016851F /* Build configuration list for PBXProject "App" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				504EC3141FED79650016851F /* Debug */,
-				504EC3151FED79650016851F /* Release */,
+
+/* Begin 504EC3021FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = R;
+			4 = e;
+			5 = s;
+			6 = o;
+			7 = u;
+			8 = r;
+			9 = c;
+			10 = e;
+			11 = s;
+			12 = B;
+			13 = u;
+			14 = i;
+			15 = l;
+			16 = d;
+			17 = P;
+			18 = h;
+			19 = a;
+			20 = s;
+			21 = e;
+		};
+		buildActionMask = {
+		};
+		files = {
+			0 = {
+				value = 504EC3121FED79650016851F;
+				comment = LaunchScreen.storyboard in Resources;
+			};
+			1 = {
+				value = 50B271D11FEDC1A000F3C39B;
+				comment = public in Resources;
+			};
+			2 = {
+				value = 504EC30F1FED79650016851F;
+				comment = Assets.xcassets in Resources;
+			};
+			3 = {
+				value = 958DCC762DB07C7200EA8C5F;
+				comment = GoogleService-Info.plist in Resources;
+			};
+			4 = {
+				value = 50379B232058CBB4000EE86E;
+				comment = capacitor.config.json in Resources;
+			};
+			5 = {
+				value = 504EC30D1FED79650016851F;
+				comment = Main.storyboard in Resources;
+			};
+			6 = {
+				value = 2FAD9763203C412B000D30F8;
+				comment = config.xml in Resources;
+			};
+		};
+		runOnlyForDeploymentPostprocessing = {
+		};
+/* End 504EC3021FED79650016851F section */
+
+
+/* Begin 504EC3001FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = S;
+			4 = o;
+			5 = u;
+			6 = r;
+			7 = c;
+			8 = e;
+			9 = s;
+			10 = B;
+			11 = u;
+			12 = i;
+			13 = l;
+			14 = d;
+			15 = P;
+			16 = h;
+			17 = a;
+			18 = s;
+			19 = e;
+		};
+		buildActionMask = {
+		};
+		files = {
+			0 = {
+				value = 504EC3081FED79650016851F;
+				comment = AppDelegate.swift in Sources;
+			};
+		};
+		runOnlyForDeploymentPostprocessing = {
+		};
+/* End 504EC3001FED79650016851F section */
+
+
+/* Begin 504EC30B1FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = V;
+			4 = a;
+			5 = r;
+			6 = i;
+			7 = a;
+			8 = n;
+			9 = t;
+			10 = G;
+			11 = r;
+			12 = o;
+			13 = u;
+			14 = p;
+		};
+		children = {
+			0 = {
+				value = 504EC30C1FED79650016851F;
+				comment = Base;
+			};
+		};
+		name = {
+			0 = M;
+			1 = a;
+			2 = i;
+			3 = n;
+			4 = .;
+			5 = s;
+			6 = t;
+			7 = o;
+			8 = r;
+			9 = y;
+			10 = b;
+			11 = o;
+			12 = a;
+			13 = r;
+			14 = d;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC30B1FED79650016851F section */
+
+
+/* Begin 504EC3101FED79650016851F section */
+		isa = {
+			0 = P;
+			1 = B;
+			2 = X;
+			3 = V;
+			4 = a;
+			5 = r;
+			6 = i;
+			7 = a;
+			8 = n;
+			9 = t;
+			10 = G;
+			11 = r;
+			12 = o;
+			13 = u;
+			14 = p;
+		};
+		children = {
+			0 = {
+				value = 504EC3111FED79650016851F;
+				comment = Base;
+			};
+		};
+		name = {
+			0 = L;
+			1 = a;
+			2 = u;
+			3 = n;
+			4 = c;
+			5 = h;
+			6 = S;
+			7 = c;
+			8 = r;
+			9 = e;
+			10 = e;
+			11 = n;
+			12 = .;
+			13 = s;
+			14 = t;
+			15 = o;
+			16 = r;
+			17 = y;
+			18 = b;
+			19 = o;
+			20 = a;
+			21 = r;
+			22 = d;
+		};
+		sourceTree = {
+			0 = ";
+			1 = <;
+			2 = g;
+			3 = r;
+			4 = o;
+			5 = u;
+			6 = p;
+			7 = >;
+			8 = ";
+		};
+/* End 504EC3101FED79650016851F section */
+
+
+/* Begin 504EC3141FED79650016851F section */
+		isa = {
+			0 = X;
+			1 = C;
+			2 = B;
+			3 = u;
+			4 = i;
+			5 = l;
+			6 = d;
+			7 = C;
+			8 = o;
+			9 = n;
+			10 = f;
+			11 = i;
+			12 = g;
+			13 = u;
+			14 = r;
+			15 = a;
+			16 = t;
+			17 = i;
+			18 = o;
+			19 = n;
+		};
+		baseConfigurationReference /* debug.xcconfig */ = {
+			0 = 9;
+			1 = 5;
+			2 = 8;
+			3 = D;
+			4 = C;
+			5 = C;
+			6 = 7;
+			7 = 2;
+			8 = 2;
+			9 = D;
+			10 = B;
+			11 = 0;
+			12 = 7;
+			13 = C;
+			14 = 7;
+			15 = 2;
+			16 = 0;
+			17 = 0;
+			18 = E;
+			19 = A;
+			20 = 8;
+			21 = C;
+			22 = 5;
+			23 = F;
+		};
+		buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ANALYZER_NONNULL = YES;
+			CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+			CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+			CLANG_CXX_LIBRARY = "libc++";
+			CLANG_ENABLE_MODULES = YES;
+			CLANG_ENABLE_OBJC_ARC = YES;
+			CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+			CLANG_WARN_BOOL_CONVERSION = YES;
+			CLANG_WARN_COMMA = YES;
+			CLANG_WARN_CONSTANT_CONVERSION = YES;
+			CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+			CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+			CLANG_WARN_EMPTY_BODY = YES;
+			CLANG_WARN_ENUM_CONVERSION = YES;
+			CLANG_WARN_INFINITE_RECURSION = YES;
+			CLANG_WARN_INT_CONVERSION = YES;
+			CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+			CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+			CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+			CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+			CLANG_WARN_STRICT_PROTOTYPES = YES;
+			CLANG_WARN_SUSPICIOUS_MOVE = YES;
+			CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+			CLANG_WARN_UNREACHABLE_CODE = YES;
+			CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+			CODE_SIGN_IDENTITY = "iPhone Developer";
+			COPY_PHASE_STRIP = NO;
+			DEBUG_INFORMATION_FORMAT = dwarf;
+			ENABLE_STRICT_OBJC_MSGSEND = YES;
+			ENABLE_TESTABILITY = YES;
+			GCC_C_LANGUAGE_STANDARD = gnu11;
+			GCC_DYNAMIC_NO_PIC = NO;
+			GCC_NO_COMMON_BLOCKS = YES;
+			GCC_OPTIMIZATION_LEVEL = 0;
+			GCC_PREPROCESSOR_DEFINITIONS = (
+				"DEBUG=1",
+				"$(inherited)",
 			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+			GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+			GCC_WARN_UNDECLARED_SELECTOR = YES;
+			GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+			GCC_WARN_UNUSED_FUNCTION = YES;
+			GCC_WARN_UNUSED_VARIABLE = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+			MTL_ENABLE_DEBUG_INFO = YES;
+			ONLY_ACTIVE_ARCH = YES;
+			SDKROOT = iphoneos;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 		};
-		504EC3161FED79650016851F /* Build configuration list for PBXNativeTarget "App" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				504EC3171FED79650016851F /* Debug */,
-				504EC3181FED79650016851F /* Release */,
+		name = {
+			0 = D;
+			1 = e;
+			2 = b;
+			3 = u;
+			4 = g;
+		};
+/* End 504EC3141FED79650016851F section */
+
+
+/* Begin 504EC3151FED79650016851F section */
+		isa = {
+			0 = X;
+			1 = C;
+			2 = B;
+			3 = u;
+			4 = i;
+			5 = l;
+			6 = d;
+			7 = C;
+			8 = o;
+			9 = n;
+			10 = f;
+			11 = i;
+			12 = g;
+			13 = u;
+			14 = r;
+			15 = a;
+			16 = t;
+			17 = i;
+			18 = o;
+			19 = n;
+		};
+		buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ANALYZER_NONNULL = YES;
+			CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+			CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+			CLANG_CXX_LIBRARY = "libc++";
+			CLANG_ENABLE_MODULES = YES;
+			CLANG_ENABLE_OBJC_ARC = YES;
+			CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+			CLANG_WARN_BOOL_CONVERSION = YES;
+			CLANG_WARN_COMMA = YES;
+			CLANG_WARN_CONSTANT_CONVERSION = YES;
+			CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+			CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+			CLANG_WARN_EMPTY_BODY = YES;
+			CLANG_WARN_ENUM_CONVERSION = YES;
+			CLANG_WARN_INFINITE_RECURSION = YES;
+			CLANG_WARN_INT_CONVERSION = YES;
+			CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+			CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+			CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+			CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+			CLANG_WARN_STRICT_PROTOTYPES = YES;
+			CLANG_WARN_SUSPICIOUS_MOVE = YES;
+			CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+			CLANG_WARN_UNREACHABLE_CODE = YES;
+			CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+			CODE_SIGN_IDENTITY = "iPhone Developer";
+			COPY_PHASE_STRIP = NO;
+			DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			ENABLE_NS_ASSERTIONS = NO;
+			ENABLE_STRICT_OBJC_MSGSEND = YES;
+			GCC_C_LANGUAGE_STANDARD = gnu11;
+			GCC_NO_COMMON_BLOCKS = YES;
+			GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+			GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+			GCC_WARN_UNDECLARED_SELECTOR = YES;
+			GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+			GCC_WARN_UNUSED_FUNCTION = YES;
+			GCC_WARN_UNUSED_VARIABLE = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+			MTL_ENABLE_DEBUG_INFO = NO;
+			SDKROOT = iphoneos;
+			SWIFT_COMPILATION_MODE = wholemodule;
+			SWIFT_OPTIMIZATION_LEVEL = "-O";
+			VALIDATE_PRODUCT = YES;
+		};
+		name = {
+			0 = R;
+			1 = e;
+			2 = l;
+			3 = e;
+			4 = a;
+			5 = s;
+			6 = e;
+		};
+/* End 504EC3151FED79650016851F section */
+
+
+/* Begin 504EC3171FED79650016851F section */
+		isa = {
+			0 = X;
+			1 = C;
+			2 = B;
+			3 = u;
+			4 = i;
+			5 = l;
+			6 = d;
+			7 = C;
+			8 = o;
+			9 = n;
+			10 = f;
+			11 = i;
+			12 = g;
+			13 = u;
+			14 = r;
+			15 = a;
+			16 = t;
+			17 = i;
+			18 = o;
+			19 = n;
+		};
+		baseConfigurationReference /* debug.xcconfig */ = {
+			0 = 9;
+			1 = 5;
+			2 = 8;
+			3 = D;
+			4 = C;
+			5 = C;
+			6 = 7;
+			7 = 2;
+			8 = 2;
+			9 = D;
+			10 = B;
+			11 = 0;
+			12 = 7;
+			13 = C;
+			14 = 7;
+			15 = 2;
+			16 = 0;
+			17 = 0;
+			18 = E;
+			19 = A;
+			20 = 8;
+			21 = C;
+			22 = 5;
+			23 = F;
+		};
+		buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CODE_SIGN_STYLE = Manual;
+			CURRENT_PROJECT_VERSION = 1;
+			INFOPLIST_FILE = App/Info.plist;
+			IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+			LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
 			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			MARKETING_VERSION = 1.0;
+			OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-DDEBUG\"";
+			PRODUCT_BUNDLE_IDENTIFIER = com.agios.bible;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			CODE_SIGN_IDENTITY = "iPhone Developer";
+			CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
 		};
+		name = {
+			0 = D;
+			1 = e;
+			2 = b;
+			3 = u;
+			4 = g;
+		};
+/* End 504EC3171FED79650016851F section */
 
-		D4C12C0A2AAA248700AAC8A2 /* XCLocalSwiftPackageReference "CapApp-SPM" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = "CapApp-SPM";
-		};
 
-		4D22ABE82AF431CB00220026 /* CapApp-SPM */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = D4C12C0A2AAA248700AAC8A2 /* XCLocalSwiftPackageReference "CapApp-SPM" */;
-			productName = "CapApp-SPM";
+/* Begin 504EC3181FED79650016851F section */
+		isa = {
+			0 = X;
+			1 = C;
+			2 = B;
+			3 = u;
+			4 = i;
+			5 = l;
+			6 = d;
+			7 = C;
+			8 = o;
+			9 = n;
+			10 = f;
+			11 = i;
+			12 = g;
+			13 = u;
+			14 = r;
+			15 = a;
+			16 = t;
+			17 = i;
+			18 = o;
+			19 = n;
 		};
+		buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CODE_SIGN_STYLE = Manual;
+			CURRENT_PROJECT_VERSION = 1;
+			INFOPLIST_FILE = App/Info.plist;
+			IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+			LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
+			);
+			MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.agios.bible;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			CODE_SIGN_IDENTITY = "iPhone Distribution";
+			CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+		};
+		name = {
+			0 = R;
+			1 = e;
+			2 = l;
+			3 = e;
+			4 = a;
+			5 = s;
+			6 = e;
+		};
+/* End 504EC3181FED79650016851F section */
+
+
+/* Begin 504EC2FF1FED79650016851F section */
+		isa = {
+			0 = X;
+			1 = C;
+			2 = C;
+			3 = o;
+			4 = n;
+			5 = f;
+			6 = i;
+			7 = g;
+			8 = u;
+			9 = r;
+			10 = a;
+			11 = t;
+			12 = i;
+			13 = o;
+			14 = n;
+			15 = L;
+			16 = i;
+			17 = s;
+			18 = t;
+		};
+		buildConfigurations = {
+			0 = {
+				value = 504EC3141FED79650016851F;
+				comment = Debug;
+			};
+			1 = {
+				value = 504EC3151FED79650016851F;
+				comment = Release;
+			};
+		};
+		defaultConfigurationIsVisible = {
+		};
+		defaultConfigurationName = {
+			0 = R;
+			1 = e;
+			2 = l;
+			3 = e;
+			4 = a;
+			5 = s;
+			6 = e;
+		};
+/* End 504EC2FF1FED79650016851F section */
+
+
+/* Begin 504EC3161FED79650016851F section */
+		isa = {
+			0 = X;
+			1 = C;
+			2 = C;
+			3 = o;
+			4 = n;
+			5 = f;
+			6 = i;
+			7 = g;
+			8 = u;
+			9 = r;
+			10 = a;
+			11 = t;
+			12 = i;
+			13 = o;
+			14 = n;
+			15 = L;
+			16 = i;
+			17 = s;
+			18 = t;
+		};
+		buildConfigurations = {
+			0 = {
+				value = 504EC3171FED79650016851F;
+				comment = Debug;
+			};
+			1 = {
+				value = 504EC3181FED79650016851F;
+				comment = Release;
+			};
+		};
+		defaultConfigurationIsVisible = {
+		};
+		defaultConfigurationName = {
+			0 = R;
+			1 = e;
+			2 = l;
+			3 = e;
+			4 = a;
+			5 = s;
+			6 = e;
+		};
+/* End 504EC3161FED79650016851F section */
+
+
+/* Begin D4C12C0A2AAA248700AAC8A2 section */
+		isa = {
+			0 = X;
+			1 = C;
+			2 = L;
+			3 = o;
+			4 = c;
+			5 = a;
+			6 = l;
+			7 = S;
+			8 = w;
+			9 = i;
+			10 = f;
+			11 = t;
+			12 = P;
+			13 = a;
+			14 = c;
+			15 = k;
+			16 = a;
+			17 = g;
+			18 = e;
+			19 = R;
+			20 = e;
+			21 = f;
+			22 = e;
+			23 = r;
+			24 = e;
+			25 = n;
+			26 = c;
+			27 = e;
+		};
+		relativePath = {
+			0 = ";
+			1 = C;
+			2 = a;
+			3 = p;
+			4 = A;
+			5 = p;
+			6 = p;
+			7 = -;
+			8 = S;
+			9 = P;
+			10 = M;
+			11 = ";
+		};
+/* End D4C12C0A2AAA248700AAC8A2 section */
+
+
+/* Begin 4D22ABE82AF431CB00220026 section */
+		isa = {
+			0 = X;
+			1 = C;
+			2 = S;
+			3 = w;
+			4 = i;
+			5 = f;
+			6 = t;
+			7 = P;
+			8 = a;
+			9 = c;
+			10 = k;
+			11 = a;
+			12 = g;
+			13 = e;
+			14 = P;
+			15 = r;
+			16 = o;
+			17 = d;
+			18 = u;
+			19 = c;
+			20 = t;
+			21 = D;
+			22 = e;
+			23 = p;
+			24 = e;
+			25 = n;
+			26 = d;
+			27 = e;
+			28 = n;
+			29 = c;
+			30 = y;
+		};
+		package /* XCLocalSwiftPackageReference "CapApp-SPM" */ = {
+			0 = D;
+			1 = 4;
+			2 = C;
+			3 = 1;
+			4 = 2;
+			5 = C;
+			6 = 0;
+			7 = A;
+			8 = 2;
+			9 = A;
+			10 = A;
+			11 = A;
+			12 = 2;
+			13 = 4;
+			14 = 8;
+			15 = 7;
+			16 = 0;
+			17 = 0;
+			18 = A;
+			19 = A;
+			20 = C;
+			21 = 8;
+			22 = A;
+			23 = 2;
+		};
+		productName = {
+			0 = ";
+			1 = C;
+			2 = a;
+			3 = p;
+			4 = A;
+			5 = p;
+			6 = p;
+			7 = -;
+			8 = S;
+			9 = P;
+			10 = M;
+			11 = ";
+		};
+/* End 4D22ABE82AF431CB00220026 section */
+
 	};
 	rootObject = 504EC2FC1FED79650016851F /* Project object */;
 }
