@@ -13,7 +13,7 @@ workflows:
         XCODE_SCHEME: "App"
         BUNDLE_ID: "com.agios.bible"
         WIDGET_BUNDLE_ID: "com.agios.bible.AgiosWidgets"
-        TEAM_ID: "6M4K6CRM7T"
+        TEAM_ID: "XMBVV283C4"
       node: latest
       xcode: latest
       cocoapods: default
