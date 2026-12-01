@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": [ "XMBVV283C4.com.agios.bible" ],
+        "appIDs": [ "6M4K6CRM7T.com.agios.bible" ],
         "components": [
           {
             "/": "/*",
@@ -13,6 +13,6 @@
     ]
   },
   "webcredentials": {
-    "apps": [ "XMBVV283C4.com.agios.bible" ]
+    "apps": [ "6M4K6CRM7T.com.agios.bible" ]
   }
 }

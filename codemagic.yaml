@@ -13,7 +13,7 @@ workflows:
         XCODE_SCHEME: "App"
         BUNDLE_ID: "com.agios.bible"
         WIDGET_BUNDLE_ID: "com.agios.bible.AgiosWidgets"
-        TEAM_ID: "XMBVV283C4"
+        TEAM_ID: "6M4K6CRM7T"
       node: latest
       xcode: latest
       cocoapods: default
@@ -41,14 +41,14 @@ workflows:
         script: |
           # 1. Initialize Keychain
           keychain initialize
-          find ~/Library -name "*.mobileprovision" -delete
+          find ~/Library/MobileDevice/Provisioning\ Profiles -name "*.mobileprovision" -delete || true
           
           # 2. Fetch signing files for both App and Widget
           app-store-connect fetch-signing-files "$BUNDLE_ID" --type IOS_APP_STORE --create
           app-store-connect fetch-signing-files "$WIDGET_BUNDLE_ID" --type IOS_APP_STORE --create
           keychain add-certificates
           
-          # 3. Use profiles in the project
+          # 3. Use profiles in the project (Matches by Bundle ID)
           xcode-project use-profiles --project "$XCODE_PROJECT"
           
           # 4. Build the IPA
