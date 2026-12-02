@@ -58,12 +58,29 @@ workflows:
           
           # 3. Use profiles in the project (Matches by Bundle ID)
           xcode-project use-profiles --project "$XCODE_PROJECT"
-          
-          # 4. Build the IPA
-          xcode-project build-ipa \
-            --project "$XCODE_PROJECT" \
-            --scheme "$XCODE_SCHEME" \
-            --archive-flags "DEVELOPMENT_TEAM=$TEAM_ID"
+
+          # 4. Archive directly so xcodebuild compilation/linking errors are visible
+          mkdir -p build/ios/xcarchive build/ios/ipa
+          ARCHIVE_PATH="build/ios/xcarchive/App.xcarchive"
+
+          xcodebuild \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -archivePath "$ARCHIVE_PATH" \
+            COMPILER_INDEX_STORE_ENABLE=NO \
+            DEVELOPMENT_TEAM="$TEAM_ID" \
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY="Apple Distribution" \
+            archive
+
+          # 5. Export the signed App Store IPA
+          xcodebuild -exportArchive \
+            -archivePath "$ARCHIVE_PATH" \
+            -exportOptionsPlist /Users/builder/export_options.plist \
+            -exportPath build/ios/ipa
     artifacts:
       - build/ios/ipa/*.ipa
     publishing:
