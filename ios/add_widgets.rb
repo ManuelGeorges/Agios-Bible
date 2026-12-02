@@ -17,12 +17,15 @@ puts "Opening project at #{project_path}..."
 project = Xcodeproj::Project.open(project_path)
 
 # 2. إعداد الـ Widget Target
-widget_target = project.targets.find { |t| t.name == widget_name } || project.new_target(:app_extension, widget_name, :ios, '14.0')
+widget_target = project.targets.find { |t| t.name == widget_name } || project.new_target(:app_extension, widget_name, :ios, '15.0')
 
 widget_target.build_configurations.each do |config|
   config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = widget_bundle_id
   config.build_settings['PRODUCT_NAME'] = widget_name
   config.build_settings['SWIFT_VERSION'] = '5.0'
+  config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+  config.build_settings['MARKETING_VERSION'] = '1.0'
+  config.build_settings['CURRENT_PROJECT_VERSION'] = '1'
   config.build_settings['SKIP_INSTALL'] = 'YES'
   config.build_settings['CODE_SIGN_ENTITLEMENTS'] = widget_entitlements_path
   config.build_settings['INFOPLIST_FILE'] = widget_plist_path
