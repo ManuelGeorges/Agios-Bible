@@ -5,8 +5,7 @@ project_path = 'App/App.xcodeproj'
 main_target_name = 'App'
 widget_name = 'AgiosWidget'
 widget_bundle_id = 'com.agios.bible.AgiosWidgets'
-# Use the Team ID found in the Codemagic logs
-team_id = '6M4K6CRM7T'
+team_id = ENV.fetch('TEAM_ID')
 
 # المسارات
 app_entitlements_path = 'App/App.entitlements'
