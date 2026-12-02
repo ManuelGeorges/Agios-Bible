@@ -35,7 +35,7 @@ workflows:
       - name: Increment Build Number
         script: |
           cd ios/App
-          agvtool new-marketing-version Nativity 1.0
+          agvtool new-marketing-version 1.0
           agvtool new-version -all $(date +%s)
       - name: Build and Sign IPA
         script: |
@@ -47,6 +47,14 @@ workflows:
           app-store-connect fetch-signing-files "$BUNDLE_ID" --type IOS_APP_STORE --create
           app-store-connect fetch-signing-files "$WIDGET_BUNDLE_ID" --type IOS_APP_STORE --create
           keychain add-certificates
+
+          echo "Available code-signing identities:"
+          security find-identity -v -p codesigning
+          if ! security find-identity -v -p codesigning | grep -q "Apple Distribution"; then
+            echo "ERROR: No Apple Distribution signing identity with a matching private key was found."
+            echo "Add the matching Distribution certificate (.p12) and password to the ios-secrets Codemagic group."
+            exit 1
+          fi
           
           # 3. Use profiles in the project (Matches by Bundle ID)
           xcode-project use-profiles --project "$XCODE_PROJECT"

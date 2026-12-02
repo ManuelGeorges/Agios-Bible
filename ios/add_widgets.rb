@@ -40,7 +40,8 @@ main_target.build_configurations.each do |config|
   config.build_settings['CODE_SIGN_ENTITLEMENTS'] = app_entitlements_path
   config.build_settings['CODE_SIGN_STYLE'] = 'Manual'
   config.build_settings['DEVELOPMENT_TEAM'] = team_id
-  config.build_settings['CODE_SIGN_IDENTITY'] = 'Apple Distribution'
+  config.build_settings['CODE_SIGN_IDENTITY'] =
+    config.name == 'Debug' ? 'Apple Development' : 'Apple Distribution'
 end
 
 # 4. إضافة الملفات للمشروع
