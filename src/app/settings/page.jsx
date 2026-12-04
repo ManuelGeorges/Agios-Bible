@@ -96,7 +96,13 @@ const Settings = () => {
     tipTime: '15:00',
     appSuggestions: true,
     appSuggestionsTime: '12:00',
-    updateAlerts: true
+    updateAlerts: true,
+    nativityPrayer: true,
+    nativityPrayerTime: '08:00',
+    nativityMessage: true,
+    nativityMessageTime: '12:00',
+    nativityReminder: true,
+    nativityReminderTime: '19:00'
   })
   const router = useRouter()
 
@@ -218,7 +224,10 @@ const Settings = () => {
 
       const savedNotifications = localStorage.getItem('notificationSettings')
       if (savedNotifications) {
-        setNotifications(JSON.parse(savedNotifications))
+        setNotifications((current) => ({
+          ...current,
+          ...JSON.parse(savedNotifications)
+        }))
       }
     }
 
@@ -1517,6 +1526,54 @@ const Settings = () => {
 
                 <span className={styles.sliderRound}></span>
               </label>
+            </div>
+
+            <div className={styles.notificationGroup}>
+              <h3 className={styles.settingLabel}>
+                <Sparkles size={18} className={styles.notifIcon} />
+                {strings.settings.notifications.nativity.title}
+              </h3>
+              {[
+                ['nativityPrayer', 'nativityPrayerTime', 'prayer'],
+                ['nativityMessage', 'nativityMessageTime', 'message'],
+                ['nativityReminder', 'nativityReminderTime', 'reminder']
+              ].map(([key, timeKey, copyKey]) => (
+                <div className={styles.notificationGroup} key={key}>
+                  <div className={styles.notificationItem}>
+                    <div className={styles.notificationInfo}>
+                      <div className={styles.textContainer}>
+                        <span className={styles.settingLabel}>
+                          {strings.settings.notifications.nativity[copyKey].title}
+                        </span>
+                        <p className={styles.subText}>
+                          {strings.settings.notifications.nativity[copyKey].desc}
+                        </p>
+                      </div>
+                    </div>
+                    <label className={styles.switch}>
+                      <input
+                        type="checkbox"
+                        checked={notifications[key]}
+                        onChange={() => updateSubSetting(key, !notifications[key])}
+                        disabled={!masterNotifications}
+                      />
+                      <span className={styles.sliderRound}></span>
+                    </label>
+                  </div>
+
+                  <div className={`${styles.timePickerRow} ${!notifications[key] ? styles.dimmed : ''}`}>
+                    <Clock size={16} />
+                    <span>{strings.settings.notifications.alert_time}</span>
+                    <input
+                      type="time"
+                      value={notifications[timeKey]}
+                      onChange={(event) => updateSubSetting(timeKey, event.target.value)}
+                      className={styles.timeInput}
+                      disabled={!masterNotifications || !notifications[key]}
+                    />
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </div>

@@ -1,6 +1,69 @@
 import { LocalNotifications } from '@capacitor/local-notifications';
 import { Capacitor } from '@capacitor/core';
 import { Preferences } from '@capacitor/preferences';
+import adventData from '../app/data/decemberAdvent.json';
+
+const NATIVITY_NOTIFICATION_IDS = { prayer: 41000, message: 42000, reminder: 43000 };
+const NATIVITY_NOTIFICATION_DAYS = 7;
+const NATIVITY_NOTIFICATION_TIMES = {
+    prayer: { hour: 8, minute: 0 },
+    message: { hour: 12, minute: 0 },
+    reminder: { hour: 19, minute: 0 }
+};
+
+const NATIVITY_NOTIFICATION_COPY = {
+    ar: {
+        prayerTitle: 'صلاة اليوم',
+        messageTitle: 'رسالة اليوم',
+        reminderTitle: 'تذكير الميلاد 🌟',
+        reminderBody: 'افتح أجيوس واقرأ صلاة وتأمل اليوم في رحلة الميلاد.'
+    },
+    en: {
+        prayerTitle: 'Prayer of the Day',
+        messageTitle: 'Message of the Day',
+        reminderTitle: 'Nativity Reminder 🌟',
+        reminderBody: 'Open Agios to read today’s prayer and reflection.'
+    },
+    fr: {
+        prayerTitle: 'Prière du jour',
+        messageTitle: 'Message du jour',
+        reminderTitle: 'Rappel de la Nativité 🌟',
+        reminderBody: 'Ouvrez Agios pour lire la prière et la méditation du jour.'
+    },
+    de: {
+        prayerTitle: 'Gebet des Tages',
+        messageTitle: 'Botschaft des Tages',
+        reminderTitle: 'Weihnachtserinnerung 🌟',
+        reminderBody: 'Öffne Agios für das heutige Gebet und die Betrachtung.'
+    }
+};
+
+const getNativityDayContent = (day, lang) => {
+    const localized = lang === 'ar'
+        ? (day.translations?.ar || day)
+        : lang === 'en'
+            ? (day.en || day)
+            : (day.translations?.[lang] || day);
+    return localized;
+};
+
+const truncateNotificationText = (text, maxLength = 180) => {
+    const plainText = String(text || '')
+        .replace(/\*\*/g, '')
+        .replace(/\*([^*]+)\*/g, '$1')
+        .replace(/\s+/g, ' ')
+        .trim();
+    return plainText.length > maxLength
+        ? `${plainText.slice(0, maxLength - 1).trimEnd()}…`
+        : plainText;
+};
+
+const parseNotificationTime = (time, fallback) => {
+    const match = /^([01]\d|2[0-3]):([0-5]\d)$/.exec(time || '');
+    return match
+        ? { hour: Number(match[1]), minute: Number(match[2]) }
+        : fallback;
+};
 
 const REENGAGEMENT_NOTIFS = {
     ar: [
@@ -63,6 +126,91 @@ export const scheduleReengagementNotifications = async (lang = 'ar') => {
     }
 };
 
+export const scheduleNativityNotifications = async (lang = 'ar') => {
+  if (!Capacitor.isNativePlatform()) return;
+
+  try {
+    const pending = await LocalNotifications.getPending();
+    const idsToCancel = pending.notifications
+      .filter((notification) =>
+        Object.values(NATIVITY_NOTIFICATION_IDS).some((baseId) =>
+          notification.id > baseId && notification.id <= baseId + adventData.totalDays
+        )
+      )
+      .map((notification) => ({ id: notification.id }));
+
+    if (idsToCancel.length > 0) {
+      await LocalNotifications.cancel({ notifications: idsToCancel });
+    }
+
+    const masterEnabled = localStorage.getItem('masterNotifications') !== 'false';
+    const settings = JSON.parse(localStorage.getItem('notificationSettings') || '{}');
+    const permission = await LocalNotifications.checkPermissions();
+    const currentDate = new Date();
+    if (
+      !masterEnabled ||
+      permission.display !== 'granted' ||
+      currentDate.getMonth() !== 11
+    ) {
+      return;
+    }
+
+    const langKey = NATIVITY_NOTIFICATION_COPY[lang] ? lang : 'ar';
+    const copy = NATIVITY_NOTIFICATION_COPY[langKey];
+    const notifications = [];
+
+    for (let offset = 0; offset < NATIVITY_NOTIFICATION_DAYS; offset += 1) {
+      const date = new Date(
+        currentDate.getFullYear(),
+        currentDate.getMonth(),
+        currentDate.getDate() + offset
+      );
+      if (date.getMonth() !== 11) break;
+      const dayNumber = date.getDate();
+      const day = adventData.days.find((item) => item.day === dayNumber);
+      if (!day) continue;
+
+      const localized = getNativityDayContent(day, langKey);
+      const scheduleFor = (type, title, body) => {
+        const settingKey = `nativity${type[0].toUpperCase()}${type.slice(1)}`;
+        if (settings[settingKey] === false) return;
+
+        const { hour, minute } = parseNotificationTime(
+          settings[`${settingKey}Time`],
+          NATIVITY_NOTIFICATION_TIMES[type]
+        );
+        const at = new Date(
+          date.getFullYear(),
+          date.getMonth(),
+          date.getDate(),
+          hour,
+          minute
+        );
+        if (at <= currentDate) return;
+
+        notifications.push({
+          id: NATIVITY_NOTIFICATION_IDS[type] + dayNumber,
+          title,
+          body,
+          schedule: { at },
+          sound: 'default',
+          extra: { url: '/nativity' }
+        });
+      };
+
+      scheduleFor('prayer', copy.prayerTitle, truncateNotificationText(localized.prayer));
+      scheduleFor('message', copy.messageTitle, truncateNotificationText(localized.devotional));
+      scheduleFor('reminder', copy.reminderTitle, copy.reminderBody);
+    }
+
+    if (notifications.length > 0) {
+      await LocalNotifications.schedule({ notifications });
+    }
+  } catch (error) {
+    console.error('Error scheduling Nativity notifications:', error);
+  }
+};
+
 export const syncNotifications = async (passedLang = null) => {
   if (!Capacitor.isNativePlatform()) return;
 
@@ -100,6 +248,8 @@ export const syncNotifications = async (passedLang = null) => {
     if (savedSettings) {
       await Preferences.set({ key: 'notificationSettings', value: savedSettings });
     }
+
+    await scheduleNativityNotifications(currentLang);
 
     // 4. مزامنة الستريك
     const currentStreak = localStorage.getItem('userStreak') || '0';

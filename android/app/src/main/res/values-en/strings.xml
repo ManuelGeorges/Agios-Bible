@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label_nativity_reflection">Nativity Reflection of the Day</string>
+    <string name="widget_label_nativity_prayer">Nativity Prayer of the Day</string>
+    <string name="widget_label_nativity_countdown">Nativity Countdown</string>
+    <string name="widget_label_christmas_badges">December Nativity Badges</string>
+</resources>

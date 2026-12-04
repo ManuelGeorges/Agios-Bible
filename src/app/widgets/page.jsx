@@ -1,25 +1,46 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import styles from './widgets.module.css';
 import { useLanguage } from '../context/LanguageContext';
+import adventData from '../data/decemberAdvent.json';
 import {
     BookOpen,
     Trophy,
     BookMarked,
     Award,
+    Sparkles,
+    Heart,
+    Timer,
+    Star,
     Plus,
     Smartphone,
     Info
 } from 'lucide-react';
 import { Capacitor } from '@capacitor/core';
 import { toast } from 'react-hot-toast';
-import { useRouter } from 'next/navigation';
 
 export default function WidgetsPage() {
-    const { strings, dir, language } = useLanguage();
-    const router = useRouter();
-    const isAndroid = Capacitor.getPlatform() === 'android';
+    const { strings, dir } = useLanguage();
+    const platform = Capacitor.getPlatform();
+    const isAndroid = platform === 'android';
+    const isIOS = platform === 'ios';
+
+    useEffect(() => {
+        if (!isAndroid && !isIOS) return;
+        if (!window.AgiosScannerNative?.updateNativityData) {
+            console.error('Native Nativity widget content sync is unavailable.');
+            toast.error(strings.widgets.native_bridge_not_found);
+            return;
+        }
+
+        try {
+            window.AgiosScannerNative.updateNativityData(JSON.stringify(adventData));
+        } catch (error) {
+            console.error('Failed to sync Nativity widget content:', error);
+            toast.error(strings.widgets.native_bridge_not_found);
+        }
+    }, [isAndroid, isIOS, strings.widgets.native_bridge_not_found]);
 
     const widgetItems = [
         {
@@ -49,6 +70,34 @@ export default function WidgetsPage() {
             desc: strings.widgets.items.points.desc,
             icon: <Award size={28} />,
             color: '#10b981'
+        },
+        {
+            id: 'nativityReflection',
+            title: strings.widgets.items.nativityReflection.title,
+            desc: strings.widgets.items.nativityReflection.desc,
+            icon: <Sparkles size={28} />,
+            color: '#d97706'
+        },
+        {
+            id: 'nativityPrayer',
+            title: strings.widgets.items.nativityPrayer.title,
+            desc: strings.widgets.items.nativityPrayer.desc,
+            icon: <Heart size={28} />,
+            color: '#db2777'
+        },
+        {
+            id: 'nativityCountdown',
+            title: strings.widgets.items.nativityCountdown.title,
+            desc: strings.widgets.items.nativityCountdown.desc,
+            icon: <Timer size={28} />,
+            color: '#2563eb'
+        },
+        {
+            id: 'christmasBadges',
+            title: strings.widgets.items.christmasBadges.title,
+            desc: strings.widgets.items.christmasBadges.desc,
+            icon: <Star size={28} />,
+            color: '#7c3aed'
         }
     ];
 
@@ -62,7 +111,7 @@ export default function WidgetsPage() {
             window.AgiosScannerNative.pinWidget(id);
             toast.success(strings.widgets.success_toast);
         } else {
-            toast.error("Native Bridge not found");
+            toast.error(strings.widgets.native_bridge_not_found);
         }
     };
 
@@ -94,7 +143,9 @@ export default function WidgetsPage() {
                         ) : (
                             <div className={styles.platformBadge}>
                                 <Smartphone size={14} />
-                                <span>Android Only</span>
+                                <span>
+                                    {isIOS ? strings.widgets.ios_add_label : strings.widgets.native_app_only_label}
+                                </span>
                             </div>
                         )}
                     </div>
@@ -105,7 +156,7 @@ export default function WidgetsPage() {
                 <div className={styles.iosNote}>
                     <Info className={styles.iosNoteIcon} size={24} />
                     <p className={styles.iosNoteText}>
-                        {language === 'ar' ? strings.widgets.how_to_ios : strings.widgets.how_to_ios}
+                        {isIOS ? strings.widgets.how_to_ios : strings.widgets.native_app_only_note}
                     </p>
                 </div>
             )}

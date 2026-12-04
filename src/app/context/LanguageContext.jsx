@@ -39,15 +39,7 @@ const BUNDLED_TRANSLATIONS = {
     ar: arabicTranslations,
     en: englishTranslations,
     fr: frenchTranslations,
-    de: germanTranslations
-};
-
-const BIBLE_FILE_MAP = {
-    ar: "ar_svd_no_tashkeel.json",
-    en: "en_web.json",
-    fr: "fr_segond.json",
-    de: "de_luther.json",
-    es: "es_rvr1960.json"
+    de: { ...germanTranslations, ...germanTranslations.home }
 };
 
 const SHARED_FILES = [
@@ -64,10 +56,6 @@ const getAuxFiles = (lang) => {
         {
             folder,
             fileName: `dailyQuestions_${lang}.json`
-        },
-        {
-            folder,
-            fileName: BIBLE_FILE_MAP[lang] || BIBLE_FILE_MAP.ar
         }
     ];
 };
@@ -600,6 +588,21 @@ export function LanguageProvider({ children }) {
 
         void syncLang();
     }, [language, dir, isHydrated]);
+
+    useEffect(() => {
+        const platform = Capacitor.getPlatform();
+        if (!isHydrated || !strings?.widgets || (platform !== "android" && platform !== "ios")) {
+            return;
+        }
+
+        try {
+            window.AgiosScannerNative?.updateWidgetTranslations(
+                JSON.stringify({ language, widgets: strings.widgets })
+            );
+        } catch (error) {
+            console.error("Widget Translation Sync Error:", error);
+        }
+    }, [language, strings, isHydrated]);
 
     // =====================================================
     // Sync theme

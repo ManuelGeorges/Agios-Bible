@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label_nativity_reflection">Weihnachtsbetrachtung des Tages</string>
+    <string name="widget_label_nativity_prayer">Weihnachtsgebet des Tages</string>
+    <string name="widget_label_nativity_countdown">Countdown zum Weihnachtsfest</string>
+    <string name="widget_label_christmas_badges">Dezember-Abzeichen zur Geburt Christi</string>
+</resources>

@@ -3,6 +3,7 @@ package com.agios.bible;
 import android.content.Context;
 import android.util.Log;
 import org.json.JSONObject;
+import java.util.Iterator;
 
 public class TranslationHelper {
     private static final String TAG = "AgiosTranslation";
@@ -12,6 +13,8 @@ public class TranslationHelper {
     public static String getString(Context context, String keyPath, String defaultValue) {
         try {
             String lang = DataHelper.getLang(context);
+            String syncedString = getSyncedString(context, lang, keyPath);
+            if (syncedString != null) return syncedString;
 
             if (translations == null || !currentLang.equals(lang)) {
                 currentLang = lang;
@@ -39,6 +42,28 @@ public class TranslationHelper {
         }
     }
 
+    private static String getSyncedString(Context context, String lang, String keyPath) {
+        try {
+            String content = context.getSharedPreferences("AgiosWidgetCache", Context.MODE_PRIVATE)
+                    .getString("nativityWidgetTranslations", null);
+            if (content == null || content.isEmpty()) return null;
+
+            JSONObject current = new JSONObject(content);
+            if (!lang.equals(current.optString("language"))) return null;
+
+            String[] keys = keyPath.split("\\.");
+            for (int i = 0; i < keys.length - 1; i++) {
+                current = current.optJSONObject(keys[i]);
+                if (current == null) return null;
+            }
+            String result = current.optString(keys[keys.length - 1], null);
+            return result == null || result.isEmpty() ? null : result;
+        } catch (Exception e) {
+            Log.e(TAG, "Error reading synced widget string: " + keyPath, e);
+            return null;
+        }
+    }
+
     private static JSONObject loadTranslationFile(Context context, String lang) {
         String folder = DataHelper.getLanguageFolder(lang);
         String[] possibleFileNames = {
@@ -56,7 +81,16 @@ public class TranslationHelper {
             try {
                 if (content != null && !content.isEmpty()) {
                     Log.d(TAG, "Successfully loaded translation: " + fileName);
-                    return new JSONObject(content);
+                    JSONObject result = new JSONObject(content);
+                    JSONObject home = result.optJSONObject("home");
+                    if ("de".equals(lang) && home != null) {
+                        Iterator<String> keys = home.keys();
+                        while (keys.hasNext()) {
+                            String key = keys.next();
+                            result.put(key, home.get(key));
+                        }
+                    }
+                    return result;
                 }
             } catch (Exception e) {
                 Log.e(TAG, "Error parsing JSON: " + fileName);

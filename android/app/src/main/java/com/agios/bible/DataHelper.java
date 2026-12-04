@@ -18,6 +18,7 @@ import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.List;
 import java.util.Locale;
+import java.util.TimeZone;
 
 public class DataHelper {
     private static final String TAG = "AgiosDataHelper";
@@ -28,7 +29,7 @@ public class DataHelper {
     private static String cachedLang = null;
     private static long lastLangCheck = 0;
 
-    public static String getLang(Context context) {
+    public static synchronized String getLang(Context context) {
         long now = System.currentTimeMillis();
         if (cachedLang != null && (now - lastLangCheck < 10000)) {
             return cachedLang;
@@ -62,6 +63,37 @@ public class DataHelper {
         }
     }
 
+    public static synchronized void setCachedLanguage(String language) {
+        if (language == null) return;
+        String normalized = language.toLowerCase().split("-")[0].split("_")[0];
+        if (normalized.equals("ar") || normalized.equals("en") || normalized.equals("fr") || normalized.equals("de")) {
+            cachedLang = normalized;
+            lastLangCheck = System.currentTimeMillis();
+        }
+    }
+
+    public static void updateWidgetTranslations(Context context, String localizedStrings) {
+        if (context == null || localizedStrings == null || localizedStrings.isEmpty()) return;
+        try {
+            JSONObject translated = new JSONObject(localizedStrings);
+            String language = translated.optString("language", "");
+            if (translated.optJSONObject("widgets") == null ||
+                    !(language.equals("ar") || language.equals("en") || language.equals("fr") || language.equals("de"))) {
+                Log.e(TAG, "Invalid localized widget translation data");
+                return;
+            }
+
+            context.getSharedPreferences(CACHE_PREFS, Context.MODE_PRIVATE)
+                    .edit()
+                    .putString("nativityWidgetTranslations", localizedStrings)
+                    .apply();
+            setCachedLanguage(language);
+            updateAllWidgets(context);
+        } catch (Exception e) {
+            Log.e(TAG, "Could not sync localized widget translations", e);
+        }
+    }
+
     public static boolean isDarkTheme(Context context) {
         try {
             if (context == null) return false;
@@ -82,7 +114,16 @@ public class DataHelper {
             AppWidgetManager am = AppWidgetManager.getInstance(appCtx);
             if (am == null) return;
 
-            Class<?>[] providers = {VerseWidgetProvider.class, QuestionWidgetProvider.class, StudyPlanWidgetProvider.class, PointsWidgetProvider.class};
+            Class<?>[] providers = {
+                VerseWidgetProvider.class,
+                QuestionWidgetProvider.class,
+                StudyPlanWidgetProvider.class,
+                PointsWidgetProvider.class,
+                NativityReflectionWidgetProvider.class,
+                NativityPrayerWidgetProvider.class,
+                NativityCountdownWidgetProvider.class,
+                ChristmasBadgesWidgetProvider.class
+            };
             
             for (Class<?> provider : providers) {
                 try {
@@ -200,6 +241,79 @@ public class DataHelper {
             }
         }
         return null;
+    }
+
+    public static JSONObject getTodayNativityDay(Context context) {
+        if (context == null) return null;
+
+        Calendar today = Calendar.getInstance(TimeZone.getTimeZone("Africa/Cairo"));
+        if (today.get(Calendar.YEAR) != 2026 || today.get(Calendar.MONTH) != Calendar.DECEMBER) {
+            return null;
+        }
+
+        SharedPreferences cache = context.getSharedPreferences(CACHE_PREFS, Context.MODE_PRIVATE);
+        String content = cache.getString("nativityAdventData", null);
+        if (content == null || content.isEmpty()) return null;
+
+        try {
+            JSONArray days = new JSONObject(content).optJSONArray("days");
+            if (days == null) {
+                Log.e(TAG, "Nativity widget data has no days array");
+                return null;
+            }
+
+            String lang = getLang(context);
+            int currentDay = today.get(Calendar.DAY_OF_MONTH);
+            for (int i = 0; i < days.length(); i++) {
+                JSONObject day = days.optJSONObject(i);
+                if (day == null || day.optInt("day") != currentDay) continue;
+
+                JSONObject translations = day.optJSONObject("translations");
+                JSONObject localized = lang.equals("ar")
+                        ? translations == null ? null : translations.optJSONObject("ar")
+                        : lang.equals("en")
+                            ? day.optJSONObject("en")
+                            : translations == null ? null : translations.optJSONObject(lang);
+
+                if (localized == null) {
+                    Log.e(TAG, "Missing " + lang + " Nativity content for day " + currentDay);
+                    return null;
+                }
+
+                JSONObject result = new JSONObject();
+                result.put("title", localized.optString("title", day.optString("title")));
+                result.put("devotional", localized.optString("devotional"));
+                result.put("prayer", localized.optString("prayer"));
+                return result;
+            }
+            Log.e(TAG, "Nativity widget data is missing day " + currentDay);
+        } catch (Exception e) {
+            Log.e(TAG, "Could not read Nativity widget data", e);
+        }
+        return null;
+    }
+
+    public static long[] getNativityCountdown() {
+        Calendar now = Calendar.getInstance();
+        Calendar target = Calendar.getInstance();
+        int targetYear = now.get(Calendar.YEAR);
+        int currentMonth = now.get(Calendar.MONTH);
+        if ((currentMonth == Calendar.JANUARY && now.get(Calendar.DAY_OF_MONTH) > 7)
+                || currentMonth > Calendar.JANUARY) {
+            targetYear++;
+        }
+        target.set(Calendar.YEAR, targetYear);
+        target.set(Calendar.MONTH, Calendar.JANUARY);
+        target.set(Calendar.DAY_OF_MONTH, 7);
+        target.set(Calendar.HOUR_OF_DAY, 0);
+        target.set(Calendar.MINUTE, 0);
+        target.set(Calendar.SECOND, 0);
+        target.set(Calendar.MILLISECOND, 0);
+        long remainingSeconds = Math.max(0, (target.getTimeInMillis() - now.getTimeInMillis()) / 1000);
+        long days = remainingSeconds / 86400;
+        long hours = (remainingSeconds % 86400) / 3600;
+        long minutes = (remainingSeconds % 3600) / 60;
+        return new long[]{days, hours, minutes};
     }
 
     public static JSONObject getTodayData(Context context, String path) {

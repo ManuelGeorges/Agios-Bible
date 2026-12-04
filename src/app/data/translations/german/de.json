@@ -161,8 +161,11 @@
       "title": "Widgets",
       "subtitle": "Füge deine wichtigsten Infos zu deinem Startbildschirm hinzu für schnellen Zugriff",
       "add_to_home": "Zum Startbildschirm hinzufügen",
-      "android_only": "Diese Funktion ist nun sowohl für Android- als auch für iOS-Benutzer verfügbar",
-      "how_to_ios": "Um ein Widget auf dem iPhone hinzuzufügen, drücke lange auf den Startbildschirm und wähle Agios Bible",
+      "android_only": "Das direkte Hinzufügen eines Widgets ist nur unter Android verfügbar.",
+      "how_to_ios": "Öffne zuerst die Widget-Seite in Agios Bible, um die Inhalte zu synchronisieren. Halte anschließend auf dem iPhone einen freien Bereich des Home-Bildschirms gedrückt, tippe auf +, suche nach Agios Bible und wähle ein Widget aus.",
+      "ios_add_label": "Über den iPhone-Home-Bildschirm hinzufügen",
+      "native_app_only_label": "In der mobilen Agios-App öffnen",
+      "native_app_only_note": "Home-Bildschirm-Widgets sind in den Agios-Apps für Android und iOS verfügbar.",
       "items": {
         "verse": {
           "title": "Vers des Tages",
@@ -179,8 +182,39 @@
         "points": {
           "title": "Meine Punkte & Streak",
           "desc": "Überwache deine Punkte und aufeinanderfolgenden Interaktionstage"
+        },
+        "nativityReflection": {
+          "title": "Weihnachtsbetrachtung des Tages",
+          "desc": "Lies die heutige Betrachtung aus dem Dezember-Weg zur Krippe"
+        },
+        "nativityPrayer": {
+          "title": "Weihnachtsgebet des Tages",
+          "desc": "Das heutige Gebet aus dem Dezember-Weg zur Krippe"
+        },
+        "nativityCountdown": {
+          "title": "Countdown zum Weihnachtsfest",
+          "desc": "Verfolge die verbleibende Zeit bis zum Weihnachtsfest am 7. Januar"
+        },
+        "christmasBadges": {
+          "title": "Dezember-Abzeichen zur Geburt Christi",
+          "desc": "Verfolge deine Abzeichen aus der Herausforderung im Dezember 2026"
         }
       },
+      "android_only_label": "Nur Android",
+      "native_bridge_not_found": "Der Widgetdienst ist nicht verfügbar. Bitte aktualisiere die App.",
+      "reflection_unavailable": "Die heutige Betrachtung ist während des Dezember-Wegs verfügbar.",
+      "prayer_unavailable": "Das heutige Gebet ist während des Dezember-Wegs verfügbar.",
+      "nativity_data_unavailable": "Öffne in Agios Bible die Widget-Seite, um die Weihnachtsinhalte zu synchronisieren.",
+      "badge_progress": "{count} / 8 Abzeichen erhalten",
+      "days_label": "Tage",
+      "day_label": "Tag",
+      "hours_label": "Stunden",
+      "hour_label": "Stunde",
+      "minutes_label": "Minuten",
+      "minute_label": "Minute",
+      "countdown_label": "Verbleibende Zeit bis zum Weihnachtsfest am 7. Januar",
+      "prayer_today_label": "Heutiges Gebet",
+      "badge_challenge_label": "Herausforderung zur Geburt Christi im Dezember 2026",
       "success_toast": "Das System wird dich nun bitten, das Hinzufügen des Tools zu bestätigen"
     },
     "nativity": {
@@ -223,7 +257,14 @@
       "aria_day": "Tag {day}: {title}",
       "verse_hint": "Tippen, um das vollständige Kapitel in der Heiligen Schrift zu lesen",
       "share_dialog_title": "Heutige Betrachtung teilen",
-      "share_suffix": "Betrachtungen zur Dezember-Reise in Agios Bible 🌟"
+      "share_suffix": "Betrachtungen zur Dezember-Reise in Agios Bible 🌟",
+      "challenge_login_title": "Melde dich an, um die Weihnachts-Challenge zu starten",
+      "challenge_login_description": "Melde dich an, um die Challenge zu beginnen, Abzeichen zu sammeln und deinen Fortschritt zu speichern.",
+      "challenge_login_action": "Anmelden",
+      "challenge_popup_title": "Starte die Weihnachts-Challenge 2026",
+      "challenge_popup_description": "Sammle alle sieben Abzeichen der Challenge und erhalte das Abzeichen „Der Auserwählte Stern“.",
+      "challenge_popup_action": "Challenge starten",
+      "challenge_popup_dismiss": "Später"
     },
     "settings": {
       "title": "Einstellungen",
@@ -294,6 +335,21 @@
         "updates": {
           "title": "Update-Benachrichtigungen",
           "desc": "Benachrichtigung, wenn eine neue Version der App verfügbar ist"
+        },
+        "nativity": {
+          "title": "Benachrichtigungen zur Weihnachtsfastenzeit",
+          "prayer": {
+            "title": "Gebet des Tages",
+            "desc": "Erhalte täglich ein Gebet aus dem Weg zur Geburt Christi"
+          },
+          "message": {
+            "title": "Botschaft des Tages",
+            "desc": "Erhalte die tägliche Betrachtung aus dem Weg zur Geburt Christi"
+          },
+          "reminder": {
+            "title": "Erinnerung zum Öffnen der App",
+            "desc": "Tägliche Erinnerung, Agios zu öffnen und den Weg zur Geburt Christi fortzusetzen"
+          }
         }
       },
       "account": {
@@ -531,6 +587,7 @@
       "share_title": "Agios App",
       "share_text": "Lade die Agios-App herunter und lies die Bibel auf eine neue Weise!",
       "share_dialog": "App mit Freunden teilen",
+      "share_invite_copied": "Einladungstext und Link kopiert",
       "share_not_supported": "Teilen im Browser nicht unterstützt",
       "points_label": "XP",
       "search_friends": "Nach Freunden suchen...",

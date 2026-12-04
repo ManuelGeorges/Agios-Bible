@@ -163,8 +163,11 @@
     "title": "Widgets",
     "subtitle": "Add your most important info to your home screen for quick access",
     "add_to_home": "Add to Home Screen",
-    "android_only": "This feature is now available for both Android and iOS users",
-    "how_to_ios": "To add a widget on iPhone, long press on the home screen and select Agios Bible",
+    "android_only": "Adding a widget directly is available on Android only.",
+    "how_to_ios": "First open the Widgets page in Agios Bible to sync the content. Then on iPhone, touch and hold an empty area of the Home Screen, tap +, search for Agios Bible, and choose a widget.",
+    "ios_add_label": "Add from the iPhone Home Screen",
+    "native_app_only_label": "Open in the Agios mobile app",
+    "native_app_only_note": "Home-screen widgets are available in the Agios Android and iOS apps.",
     "items": {
       "verse": {
         "title": "Verse of the Day",
@@ -181,14 +184,45 @@
       "points": {
         "title": "My Points & Streak",
         "desc": "Monitor your points and consecutive interaction days"
+      },
+      "nativityReflection": {
+        "title": "Nativity Reflection of the Day",
+        "desc": "Read today's reflection from the December Nativity journey"
+      },
+      "nativityPrayer": {
+        "title": "Nativity Prayer of the Day",
+        "desc": "Keep today's prayer from the December Nativity journey close"
+      },
+      "nativityCountdown": {
+        "title": "Nativity Countdown",
+        "desc": "See the time remaining until the Nativity feast on January 7"
+      },
+      "christmasBadges": {
+        "title": "December Nativity Badges",
+        "desc": "Track your earned badges in the December 2026 challenge"
       }
     },
+    "android_only_label": "Android only",
+    "native_bridge_not_found": "The widget service is unavailable. Please update the app.",
+    "reflection_unavailable": "Today's reflection is available during the December journey.",
+    "prayer_unavailable": "Today's prayer is available during the December journey.",
+    "nativity_data_unavailable": "Open the Widgets page in Agios Bible to sync the Nativity content.",
+    "badge_progress": "{count} / 8 badges earned",
+    "days_label": "days",
+    "day_label": "day",
+    "hours_label": "hours",
+    "hour_label": "hour",
+    "minutes_label": "minutes",
+    "minute_label": "minute",
+    "countdown_label": "Time until the Nativity feast on January 7",
+    "prayer_today_label": "Today's prayer",
+    "badge_challenge_label": "December 2026 Nativity challenge",
     "success_toast": "The system will now ask you to confirm adding the tool"
   },
   "nativity": {
     "badge": "December Journey to the Manger (31 Days)",
     "title": "December Journey to the Manger",
-    "subtitle": "31 days of readings, prophecies, and patristic reflections awaiting the Nativity of Christ",
+    "subtitle": "A 31-day devotional journey through Bible readings and reflections on the Nativity; not an official church lectionary calendar",
     "countdown_label": "Countdown to Feast of the Nativity (January 7)",
     "days": "Days",
     "hours": "Hours",
@@ -225,7 +259,14 @@
     "aria_day": "Day {day}: {title}",
     "verse_hint": "Tap to read the full chapter in the Holy Bible",
     "share_dialog_title": "Share today's reflection",
-    "share_suffix": "December Journey reflections in Agios Bible 🌟"
+    "share_suffix": "December Journey reflections in Agios Bible 🌟",
+    "challenge_login_title": "Sign in to start the Nativity Challenge",
+    "challenge_login_description": "Sign in to begin the challenge, earn badges, and save your progress.",
+    "challenge_login_action": "Sign in",
+    "challenge_popup_title": "Start the 2026 Christmas Badge Challenge",
+    "challenge_popup_description": "Complete the challenge and earn all seven badges to receive the Chosen Star badge.",
+    "challenge_popup_action": "Start the challenge",
+    "challenge_popup_dismiss": "Maybe later"
   },
   "settings": {
     "title": "Settings",
@@ -296,6 +337,21 @@
       "updates": {
         "title": "Update Notifications",
         "desc": "Alert when a new version of the app is available"
+      },
+      "nativity": {
+        "title": "Nativity Fast Notifications",
+        "prayer": {
+          "title": "Prayer of the Day",
+          "desc": "Receive a daily prayer from the Nativity journey"
+        },
+        "message": {
+          "title": "Message of the Day",
+          "desc": "Receive the daily reflection from the Nativity journey"
+        },
+        "reminder": {
+          "title": "App Opening Reminder",
+          "desc": "A daily reminder to open Agios and continue the Nativity journey"
+        }
       }
     },
     "account": {
@@ -537,6 +593,7 @@
     "share_title": "Agios App",
     "share_text": "Download the Agios app and read the Bible in a new way!",
     "share_dialog": "Share the app with friends",
+    "share_invite_copied": "Invitation message and link copied",
     "share_not_supported": "Sharing not supported in browser",
     "points_label": "XP",
     "search_friends": "Search for friends...",

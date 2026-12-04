@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label_nativity_reflection">Méditation du jour sur la Nativité</string>
+    <string name="widget_label_nativity_prayer">Prière du jour sur la Nativité</string>
+    <string name="widget_label_nativity_countdown">Compte à rebours de la Nativité</string>
+    <string name="widget_label_christmas_badges">Badges de la Nativité de décembre</string>
+</resources>

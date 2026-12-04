@@ -50,6 +50,15 @@
     "no_account": "Vous n'avez pas de compte ?",
     "create_account": "Cr├⌐er un compte"
   },
+  "nativity": {
+    "challenge_login_title": "Connectez-vous pour commencer le défi de la Nativité",
+    "challenge_login_description": "Connectez-vous pour participer au défi, gagner des badges et sauvegarder votre progression.",
+    "challenge_login_action": "Se connecter",
+    "challenge_popup_title": "Participez au défi des badges de Noël 2026",
+    "challenge_popup_description": "Remportez les sept badges du défi pour obtenir le badge de l’Étoile choisie.",
+    "challenge_popup_action": "Commencer le défi",
+    "challenge_popup_dismiss": "Plus tard"
+  },
   "signup": {
     "title": "Cr├⌐er un nouveau compte",
     "first_name": "Pr├⌐nom",
@@ -142,8 +151,11 @@
     "title": "Widgets",
     "subtitle": "Ajoutez vos infos les plus importantes ├á votre ├⌐cran d'accueil pour un acc├¿s rapide",
     "add_to_home": "Ajouter ├á l'├⌐cran d'accueil",
-    "android_only": "Cette fonctionnalit├⌐ est d├⌐sormais disponible pour les utilisateurs d'Android et d'iOS",
-    "how_to_ios": "Pour ajouter un widget on iPhone, appuyez longuement sur l'├⌐cran d'accueil et s├⌐lectionnez Agios Bible",
+    "android_only": "L'ajout direct d'un widget est disponible uniquement sur Android.",
+    "how_to_ios": "Ouvrez d'abord la page Widgets d'Agios Bible pour synchroniser le contenu. Sur iPhone, maintenez ensuite le doigt sur une zone vide de l'écran d'accueil, touchez +, recherchez Agios Bible, puis choisissez un widget.",
+    "ios_add_label": "Ajouter depuis l'écran d'accueil de l'iPhone",
+    "native_app_only_label": "Ouvrez l'application mobile Agios",
+    "native_app_only_note": "Les widgets d'écran d'accueil sont disponibles dans les applications Agios pour Android et iOS.",
     "items": {
       "verse": {
         "title": "Verset du jour",
@@ -160,9 +172,40 @@
       "points": {
         "title": "Mes points & S├⌐rie",
         "desc": "Suivez vos points et vos jours d'engagement cons├⌐cutifs"
+      },
+      "nativityReflection": {
+        "title": "Méditation du jour sur la Nativité",
+        "desc": "Lisez la méditation du jour du parcours de décembre"
+      },
+      "nativityPrayer": {
+        "title": "Prière du jour sur la Nativité",
+        "desc": "Gardez près de vous la prière du jour du parcours de décembre"
+      },
+      "nativityCountdown": {
+        "title": "Compte à rebours de la Nativité",
+        "desc": "Consultez le temps restant avant la fête de la Nativité, le 7 janvier"
+      },
+      "christmasBadges": {
+        "title": "Badges de la Nativité de décembre",
+        "desc": "Suivez vos badges obtenus dans le défi de décembre 2026"
       }
     },
-    "success_toast": "Le syst├¿me va maintenant vous demander de confirmer l'ajout de l'outil"
+    "android_only_label": "Android uniquement",
+    "native_bridge_not_found": "Le service de widgets est indisponible. Veuillez mettre l'application à jour.",
+    "reflection_unavailable": "La méditation du jour est disponible pendant le parcours de décembre.",
+    "prayer_unavailable": "La prière du jour est disponible pendant le parcours de décembre.",
+    "nativity_data_unavailable": "Ouvrez la page Widgets d'Agios Bible pour synchroniser le contenu de la Nativité.",
+    "badge_progress": "{count} / 8 badges obtenus",
+    "days_label": "jours",
+    "day_label": "jour",
+    "hours_label": "heures",
+    "hour_label": "heure",
+    "minutes_label": "minutes",
+    "minute_label": "minute",
+    "countdown_label": "Temps restant avant la fête de la Nativité, le 7 janvier",
+    "prayer_today_label": "Prière du jour",
+    "badge_challenge_label": "Défi de la Nativité de décembre 2026",
+    "success_toast": "Le système va maintenant vous demander de confirmer l'ajout de l'outil"
   },
   "settings": {
     "title": "Param├¿tres",
@@ -232,6 +275,21 @@
       "updates": {
         "title": "Notifications de mise ├á jour",
         "desc": "Alerte lorsqu'une nouvelle version de l'application est disponible"
+      },
+      "nativity": {
+        "title": "Notifications du jeûne de la Nativité",
+        "prayer": {
+          "title": "Prière du jour",
+          "desc": "Recevoir chaque jour une prière du parcours de la Nativité"
+        },
+        "message": {
+          "title": "Message du jour",
+          "desc": "Recevoir la méditation quotidienne du parcours de la Nativité"
+        },
+        "reminder": {
+          "title": "Rappel d'ouverture de l'application",
+          "desc": "Un rappel quotidien pour ouvrir Agios et continuer le parcours de la Nativité"
+        }
       }
     },
     "account": {
@@ -478,8 +536,9 @@
     "delete_confirm": "├ètes-vous s├╗r de vouloir supprimer votre compte ?",
     "version": "Agios App - Version 2.6.2",
     "share_title": "Application Agios",
-    "share_text": "T├⌐l├⌐chargez l'application Agios and lisez la Bible d'une nouvelle fa├ºon !",
-    "share_dialog": "Partager l'application with des amis",
+    "share_text": "Rejoignez-moi sur l’application Agios et découvrez une nouvelle façon de lire la Bible !",
+    "share_dialog": "Partager l’application avec des amis",
+    "share_invite_copied": "Message d’invitation et lien copiés",
     "share_not_supported": "Partage non support├⌐ par le navigateur",
     "points_label": "XP",
     "search_friends": "Rechercher des amis...",

@@ -7,24 +7,9 @@ import { Filesystem, Directory } from '@capacitor/filesystem';
 import { Preferences } from '@capacitor/preferences';
 import { toast } from 'react-hot-toast';
 import { useLanguage } from './LanguageContext';
-import { languageManager } from '../../services/languageManager';
 
 const AudioContext = createContext();
 const AudioProgressContext = createContext({ currentTime: 0, duration: 0 });
-
-const FOLDER_MAP = {
-    ar: 'arabic',
-    en: 'English',
-    de: 'german',
-    fr: 'French'
-};
-
-const BIBLE_FILE_MAP = {
-    ar: 'ar_svd_no_tashkeel.json',
-    en: 'en_web.json',
-    fr: 'fr_segond.json',
-    de: 'de_luther.json'
-};
 
 // كام ثانية نقبل الفرق بينها وبين البداية/النهاية عشان "نستأنف" التشغيل بدل ما نبدأ من الصفر
 const RESUME_MIN_OFFSET = 5;
@@ -70,7 +55,6 @@ export function AudioProvider({ children }) {
     const [timeLeft, setTimeLeft] = useState(null); // الثواني المتبقية
 
     const [currentLocation, setCurrentLocation] = useState({ bookIdx: -1, chapIdx: -1 });
-    const [bibleData, setBibleData] = useState(null);
     const [navigationCallback, setNavigationCallbackState] = useState(null);
     // FIX #A3: callback ثانٍ "بدون آثار جانبية" يسمح بمعرفة الإصحاح الجاي/اللي فات
     // من غير ما يحرّك شاشة القراءة، عشان نقدر نعمل prefetch هادئ في الخلفية.
@@ -82,7 +66,6 @@ export function AudioProvider({ children }) {
     const fetchingRef = useRef(null);
     const currentLocationRef = useRef({ bookIdx: -1, chapIdx: -1 });
     const downloadingRef = useRef({});
-    const dataLoadTokenRef = useRef(0);
 
     // FIX #A4: توكن لكل طلب تنقل/تشغيل، عشان لو المستخدم دوس "التالي" أكتر من مرة بسرعة
     // ميحصلش تعارض بين نتيجتين شبكة راجعين في نفس الوقت (آخر طلب هو اللي يفوز فعلاً).
@@ -490,18 +473,18 @@ export function AudioProvider({ children }) {
             target = navigationCallback(direction);
         } else {
             const { bookIdx, chapIdx } = currentLocationRef.current;
-            if (bookIdx === -1 || !bibleData) return;
+            if (bookIdx === -1) return;
 
             let bIdx = bookIdx;
             let cIdx = chapIdx + direction;
-            const currentBookChapters = bibleData[bIdx]?.chapters || [];
+            const currentBookChapters = bookNames[bIdx]?.chapters || 0;
 
-            if (cIdx < 0 || cIdx >= currentBookChapters.length) {
+            if (cIdx < 0 || cIdx >= currentBookChapters) {
                 if (direction > 0 && bIdx < bookNames.length - 1) {
                     bIdx++; cIdx = 0;
                 } else if (direction < 0 && bIdx > 0) {
                     bIdx--;
-                    cIdx = (bibleData[bIdx]?.chapters?.length || 1) - 1;
+                    cIdx = (bookNames[bIdx]?.chapters || 1) - 1;
                 } else {
                     return;
                 }
@@ -517,7 +500,7 @@ export function AudioProvider({ children }) {
         if (myToken !== requestTokenRef.current) return;
 
         if (data) playTrack(data.url, data.title, data.times, target.bookIdx, target.chapIdx, forceOpen, { allowResume: false });
-    }, [navigationCallback, bibleData, bookNames, fetchAudioData, playTrack]);
+    }, [navigationCallback, bookNames, fetchAudioData, playTrack]);
 
     // FIX #A8: prefetch هادئ للإصحاح الجاي في الخلفية أول ما التشغيل الحالي يبدأ،
     // عشان لما يخلص المقطع ويحصل autoplay يبقى الطلب جاهز فورًا من غير أي تأخير محسوس.
@@ -542,30 +525,6 @@ export function AudioProvider({ children }) {
         const t = setTimeout(doPrefetch, 3000);
         return () => { cancelled = true; clearTimeout(t); };
     }, [isPlaying, currentLocation, peekNavigationCallback, bookNames, downloadedChapters, fetchAudioData]);
-
-    useEffect(() => {
-        const loadInitialData = async () => {
-            const myToken = ++dataLoadTokenRef.current;
-            try {
-                const folder = FOLDER_MAP[language] || 'arabic';
-                const fileName = BIBLE_FILE_MAP[language] || BIBLE_FILE_MAP.ar;
-
-                const data = await languageManager.getFile(folder, fileName);
-
-                if (myToken !== dataLoadTokenRef.current) return;
-
-                if (!data) {
-                    throw new Error(`Failed to load ${fileName}`);
-                }
-
-                setBibleData(data);
-            } catch (e) {
-                console.error("AudioContext Data Load Error:", e);
-                if (myToken === dataLoadTokenRef.current && strings) setBibleData(strings);
-            }
-        };
-        if (language) loadInitialData();
-    }, [language, strings]);
 
     useEffect(() => {
         if (audioRef.current) {

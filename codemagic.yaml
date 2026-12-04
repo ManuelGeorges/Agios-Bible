@@ -1,10 +1,13 @@
+
 workflows:
   ios-testflight:
-    name: iOS TestFlight Build
+    name: iOS TestFlight + Crash Diagnostics
     max_build_duration: 60
     instance_type: mac_mini_m1
+
     integrations:
       app_store_connect: "Agios App Store Key"
+
     environment:
       groups:
         - ios-secrets
@@ -17,50 +20,65 @@ workflows:
       node: latest
       xcode: latest
       cocoapods: default
+
     scripts:
       - name: Install dependencies
         script: |
           npm install
+
       - name: Build web project
         script: |
           npm run build:mobile
+
       - name: Sync Capacitor
         script: |
           npx cap sync ios
-      - name: Inject iOS Widgets (Automated Xcode Script)
+
+      - name: Inject iOS Widgets
         script: |
           cd ios
           gem install xcodeproj
           ruby add_widgets.rb
+          cd ..
+
       - name: Increment Build Number
         script: |
           cd ios/App
           agvtool new-marketing-version 2.7.2
           agvtool new-version -all $(date +%s)
-      - name: Build and Sign IPA
+          cd ../..
+
+      - name: Build and Sign IPA with Debug Symbols
         script: |
-          # 1. Initialize Keychain
+          set -euo pipefail
+
           keychain initialize
-          find ~/Library/MobileDevice/Provisioning\ Profiles -name "*.mobileprovision" -delete || true
-          
-          # 2. Fetch signing files for both App and Widget
-          app-store-connect fetch-signing-files "$BUNDLE_ID" --type IOS_APP_STORE --create
-          app-store-connect fetch-signing-files "$WIDGET_BUNDLE_ID" --type IOS_APP_STORE --create
+
+          find ~/Library/MobileDevice/Provisioning\ Profiles \
+            -name "*.mobileprovision" -delete || true
+
+          app-store-connect fetch-signing-files \
+            "$BUNDLE_ID" --type IOS_APP_STORE --create
+
+          app-store-connect fetch-signing-files \
+            "$WIDGET_BUNDLE_ID" --type IOS_APP_STORE --create
+
           keychain add-certificates
 
-          echo "Available code-signing identities:"
+          echo "Available signing identities:"
           security find-identity -v -p codesigning
+
           if ! security find-identity -v -p codesigning | grep -q "Apple Distribution"; then
-            echo "ERROR: No Apple Distribution signing identity with a matching private key was found."
-            echo "Add the matching Distribution certificate (.p12) and password to the ios-secrets Codemagic group."
+            echo "ERROR: Apple Distribution identity not found."
             exit 1
           fi
-          
-          # 3. Use profiles in the project (Matches by Bundle ID)
+
           xcode-project use-profiles --project "$XCODE_PROJECT"
 
-          # 4. Archive directly so xcodebuild compilation/linking errors are visible
-          mkdir -p build/ios/xcarchive build/ios/ipa
+          mkdir -p build/ios/xcarchive
+          mkdir -p build/ios/ipa
+          mkdir -p build/ios/symbols
+
           ARCHIVE_PATH="build/ios/xcarchive/App.xcarchive"
 
           xcodebuild \
@@ -71,18 +89,72 @@ workflows:
             -destination "generic/platform=iOS" \
             -archivePath "$ARCHIVE_PATH" \
             COMPILER_INDEX_STORE_ENABLE=NO \
+            DEBUG_INFORMATION_FORMAT=dwarf-with-dsym \
+            GCC_GENERATE_DEBUGGING_SYMBOLS=YES \
             DEVELOPMENT_TEAM="$TEAM_ID" \
             CODE_SIGN_STYLE=Manual \
             CODE_SIGN_IDENTITY="Apple Distribution" \
             archive
 
-          # 5. Export the signed App Store IPA
+          echo "Checking generated dSYM files..."
+
+          if [ ! -d "$ARCHIVE_PATH/dSYMs" ]; then
+            echo "ERROR: No dSYM directory found!"
+            exit 1
+          fi
+
+          find "$ARCHIVE_PATH/dSYMs" -name "*.dSYM" -print
+
+          ditto -c -k --sequesterRsrc --keepParent \
+            "$ARCHIVE_PATH/dSYMs" \
+            "build/ios/symbols/Agios-dSYMs.zip"
+
           xcodebuild -exportArchive \
             -archivePath "$ARCHIVE_PATH" \
             -exportOptionsPlist /Users/builder/export_options.plist \
             -exportPath build/ios/ipa
+
+      - name: Build iOS Simulator Version
+        script: |
+          set -euo pipefail
+
+          mkdir -p build/ios/simulator
+
+          SIM_DERIVED="build/ios/simulator-derived"
+
+          xcodebuild \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Release \
+            -sdk iphonesimulator \
+            -destination "generic/platform=iOS Simulator" \
+            -derivedDataPath "$SIM_DERIVED" \
+            COMPILER_INDEX_STORE_ENABLE=NO \
+            DEBUG_INFORMATION_FORMAT=dwarf-with-dsym \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+          SIM_APP=$(find "$SIM_DERIVED/Build/Products" \
+            -type d -name "App.app" -print -quit)
+
+          if [ -z "$SIM_APP" ]; then
+            echo "ERROR: Simulator App.app was not generated!"
+            exit 1
+          fi
+
+          echo "Simulator app found: $SIM_APP"
+
+          ditto -c -k --sequesterRsrc --keepParent \
+            "$SIM_APP" \
+            "build/ios/simulator/Agios-Simulator-App.zip"
+
+          echo "Simulator build completed."
+
     artifacts:
       - build/ios/ipa/*.ipa
+      - build/ios/symbols/*.zip
+      - build/ios/simulator/*.zip
+
     publishing:
       app_store_connect:
         auth: integration

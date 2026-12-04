@@ -15,6 +15,7 @@ import Badge from '../../components/Badge/Badge';
 import { toast } from 'react-hot-toast';
 import { getCairoDate, getCairoIsoString, getCairoDateInfo } from '../../lib/dateUtils';
 import { StorageService, KEYS } from '../../lib/storage';
+import { getChristmasChallengeProgress } from '../../lib/christmasChallenge';
 import { useLanguage } from '../context/LanguageContext';
 
 import badgesAr from '../data/translations/arabic/badges_ar.json';
@@ -152,6 +153,10 @@ const calculatePointsFromData = (data, isLocal = false, stringsParam = null) => 
     streak: data.streak || 0,
     streakFreezes: data.streakFreezes || 0,
     christmasChallenge: data.christmas26 || {},
+    favorites: data.favorites || {},
+    registeredInvitedUsers: data.registeredInvitedUsers || {},
+    completedPlans: data.completedPlans || {},
+    customPlans: data.customPlans || {},
     rawStats: {
       questions: Object.keys(answeredQuestions).length,
       maps: (data.visitedMapPoints || []).length,
@@ -325,32 +330,19 @@ export default function Points() {
             progress = { current: pointsData?.rawStats.shares || 0, target: 50 };
           } else if (badge.id.startsWith('christmas26_')) {
             const targets = { christmas26_login28:28, christmas26_quiz28:28, christmas26_referral20:20, christmas26_message28:28, christmas26_ai50:50, christmas26_annotations50:50, christmas26_plan15:1, christmas26_chosen_star:7 };
-            const challenge = pointsData?.christmasChallenge || {};
-            // الإحالات: نأخذ الأعلى بين registeredInvitedUsers وrawStats.referrals
-            const referralCurrent = Math.max(
-              Object.keys(challenge.referralMap || {}).length,
-              pointsData?.rawStats.referrals || 0
-            );
-            // حساب كم شرطاً مكتملاً لوسام النجمة المختارة
-            const conditionValues = {
-              christmas26_login28: Object.keys(challenge.loginDays||{}).length >= 28,
-              christmas26_quiz28: Object.keys(challenge.correctQuizDays||{}).length >= 28,
-              christmas26_referral20: referralCurrent >= 20,
-              christmas26_message28: Object.keys(challenge.dailyMessageDays||{}).length >= 28,
-              christmas26_ai50: (challenge.aiUses||0) >= 50,
-              christmas26_annotations50: (Array.isArray(challenge.annotatedVerseKeys) ? challenge.annotatedVerseKeys.length : 0) >= 50,
-              christmas26_plan15: challenge.completedPlan15 === true
-            };
-            const completedCount = Object.values(conditionValues).filter(Boolean).length;
+            const challengeProgress = getChristmasChallengeProgress({
+              ...(pointsData || {}),
+              christmas26: pointsData?.christmasChallenge || {}
+            });
             const values = {
-              christmas26_login28: Object.keys(challenge.loginDays||{}).length,
-              christmas26_quiz28: Object.keys(challenge.correctQuizDays||{}).length,
-              christmas26_referral20: referralCurrent,
-              christmas26_message28: Object.keys(challenge.dailyMessageDays||{}).length,
-              christmas26_ai50: challenge.aiUses||0,
-              christmas26_annotations50: Array.isArray(challenge.annotatedVerseKeys) ? challenge.annotatedVerseKeys.length : 0,
-              christmas26_plan15: challenge.completedPlan15 ? 1 : 0,
-              christmas26_chosen_star: completedCount
+              christmas26_login28: challengeProgress.counts.login,
+              christmas26_quiz28: challengeProgress.counts.quiz,
+              christmas26_referral20: challengeProgress.counts.referral,
+              christmas26_message28: challengeProgress.counts.message,
+              christmas26_ai50: challengeProgress.counts.ai,
+              christmas26_annotations50: challengeProgress.counts.annotations,
+              christmas26_plan15: challengeProgress.counts.plan,
+              christmas26_chosen_star: challengeProgress.completedConditions
             };
             progress = { current:values[badge.id]||0, target:targets[badge.id]||1 };
           }

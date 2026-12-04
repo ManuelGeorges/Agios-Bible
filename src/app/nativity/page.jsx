@@ -16,12 +16,14 @@ import {
 } from 'lucide-react';
 import { Preferences } from '@capacitor/preferences';
 import { Share } from '@capacitor/share';
+import { Capacitor } from '@capacitor/core';
 import { getCairoDateInfo } from '../../lib/dateUtils';
 import { languageManager } from '../../services/languageManager';
 import { auth, db } from '../../lib/firebase';
 import { doc, onSnapshot } from 'firebase/firestore';
 import { onAuthStateChanged } from 'firebase/auth';
 import { getChristmasChallengeProgress, CHOSEN_STAR_BADGES } from '../../lib/christmasChallenge';
+import { ensureReferralCode, getShareAppUrl } from '../../lib/referrals';
 
 const STORAGE_KEY = 'agios_december_completed_days';
 
@@ -41,8 +43,12 @@ export default function NativityJourneyPage() {
   const [bibleVerseCache, setBibleVerseCache] = useState({});
   const [challengeProgress, setChallengeProgress] = useState(null);
   const [challengeUser, setChallengeUser] = useState(null);
+  const [challengeAuthReady, setChallengeAuthReady] = useState(false);
 
-  const nativityStrings = strings?.nativity || {};
+  const nativityStrings = strings?.nativity || strings?.home?.nativity || {};
+  const challengeBadgeStrings = nativityStrings.challenge_badges || strings?.challenge_badges || {};
+  const displayedChallengeProgress = challengeProgress || getChristmasChallengeProgress({});
+  const profileStrings = strings?.profile || strings?.home?.profile || {};
   const t = useCallback((key, values = {}) => {
     let text = nativityStrings[key] || key;
     Object.entries(values).forEach(([name, value]) => {
@@ -63,6 +69,7 @@ export default function NativityJourneyPage() {
         source: dayItem.en.source || dayItem.source
       };
     }
+    if (language === 'ar') return dayItem;
     const localized = dayItem?.translations?.[language];
     return localized || dayItem;
   }, [language]);
@@ -242,6 +249,37 @@ export default function NativityJourneyPage() {
     }
   };
 
+  const handleInviteFriend = async () => {
+    const referralCode = auth.currentUser
+      ? await ensureReferralCode(auth.currentUser)
+      : null;
+    const shareUrl = getShareAppUrl(referralCode);
+    const shareText = profileStrings.share_text || '';
+    const shareData = {
+      title: profileStrings.share_title || 'Agios Bible',
+      text: `${shareText}\n${shareUrl}`,
+      url: shareUrl
+    };
+
+    try {
+      if (Capacitor.isNativePlatform()) {
+        await Share.share(shareData);
+      } else if (navigator.share) {
+        await navigator.share(shareData);
+      } else if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(shareData.text);
+        toast.success(profileStrings.share_invite_copied || 'Invitation message and link copied');
+      } else {
+        toast.error(profileStrings.share_not_supported || 'Sharing is not supported');
+      }
+    } catch (error) {
+      if (error?.name !== 'AbortError') {
+        console.error('Nativity invite sharing failed:', error);
+        toast.error(profileStrings.share_not_supported || 'Sharing failed');
+      }
+    }
+  };
+
   const progressPercent = Math.round((completedDays.length / 31) * 100);
 
   const formatDayDate = useCallback((dayNumber) => {
@@ -304,6 +342,7 @@ export default function NativityJourneyPage() {
     const unsubscribeAuth = onAuthStateChanged(auth, (user) => {
       unsubscribeProfile();
       setChallengeUser(user);
+      setChallengeAuthReady(true);
 
       if (!user) {
         setChallengeProgress(null);
@@ -389,47 +428,62 @@ export default function NativityJourneyPage() {
       </section>
 
       {/* بطاقة النجمة المختارة */}
-      {challengeUser && challengeProgress && (
-        <section className={styles.chosenStarCard}>
-          <div className={styles.chosenStarIcon}>✦</div>
-          <div className={styles.chosenStarCopy}>
-            <span className={styles.chosenStarEyebrow}>Christmas Challenge 2026</span>
-            <h2>The Chosen Star</h2>
-            <p>{challengeProgress.completedConditions} / 7 conditions completed</p>
-          </div>
-        </section>
-      )}
-
-      {/* شريط تقدم التحدي */}
-      {challengeUser && challengeProgress && (
-        <section className={styles.challengeBadgesGrid}>
-          {[
-            ['login28', 'login', '28', challengeProgress.counts.login, 28, null],
-            ['quiz28', 'quiz', '28', challengeProgress.counts.quiz, 28, null],
-            ['referral20', 'referral', '20', challengeProgress.counts.referral, 20, '/profile'],
-            ['message28', 'message', '28', challengeProgress.counts.message, 28, null],
-            ['ai50', 'ai', '50', challengeProgress.counts.ai, 50, null],
-            ['annotations50', 'annotations', '50', challengeProgress.counts.annotations, 50, '/bible'],
-            ['plan15', 'plan', '1', challengeProgress.counts.plan, 1, '/studyPlans'],
-            ['chosen_star', 'chosenStar', '7', challengeProgress.completedConditions, 7, null]
-          ].map(([key, progressKey, targetLabel, count, target, route]) => {
-            const badge = nativityStrings.challenge_badges?.[key] || {};
-            return (
-              <div className={`${styles.challengeBadgeTile} ${challengeProgress[progressKey] ? styles.challengeBadgeComplete : ''}`} key={key}>
-                <div className={styles.challengeBadgeIcon}>✦</div>
-                <div className={styles.challengeBadgeContent}>
-                  <strong>{badge.name || key}</strong>
-                  <p>{badge.desc}</p>
-                  <span>{challengeProgress[progressKey] ? '✓ مكتمل' : `${formatNumber(Math.min(count, target))}/${formatNumber(targetLabel)}`}</span>
-                  {route && (
-                    <button type="button" onClick={() => router.push(route)}>
-                      {badge.action || 'افتح المهمة'}
-                    </button>
-                  )}
-                </div>
+      {challengeAuthReady && (
+        <section className={`${styles.challengeSection} ${!challengeUser ? styles.challengeSectionLocked : ''}`}>
+          <div className={styles.challengeContent} aria-hidden={!challengeUser}>
+            <section className={styles.chosenStarCard}>
+              <div className={styles.chosenStarIcon}>✦</div>
+              <div className={styles.chosenStarCopy}>
+                <span className={styles.chosenStarEyebrow}>Christmas Challenge 2026</span>
+                <h2>{challengeBadgeStrings.chosen_star?.name || 'The Chosen Star'}</h2>
+                <p>{challengeUser ? `${displayedChallengeProgress.completedConditions} / 7 conditions completed` : '0 / 7 conditions completed'}</p>
               </div>
-            );
-          })}
+            </section>
+
+            <section className={styles.challengeBadgesGrid}>
+              {[
+                ['login28', 'login', '28', displayedChallengeProgress.counts.login, 28, null],
+                ['quiz28', 'quiz', '28', displayedChallengeProgress.counts.quiz, 28, null],
+                ['referral20', 'referral', '20', displayedChallengeProgress.counts.referral, 20, null],
+                ['message28', 'message', '28', displayedChallengeProgress.counts.message, 28, null],
+                ['ai50', 'ai', '50', displayedChallengeProgress.counts.ai, 50, null],
+                ['annotations50', 'annotations', '50', displayedChallengeProgress.counts.annotations, 50, '/bible'],
+                ['plan15', 'plan', '1', displayedChallengeProgress.counts.plan, 1, '/studyPlans'],
+                ['chosen_star', 'chosenStar', '7', displayedChallengeProgress.completedConditions, 7, null]
+              ].map(([key, progressKey, targetLabel, count, target, route]) => {
+                const badge = challengeBadgeStrings[key] || {};
+                return (
+                  <div className={`${styles.challengeBadgeTile} ${displayedChallengeProgress[progressKey] ? styles.challengeBadgeComplete : ''}`} key={key}>
+                    <div className={styles.challengeBadgeIcon}>✦</div>
+                    <div className={styles.challengeBadgeContent}>
+                      <strong>{badge.name || key}</strong>
+                      <p>{badge.desc}</p>
+                      <span>{challengeUser && displayedChallengeProgress[progressKey] ? '✓ مكتمل' : `${formatNumber(Math.min(count, target))}/${formatNumber(targetLabel)}`}</span>
+                      {challengeUser && (route || key === 'referral20') && (
+                        <button
+                          type="button"
+                          onClick={() => key === 'referral20' ? handleInviteFriend() : router.push(route)}
+                        >
+                          {badge.action || 'افتح المهمة'}
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </section>
+          </div>
+
+          {!challengeUser && (
+            <div className={styles.challengeLoginPrompt}>
+              <Lock size={24} aria-hidden="true" />
+              <h2>{nativityStrings.challenge_login_title}</h2>
+              <p>{nativityStrings.challenge_login_description}</p>
+              <button type="button" onClick={() => router.push('/login')}>
+                {nativityStrings.challenge_login_action}
+              </button>
+            </div>
+          )}
         </section>
       )}
 
@@ -506,7 +560,7 @@ export default function NativityJourneyPage() {
               <div>
                 <div className={styles.modalDayMeta}>
                   <Sparkles size={16} />
-                  <span>{formatDayDate(selectedDay.day)} {selectedDay.copticDate ? `(${selectedDay.copticDate})` : ''} • {localized.theme}</span>
+                  <span>{formatDayDate(selectedDay.day)} • {localized.theme}</span>
                 </div>
                 <h2 className={styles.modalTitle}>{localized.title}</h2>
               </div>

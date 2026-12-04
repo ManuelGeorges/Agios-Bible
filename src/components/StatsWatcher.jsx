@@ -189,27 +189,7 @@ export default function StatsWatcher() {
         if (hours >= 0 && hours < 3) await unlockBadge('night_owl', data);
         if (hours === 3 && minutes === 0) await unlockBadge('ghost_user', data);
 
-        // Christmas Challenge Badge Logic
-        // AI: نأخذ القيمة المُخزَّنة في Firestore (من increment) كمصدر رئيسي،
-        // ونحسب أيضاً من pointsHistory احتياطياً ونحتفظ بالأعلى
-        const aiUseCountFromHistory = (data.pointsHistory || []).filter(
-          item => item.activity === 'verseAnalysis' || item.activity === 'semanticSearch' || item.activity === 'aiStudyPlan'
-        ).length;
-        const aiUsesFromFirestore = data.christmas26?.aiUses || 0;
-        const finalAiUses = Math.max(aiUsesFromFirestore, aiUseCountFromHistory);
-
-        // خطط الدراسة المكتملة ≥ 15 يوماً
-        const planData = { ...(data.completedPlans || {}), ...(data.customPlans || {}) };
-        const hasCompleted15DayPlan = data.christmas26?.completedPlan15 === true || Object.values(planData).some(plan => {
-          const percentage = Number(plan.completionPercentage || plan.progress || 0);
-          const completedDaysCount = plan.completedDays
-            ? Object.keys(plan.completedDays).filter(key => plan.completedDays[key]).length
-            : 0;
-          const duration = Math.max(completedDaysCount, plan.duration || plan.totalDays || plan.days?.length || 0);
-          return duration >= 15 && (percentage >= 100 || plan.completed === true);
-        });
-
-        // بناء challengeData المدمج مع الإصلاحات
+        // بناء challengeData مع الحفاظ على بيانات التحدي المسجلة خلال ديسمبر فقط
         const challengeData = {
           ...data,
           // ندمج invitedCount مع registeredInvitedUsers حتى تعمل دالة getChristmasChallengeProgress بشكل صحيح
@@ -217,21 +197,8 @@ export default function StatsWatcher() {
             data.invitedCount || 0,
             Object.keys(data.registeredInvitedUsers || {}).length
           ),
-          christmas26: {
-            ...(data.christmas26 || {}),
-            aiUses: finalAiUses,
-            completedPlan15: hasCompleted15DayPlan
-          }
+          christmas26: data.christmas26 || {}
         };
-
-        // نحفظ التحديثات في Firestore فقط إذا تغيّر شيء
-        const updatedChristmas26 = challengeData.christmas26;
-        const needsUpdate =
-          updatedChristmas26.aiUses !== aiUsesFromFirestore ||
-          updatedChristmas26.completedPlan15 !== data.christmas26?.completedPlan15;
-        if (needsUpdate) {
-          await updateDoc(userRef, { christmas26: updatedChristmas26 });
-        }
 
         // أوسمة الموسم
         const seasonBadgeIds = getCompletedSeasonBadgeIds(challengeData);
@@ -259,15 +226,41 @@ export default function StatsWatcher() {
         unsubscribeProfile = onSnapshot(doc(db, 'users', user.uid), (snapshot) => {
           if (!snapshot.exists()) return;
           const data = snapshot.data();
+          if (window.AgiosScannerNative?.updateNativityBadgeCount) {
+            try {
+              const seasonBadgeCount = (data.badges || []).filter(
+                (badgeId) => String(badgeId).startsWith('christmas26_')
+              ).length;
+              window.AgiosScannerNative.updateNativityBadgeCount(seasonBadgeCount);
+            } catch (error) {
+              console.error('Failed to sync December badge widget:', error);
+            }
+          }
           const currentBadges = data.badges || [];
-          const referralBadges = checkReferralBadges(data.invitedCount || 0);
+          const challengeData = {
+            ...data,
+            invitedCount: Math.max(
+              data.invitedCount || 0,
+              Object.keys(data.registeredInvitedUsers || {}).length
+            )
+          };
+          const eligibleBadges = [
+            ...checkReferralBadges(challengeData.invitedCount),
+            ...getCompletedSeasonBadgeIds(challengeData)
+          ];
 
-          referralBadges.forEach((badgeId) => {
+          eligibleBadges.forEach((badgeId) => {
             if (!currentBadges.includes(badgeId)) {
-              unlockBadge(badgeId, data);
+              unlockBadge(badgeId, challengeData);
             }
           });
         });
+      } else if (window.AgiosScannerNative?.updateNativityBadgeCount) {
+        try {
+          window.AgiosScannerNative.updateNativityBadgeCount(0);
+        } catch (error) {
+          console.error('Failed to clear December badge widget:', error);
+        }
       }
     });
 

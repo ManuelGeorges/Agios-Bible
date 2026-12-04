@@ -63,6 +63,36 @@ export default function CapacitorFeatures() {
     const platform = Capacitor.getPlatform();
     if (platform === 'web' || platform === 'electron') return;
 
+    let listener;
+    let isCancelled = false;
+    let wasInactive = false;
+    App.addListener('appStateChange', ({ isActive }) => {
+      if (!isActive) {
+        wasInactive = true;
+      } else if (wasInactive) {
+        wasInactive = false;
+        syncNotifications(language);
+      }
+    }).then((handle) => {
+      if (isCancelled) {
+        handle.remove();
+      } else {
+        listener = handle;
+      }
+    }).catch((error) => {
+      console.error('App state listener setup error:', error);
+    });
+
+    return () => {
+      isCancelled = true;
+      listener?.remove();
+    };
+  }, [language]);
+
+  useEffect(() => {
+    const platform = Capacitor.getPlatform();
+    if (platform === 'web' || platform === 'electron') return;
+
     const updateStatusBar = async () => {
       try {
         if (platform === 'android') {

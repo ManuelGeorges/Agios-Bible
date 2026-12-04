@@ -11,6 +11,10 @@
     <string name="widget_label_question">سؤال اليوم ❓</string>
     <string name="widget_label_study_plan">خطط القراءة 📑</string>
     <string name="widget_label_points">النقاط والـ Streak 🔥</string>
+    <string name="widget_label_nativity_reflection">تأمل الميلاد اليوم</string>
+    <string name="widget_label_nativity_prayer">صلاة الميلاد اليوم</string>
+    <string name="widget_label_nativity_countdown">العد التنازلي لعيد الميلاد</string>
+    <string name="widget_label_christmas_badges">أوسمة رحلة الميلاد</string>
 
     <string name="widget_default_verse">اُدْعُنِي فِي يَوْمِ الضِّيقِ أُنْقِذْكَ فَتُمَجِّدَنِي.</string>
     <string name="widget_default_ref">(مزمور 15:50)</string>

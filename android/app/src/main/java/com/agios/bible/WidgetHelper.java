@@ -15,7 +15,11 @@ public class WidgetHelper {
             VerseWidgetProvider.class,
             QuestionWidgetProvider.class,
             StudyPlanWidgetProvider.class,
-            PointsWidgetProvider.class
+            PointsWidgetProvider.class,
+            NativityReflectionWidgetProvider.class,
+            NativityPrayerWidgetProvider.class,
+            NativityCountdownWidgetProvider.class,
+            ChristmasBadgesWidgetProvider.class
         };
         
         for (Class<?> provider : providers) {

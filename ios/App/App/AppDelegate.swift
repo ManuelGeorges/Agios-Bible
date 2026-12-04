@@ -237,6 +237,27 @@ class MainViewController: CAPBridgeViewController, WKScriptMessageHandler {
                 });
             },
 
+            updateNativityData: function(json) {
+                window.webkit.messageHandlers.AgiosHandler.postMessage({
+                    action: 'updateNativityData',
+                    json: json
+                });
+            },
+
+            updateWidgetTranslations: function(json) {
+                window.webkit.messageHandlers.AgiosHandler.postMessage({
+                    action: 'updateWidgetTranslations',
+                    json: json
+                });
+            },
+
+            updateNativityBadgeCount: function(count) {
+                window.webkit.messageHandlers.AgiosHandler.postMessage({
+                    action: 'updateNativityBadgeCount',
+                    count: count
+                });
+            },
+
             updateUserStats: function(streak, plansSummaryJson, points) {
                 window.webkit.messageHandlers.AgiosHandler.postMessage({
                     action: 'updateUserStats',
@@ -290,6 +311,33 @@ class MainViewController: CAPBridgeViewController, WKScriptMessageHandler {
                 AgiosNotificationHelper.shared.updateSettings(
                     json: json,
                     masterEnabled: master
+                )
+            }
+
+        case "updateNativityData":
+
+            if let json = body["json"] as? String {
+                AppDelegate.syncToWidget(
+                    key: "nativity_advent_data",
+                    value: json
+                )
+            }
+
+        case "updateWidgetTranslations":
+
+            if let json = body["json"] as? String {
+                AppDelegate.syncToWidget(
+                    key: "nativity_widget_translations",
+                    value: json
+                )
+            }
+
+        case "updateNativityBadgeCount":
+
+            if let count = body["count"] as? Int {
+                AppDelegate.syncToWidget(
+                    key: "nativity_badge_count",
+                    value: min(max(count, 0), 8)
                 )
             }
 

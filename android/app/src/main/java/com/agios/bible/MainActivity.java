@@ -80,6 +80,30 @@ public class MainActivity extends BridgeActivity {
             }
 
             @JavascriptInterface
+            public void updateNativityData(String json) {
+                if (json == null || json.isEmpty()) return;
+                getSharedPreferences("AgiosWidgetCache", Context.MODE_PRIVATE)
+                        .edit()
+                        .putString("nativityAdventData", json)
+                        .apply();
+                DataHelper.updateAllWidgets(MainActivity.this);
+            }
+
+            @JavascriptInterface
+            public void updateWidgetTranslations(String localizedStrings) {
+                DataHelper.updateWidgetTranslations(MainActivity.this, localizedStrings);
+            }
+
+            @JavascriptInterface
+            public void updateNativityBadgeCount(int count) {
+                getSharedPreferences("AgiosWidgetCache", Context.MODE_PRIVATE)
+                        .edit()
+                        .putInt("nativityBadgeCount", Math.max(0, Math.min(8, count)))
+                        .apply();
+                DataHelper.updateAllWidgets(MainActivity.this);
+            }
+
+            @JavascriptInterface
             public void pinWidget(String widgetType) {
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                     AppWidgetManager appWidgetManager = getSystemService(AppWidgetManager.class);
@@ -90,6 +114,10 @@ public class MainActivity extends BridgeActivity {
                         case "question": providerClass = QuestionWidgetProvider.class; break;
                         case "studyPlan": providerClass = StudyPlanWidgetProvider.class; break;
                         case "points": providerClass = PointsWidgetProvider.class; break;
+                        case "nativityReflection": providerClass = NativityReflectionWidgetProvider.class; break;
+                        case "nativityPrayer": providerClass = NativityPrayerWidgetProvider.class; break;
+                        case "nativityCountdown": providerClass = NativityCountdownWidgetProvider.class; break;
+                        case "christmasBadges": providerClass = ChristmasBadgesWidgetProvider.class; break;
                         default: return;
                     }
 

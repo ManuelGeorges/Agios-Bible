@@ -15,6 +15,7 @@ import { AudioProvider } from './context/AudioContext';
 import { LanguageProvider } from './context/LanguageContext';
 import GlobalAudioPlayer from '../components/GlobalAudioPlayer';
 import LanguageWelcome from '../components/LanguageWelcome';
+import NativityChallengePopup from '../components/NativityChallengePopup';
 import TopHeader from '../components/TopHeader';
 import ChristmasAtmosphere from '../components/ChristmasAtmosphere';
 import ReferralCapture from '../components/ReferralCapture';
@@ -119,6 +120,7 @@ export default function RootLayout({ children }) {
           <ReferralCapture />
           <LanguageProvider>
             <LanguageWelcome />
+            <NativityChallengePopup />
             <BadgeProvider>
               <AudioProvider>
                 <StatsWatcher />

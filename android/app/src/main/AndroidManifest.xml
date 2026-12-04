@@ -104,6 +104,34 @@
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/points_widget_info" />
         </receiver>
 
+        <receiver android:name=".NativityReflectionWidgetProvider" android:exported="true" android:label="@string/widget_label_nativity_reflection">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/nativity_reflection_widget_info" />
+        </receiver>
+
+        <receiver android:name=".NativityPrayerWidgetProvider" android:exported="true" android:label="@string/widget_label_nativity_prayer">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/nativity_prayer_widget_info" />
+        </receiver>
+
+        <receiver android:name=".NativityCountdownWidgetProvider" android:exported="true" android:label="@string/widget_label_nativity_countdown">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/nativity_countdown_widget_info" />
+        </receiver>
+
+        <receiver android:name=".ChristmasBadgesWidgetProvider" android:exported="true" android:label="@string/widget_label_christmas_badges">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/christmas_badges_widget_info" />
+        </receiver>
+
         <!-- Service for ListView in StudyPlanWidget -->
         <service android:name=".StudyPlanWidgetService" android:permission="android.permission.BIND_REMOTEVIEWS" />
     </application>
