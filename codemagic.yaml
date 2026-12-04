@@ -44,7 +44,7 @@ workflows:
       - name: Increment Build Number
         script: |
           cd ios/App
-          agvtool new-marketing-version 2.7.2
+          agvtool new-marketing-version 2.7.3
           agvtool new-version -all $(date +%s)
           cd ../..
 
