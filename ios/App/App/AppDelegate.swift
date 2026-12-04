@@ -125,19 +125,6 @@ class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterD
         )
     }
 
-    func applicationDidBecomeActive(_ application: UIApplication) {
-
-        AgiosNotificationHelper.shared.refreshAllNotifications()
-
-        if let bridge =
-            (self.window?.rootViewController as? CAPBridgeViewController)?.bridge {
-
-            bridge.eval(
-                js: "window.dispatchEvent(new Event('visibilitychange'));"
-            )
-        }
-    }
-
     func application(
         _ app: UIApplication,
         open url: URL,
@@ -162,6 +149,82 @@ class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterD
             continue: userActivity,
             restorationHandler: restorationHandler
         )
+    }
+}
+
+@available(iOS 13.0, *)
+class SceneDelegate: UIResponder, UIWindowSceneDelegate {
+
+    var window: UIWindow?
+
+    func scene(
+        _ scene: UIScene,
+        willConnectTo session: UISceneSession,
+        options connectionOptions: UIScene.ConnectionOptions
+    ) {
+        guard let windowScene = scene as? UIWindowScene else { return }
+
+        window = windowScene.windows.first
+        (UIApplication.shared.delegate as? AppDelegate)?.window = window
+
+        for context in connectionOptions.urlContexts {
+            _ = ApplicationDelegateProxy.shared.application(
+                UIApplication.shared,
+                open: context.url,
+                options: applicationOptions(for: context.options)
+            )
+        }
+
+        if let userActivity = connectionOptions.userActivities.first {
+            _ = ApplicationDelegateProxy.shared.application(
+                UIApplication.shared,
+                continue: userActivity,
+                restorationHandler: { _ in }
+            )
+        }
+    }
+
+    func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
+        for context in URLContexts {
+            _ = ApplicationDelegateProxy.shared.application(
+                UIApplication.shared,
+                open: context.url,
+                options: applicationOptions(for: context.options)
+            )
+        }
+    }
+
+    func scene(_ scene: UIScene, continue userActivity: NSUserActivity) {
+        _ = ApplicationDelegateProxy.shared.application(
+            UIApplication.shared,
+            continue: userActivity,
+            restorationHandler: { _ in }
+        )
+    }
+
+    private func applicationOptions(
+        for sceneOptions: UIScene.OpenURLOptions
+    ) -> [UIApplication.OpenURLOptionsKey: Any] {
+        var options: [UIApplication.OpenURLOptionsKey: Any] = [
+            .openInPlace: sceneOptions.openInPlace
+        ]
+        if let annotation = sceneOptions.annotation {
+            options[.annotation] = annotation
+        }
+        if let sourceApplication = sceneOptions.sourceApplication {
+            options[.sourceApplication] = sourceApplication
+        }
+        return options
+    }
+
+    func sceneDidBecomeActive(_ scene: UIScene) {
+        AgiosNotificationHelper.shared.refreshAllNotifications()
+
+        if let bridge = (window?.rootViewController as? CAPBridgeViewController)?.bridge {
+            bridge.eval(
+                js: "window.dispatchEvent(new Event('visibilitychange'));"
+            )
+        }
     }
 }
 
